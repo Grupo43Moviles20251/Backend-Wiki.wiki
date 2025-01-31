@@ -1,12 +1,13 @@
-A continuación se presentan los diferentes entregables para el curso de Construccion de Aplicaciones Moviles - Seccion 1
+# 🚀 Sprint 1 - Entregables
 
-# [MS-1](MicroSprint_1)
+A continuación, se presentan los diferentes entregables para el curso de **Construcción de Aplicaciones Móviles**.  
 
+---
 
-# [MS-2](MicroSprint_2)
+## 📌 MicroSprints  
 
+- 🔹 [MS-1: Descripción y objetivos](MicroSprint_1)  
+- 🔹 [MS-2: Diseño y planificación](MicroSprint_2)  
+- 🔹 [MS-3: Implementación y pruebas](MicroSprint_3)  
+- 🔹 [MS-4: Evaluación y mejoras](MicroSprint_4)  
 
-# [MS-3](MicroSprint_3)
-
-
-# [MS-4](MicroSprint_4)
