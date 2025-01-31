@@ -1,1 +1,0 @@
-Esta es la pagina del sprint 1
