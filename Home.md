@@ -2,7 +2,9 @@
 
 Bienvenido a la documentación general del proyecto. A continuación se encontrara la información de los diferentes entregables junto con el trabajo de cada integrante del grupo.
 
----
+
+***
+
 
 ## 🚀 Sprints del Proyecto  
 Cada sprint tiene su propia página con detalles sobre los entregables y contribuciones.
@@ -13,4 +15,3 @@ Cada sprint tiene su propia página con detalles sobre los entregables y contrib
 - [Sprint 4](Sprint-4)  
 
 
----
