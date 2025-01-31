@@ -39,7 +39,9 @@ Listar los **4 problemas seleccionados** en O1.
 ### 5️⃣ Journey Maps
 
 
-* [Identificacion de situaciones](Identificacion-De-Situaciones)
+* [Journey Map 1]()
+* [Journey Map 2]()
+
 
 
 ---
@@ -47,13 +49,13 @@ Listar los **4 problemas seleccionados** en O1.
 ### 6️⃣ Proceso de Lluvia de Ideas
 
 
-* [Identificacion de situaciones](Identificacion-De-Situaciones)  
+* [Lluvia De Ideas](Lluvia-De-Ideas)  
 
 ---
 
 ### 7️⃣ Prototipo y Video
 
-* [Link Del Video](Identificacion-De-Situaciones)  
+* [Link Del Video]()  
 
 ---
 
