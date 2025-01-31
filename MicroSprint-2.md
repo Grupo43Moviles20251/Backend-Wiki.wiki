@@ -6,18 +6,18 @@ Aquí encontrarás la descripción detallada de los entregables para **MS-2**.
 
 ## 📂 Lista de Entregables  
 
-### 1️⃣ **Listado de Problemas **
-📌 **Descripción:**  
+### 1️⃣ Listado de Problemas 
+ 
 Listar los **4 problemas seleccionados** en O1.  
 
-* Networking App
+* Networking App : Cuando las personas asisten a meetups, reuniones, universidades o cualquier entorno nuevo donde se busca conectar con otros, enfrentan un desafío común: iniciar conversaciones y generar conexiones significativas. Ya sea para hacer amigos o establecer relaciones profesionales, romper el hielo puede ser difícil y muchas oportunidades de networking se pierden por la falta de un punto de partida adecuado.
 *  ...
 *  ...
 *  ...
 
 ---
 
-### 2️⃣ **Estructura de la Entrevista **
+### 2️⃣ Estructura de la Entrevista
 
 * [Estructura de las entrevistas](Estructura-Entrevistas) 
 
@@ -30,13 +30,13 @@ Listar los **4 problemas seleccionados** en O1.
 
 ---
 
-### 4️⃣ **Identificación de Situaciones (Máx. 2 Puntos)**
+### 4️⃣ Identificación de Situaciones
 
 * [Identificacion de situaciones](Identificacion-De-Situaciones)
 
 ---
 
-### 5️⃣ **Journey Maps (Máx. 2 Puntos)**
+### 5️⃣ Journey Maps
 
 
 * [Identificacion de situaciones](Identificacion-De-Situaciones)
@@ -44,14 +44,14 @@ Listar los **4 problemas seleccionados** en O1.
 
 ---
 
-### 6️⃣ **Proceso de Lluvia de Ideas (Máx. 1 Punto)**
+### 6️⃣ Proceso de Lluvia de Ideas
 
 
 * [Identificacion de situaciones](Identificacion-De-Situaciones)  
 
 ---
 
-### 7️⃣ **Prototipo y Video (Máx. 1 Punto)**
+### 7️⃣ Prototipo y Video
 
 * [Link Del Video](Identificacion-De-Situaciones)  
 
