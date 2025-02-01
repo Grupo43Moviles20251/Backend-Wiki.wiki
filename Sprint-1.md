@@ -1,12 +1,12 @@
-# 🚀 Sprint 1 - Entregables
+# 🚀 Sprint 1 - Deliverables  
 
-A continuación, se presentan los diferentes entregables para el curso de **Construcción de Aplicaciones Móviles**.  
+Below are the different deliverables for the **Mobile Application Development** course.  
 
----
+---  
 
 ## 📌 MicroSprints  
 
 🔹 [MS-2: Interviews Documentation](MicroSprint-2)  
-🔹 [MS-3: Implementación y pruebas](MicroSprint-3)  
-🔹 [MS-4: Evaluación y mejoras](MicroSprint-4)  
+🔹 [MS-3: Implementation and Testing](MicroSprint-3)  
+🔹 [MS-4: Evaluation and Improvements](MicroSprint-4)  
 
