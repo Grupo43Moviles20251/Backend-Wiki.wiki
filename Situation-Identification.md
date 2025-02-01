@@ -1,8 +1,6 @@
-# 📌 Identificación de Situaciones - MicroSprint 2  
+# 📌 Identification of Situations - MicroSprint 2  
 
-En este entregable, se presentan las **cuatro situaciones completas** identificadas a partir de las entrevistas realizadas. La identificación se ha guiado por la metodología "What", "How", "Why"
-
-
+In this deliverable, the **four complete situations** identified from the interviews are presented. The identification follows the "What", "How", "Why" methodology.
 
 ## 📋 Identified Situations
 
@@ -34,86 +32,85 @@ En este entregable, se presentan las **cuatro situaciones completas** identifica
 
 ---
 
-### **Entrevista 2 - Francois**  
-1. **Situación 1**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
+### **Interview 2 - Francois**  
 
-2. **Situación 2**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
+1. **Situation 1**  
+   - **What**: Description of the problem/situation.  
+   - **How**: How the situation occurs or what actions trigger the problem.  
+   - **Why**: Reasons behind the situation.  
+   - **Who**: Who is being discussed.  
 
-3. **Situación 3**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación. 
-   - **Who**: Quien es el que se habla.   
+2. **Situation 2**  
+   - **What**: Description of the problem/situation.  
+   - **How**: How the situation occurs or what actions trigger the problem.  
+   - **Why**: Reasons behind the situation.  
+   - **Who**: Who is being discussed.  
 
-4. **Situación 4**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
+3. **Situation 3**  
+   - **What**: Description of the problem/situation.  
+   - **How**: How the situation occurs or what actions trigger the problem.  
+   - **Why**: Reasons behind the situation.  
+   - **Who**: Who is being discussed.  
 
----
-
-
-### **Entrevista 3 - Santiago Molina**  
-1. **Situación 1**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
-
-2. **Situación 2**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
-
-3. **Situación 3**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
-
-4. **Situación 4**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
+4. **Situation 4**  
+   - **What**: Description of the problem/situation.  
+   - **How**: How the situation occurs or what actions trigger the problem.  
+   - **Why**: Reasons behind the situation.  
+   - **Who**: Who is being discussed.  
 
 ---
 
-### **Entrevista 4 - Josue**  
-1. **Situación 1**  
-   - **What**: Josué es un estudiante que quiere ir a una hackathon   
-   - **How**: Esta estresado porque quiere conseguir un buen equipo para poder hacer un gran proyecto en su hackathon  
-   - **Why**: No es muy bueno socializando por lo cual le cuesta conectar con diferentes personas sin conocerlas.
-   - **Who**: Adolescente, segundo semestre de la carrera de ingeniería de sistemas, tímido, introvertido con ganas de hacer amigos.
+### **Interview 3 - Santiago Molina**  
 
-2. **Situación 2**  
-   - **What**: Ana es su primer día en la universidad es el día de inducción
-   - **How**: Ana ve grupos de personas ya conformados mientras ella se queda sola caminando en el día de inducción sin conocer a nadie
-   - **Why**:  No es muy buena socializando y no tiene la confianza para acercarse a alguien a hablar tranquilamente 
-   - **Who**:  Ana, adolescente, extrovertida en la escuela pero en la universidad se ha vuelto tímida, no ha podido hacer amigos
+1. **Situation 1**  
+   - **What**: Description of the problem/situation.  
+   - **How**: How the situation occurs or what actions trigger the problem.  
+   - **Why**: Reasons behind the situation.  
+   - **Who**: Who is being discussed.  
 
-3. **Situación 3**  
-   - **What**: Camilo quiere participar en un grupo de estudio para mejorar sus notas en matemáticas, pero no sabe cómo unirse a uno..  
-   - **How**:  Ve a sus compañeros reuniéndose después de clase, pero no se siente seguro de acercarse y preguntar si puede unirse. Pasa varios días dudando hasta que las fechas de exámenes se acercan y se siente más ansioso.
-   - **Why**: Camilo siempre ha estudiado solo y teme ser rechazado o no encajar en el grupo. Además, le cuesta pedir ayuda porque siente que debería poder resolver los problemas por sí mismo.
-   - **Who**: Joven universitario, responsable y trabajador, pero con dificultades para pedir ayuda y formar nuevas conexiones.
+2. **Situation 2**  
+   - **What**: Description of the problem/situation.  
+   - **How**: How the situation occurs or what actions trigger the problem.  
+   - **Why**: Reasons behind the situation.  
+   - **Who**: Who is being discussed.  
 
-4. **Situación 4**  
-   - **What**: Laura quiere asistir a un meetup de networking junto con CEO’s de empresas grandes
-   - **How**:  Pasa dias revisando como poder acercarse a estas personas y hablarles pero se detiene y no conecta con ellos 
-   - **Why**: Laura tiene miedo al rechazo y miedo a que no la tomen en cuenta por lo cual evita acercarse para evitar ser humillada. 
-   - **Who**:  Estudiante de ultimo año de ingeniera con ganas de entrar al mundo laboral y ganar experiencia laboral.
+3. **Situation 3**  
+   - **What**: Description of the problem/situation.  
+   - **How**: How the situation occurs or what actions trigger the problem.  
+   - **Why**: Reasons behind the situation.  
+   - **Who**: Who is being discussed.  
+
+4. **Situation 4**  
+   - **What**: Description of the problem/situation.  
+   - **How**: How the situation occurs or what actions trigger the problem.  
+   - **Why**: Reasons behind the situation.  
+   - **Who**: Who is being discussed.  
 
 ---
 
+### **Interview 4 - Josue**  
+
+1. **Situation 1**  
+   - **What**: Josue is a student who wants to attend a hackathon.  
+   - **How**: He is stressed because he wants to find a good team to create a great project for his hackathon.  
+   - **Why**: He is not very good at socializing, so he struggles to connect with different people without knowing them.  
+   - **Who**: Adolescent, second semester of Systems Engineering, shy, introverted, eager to make friends.
+
+2. **Situation 2**  
+   - **What**: Ana’s first day at university is the induction day.  
+   - **How**: Ana sees groups of people already formed while she walks alone on induction day, not knowing anyone.  
+   - **Why**: She is not very good at socializing and lacks the confidence to approach someone and talk casually.  
+   - **Who**: Ana, adolescent, extroverted in school but has become shy in university, has not been able to make friends.
+
+3. **Situation 3**  
+   - **What**: Camilo wants to join a study group to improve his math grades but doesn’t know how to join one.  
+   - **How**: He sees his classmates meeting after class but feels unsure about approaching them and asking to join. He spends several days doubting until exam dates approach, and he feels more anxious.  
+   - **Why**: Camilo has always studied alone and is afraid of being rejected or not fitting in with the group. Additionally, he struggles to ask for help because he feels he should be able to solve problems on his own.  
+   - **Who**: University student, responsible and hardworking, but with difficulties asking for help and forming new connections.
+
+4. **Situation 4**  
+   - **What**: Laura wants to attend a networking meetup with CEOs of large companies.  
+   - **How**: She spends days figuring out how to approach these people and talk to them but hesitates and does not connect with them.  
+   - **Why**: Laura is afraid of rejection and fears that they won’t take her seriously, so she avoids approaching them to prevent humiliation.  
+   - **Who**: Final year engineering student eager to enter the workforce and gain professional experience.
 
