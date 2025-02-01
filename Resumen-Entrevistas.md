@@ -14,7 +14,8 @@ En esta sección se presenta el resumen de las entrevistas realizadas. A continu
 - **Audio de la Entrevista**: [Escuchar audio](audio/Entrevista_3.mp3)  
 
 ### Entrevista 4 - Josue 
-- **Audio de la Entrevista**: [Escuchar audio](audio/Entrevista_4.mp3) 
+- **Audio de la Entrevista**: [Escuchar audio](https://github.com/user-attachments/assets/07c74a34-74e0-4ad2-8d11-f1c2cbb3838e) 
+
 
 ---
 
