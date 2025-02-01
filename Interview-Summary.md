@@ -8,7 +8,7 @@ This section presents a summary of the interviews conducted. Below, you will fin
 - **Interview Audio**: [Listen to audio](Interview-1-Leo)  
 
 ### Interview 2 - Francois  
-- **Interview Audio**: [Listen to audio](audio/Entrevista_2.mp3)  
+- **Interview Audio**: [Listen to audio](Interview-2-Francois)  
 
 ### Interview 3 - Santiago Molina  
 - **Interview Audio**: [Listen to audio](Interview-Transcript-Santiago)
