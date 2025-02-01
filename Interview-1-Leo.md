@@ -1,6 +1,6 @@
 # 🎙️ Audio archive and transcription
 
-## 🔊 Listen to the complete audio
+## 🔊 Listen to the complete audio (Spanish)
 
 🔗 [Listen in Vocaroo](https://voca.ro/1frmD5GwOcQ6)
 
