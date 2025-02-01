@@ -2,7 +2,7 @@
 
 En esta sección se presenta el resumen de las entrevistas realizadas. A continuación, se proporcionan los enlaces a los audios y las transcripciones correspondientes.  
 
-## 🎤 Entrevistas individuales  
+## 🎤 Individual Interviews  
 
 ### Entrevista 1 - Leonardo 
 - **Interview Audios**: [Escuchar audio](Interview-1-Leo)  
