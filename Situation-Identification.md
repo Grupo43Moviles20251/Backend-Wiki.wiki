@@ -35,28 +35,28 @@ In this deliverable, the **four complete situations** identified from the interv
 ### **Interview 2 - Francois**  
 
 1. **Situation 1**  
-   - **What**: Description of the problem/situation.  
-   - **How**: How the situation occurs or what actions trigger the problem.  
-   - **Why**: Reasons behind the situation.  
-   - **Who**: Who is being discussed.  
+   - **What**: Food is wasted because it expires or goes bad before being consumed.  
+   - **How**: Claudia buys food for the household, but sometimes it stays in the fridge and is forgotten, leading to its expiration. She only realizes that some food has gone bad when it's already too late, prompting her to throw it away..  
+   - **Why**: Lack of awareness or attention to food expiration dates, and sometimes forgetting about items in the fridge.  
+   - **Who**: Claudia.  
 
 2. **Situation 2**  
-   - **What**: Description of the problem/situation.  
-   - **How**: How the situation occurs or what actions trigger the problem.  
-   - **Why**: Reasons behind the situation.  
-   - **Who**: Who is being discussed.  
+   - **What**: ertain food items are bought but end up being thrown away without being consumed.  
+   - **How**: Specific foods, like cold cuts or tomatoes, are purchased, but they are not consumed before they expire. Although they look fine and are properly packaged, Claudia discards them when the expiration date passes.  
+   - **Why**: Over-purchasing of certain foods and not using them in time, possibly due to buying more than needed or not properly planning meals.  
+   - **Who**: Claudia.  
 
 3. **Situation 3**  
-   - **What**: Description of the problem/situation.  
-   - **How**: How the situation occurs or what actions trigger the problem.  
-   - **Why**: Reasons behind the situation.  
-   - **Who**: Who is being discussed.  
+   - **What**: Claudia takes conscious actions to reduce food waste by reorganizing food storage and prioritizing foods that expire sooner.  
+   - **How**: She leaves the foods that expire first at the front of the fridge, ensuring they are consumed before the ones with a later expiration date. She also tries to consume food before it expires, reducing waste.  
+   - **Why**: o avoid wasting food and be more mindful of what the family consumes, ensuring items don’t go bad due to lack of attention.  
+   - **Who**: Claudia.  
 
 4. **Situation 4**  
-   - **What**: Description of the problem/situation.  
-   - **How**: How the situation occurs or what actions trigger the problem.  
-   - **Why**: Reasons behind the situation.  
-   - **Who**: Who is being discussed.  
+   - **What**: Implementing strategies to stop overbuying food and reduce waste.  
+   - **How**: She now buys only what is truly needed, after realizing that previously she would purchase excess groceries. She focuses on cooking at home more often and being mindful of what is consumed to avoid purchasing unnecessary items.  
+   - **Why**: To prevent the waste of food that is bought in excess, aligning her purchasing habits with actual consumption needs.  
+   - **Who**: Claudia.  
 
 ---
 
