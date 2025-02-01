@@ -4,9 +4,6 @@
 
 🔗 [Listen in Vocaroo](https://voca.ro/1frmD5GwOcQ6)
 
-##  Listen to the summary audio
-
-🔗 [Listen in Vocaroo](https://voca.ro/1frmD5GwOcQ6)
 
 ## 📝 Transcription
 
