@@ -2,7 +2,7 @@
 
 ## 🔊 Listen to the complete audio (Spanish)
 
-🔗 [Listen in Vocaroo](Docs/Entrevista Moviles Francois.opus)
+🔗 [Download and Listen](https://github.com/Grupo43Moviles20251/Backend/blob/110df532151ecea24853fc0a0eebd23d47611140/Docs/Entrevista%20Moviles%20Francois.opus)
 
 
 ## 📝 Transcription **(Translated from spanish)**
