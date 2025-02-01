@@ -82,5 +82,6 @@
 **Purpose:** To give the interviewee the opportunity to share additional ideas that may be relevant.
 
 ### **Gratitude**  
-**Purpose:** To thank the interviewee for their time and participation in the interview.
 **Text:** "Gracias por tu tiempo y por participar en la entrevista."
+
+**Purpose:** To thank the interviewee for their time and participation in the interview.
