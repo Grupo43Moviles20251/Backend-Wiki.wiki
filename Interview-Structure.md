@@ -1,15 +1,14 @@
-# 📌 Entrevistas - MicroSprint 2  
+# 📌 Interviews - MicroSprint 2  
 
-En esta sección se documentan las entrevistas realizadas para el MicroSprint 2. Cada integrante del equipo ha llevado a cabo al menos una entrevista siguiendo la estructura que se exige.
+This section documents the interviews conducted for MicroSprint 2. Each team member has conducted at least one interview following the required structure.  
 
-## 📋 Estructura de las Entrevistas
+## 📋 Interview Structure  
 
-   - [Entrevista 1 (Leonardo)](Entrevista-1)  
-   - [Entrevista 2 (Francois)](Entrevista-2)  
-   - [Entrevista 3 (Santiago Molina)](Entrevista-3)
-   - [Entrevista 4 (Josue)](Entrevista-4) 
+   - [Interview 1 (Leonardo)](Entrevista-1)  
+   - [Interview 2 (Francois)](Entrevista-2)  
+   - [Interview 3 (Santiago Molina)](Entrevista-3)  
+   - [Interview 4 (Josue)](Entrevista-4)  
 
-Se puede verificar que cada integrante realizó al menos una entrevista mediante el audio correspondiente, el cual está disponible en el siguiente entregable.
-
+It can be verified that each member conducted at least one interview through the corresponding audio, which is available in the following deliverable.  
 
 
