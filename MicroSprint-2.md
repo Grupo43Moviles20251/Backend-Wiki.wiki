@@ -1,62 +1,59 @@
-# 📌 MicroSprint 2 - Deriverables
+# 📌 MicroSprint 2 - Deliverables  
 
-Here you will find all Deriverables about **MS-2**.  
+Here you will find all the deliverables for **MS-2**.  
 
----
+---  
 
-## 📂 Deriverables list
+## 📂 Deliverables List  
 
-### 1️⃣ Problems list 
- 
-Listar los **4 problemas seleccionados** en O1.  
+### 1️⃣ Problems List  
 
-1. **Finances App**: A financial app designed for students and young adults would facilitate money management by promoting healthy financial habits. The application would allow users to track expenses, create personalized budgets using rules such as the 50-30-20 rule, and generate detailed reports. With bank integration, users could automate transaction tracking and receive alerts about spending limits or irregular patterns. It would also include tools for setting savings goals, managing debts with efficient strategies, reminding users of bill payments, and participating in financial challenges. Additionally, it would offer financial education, gamification, and potential integrations with investment platforms or cryptocurrencies, becoming a comprehensive financial assistant.
-2. **Food Waste App**: Una aplicación diseñada para reducir el desperdicio de comida en Bogotá conectando a consumidores con restaurantes, panaderías y cafeterías que tienen alimentos que ya no van a utilizar y siguen teniendo un buen estado. Con esta aplicación los negocios pueden registrar su excedente diario de comida en la app, permitiendo a los usuarios ver opciones disponibles en tiempo real. Los clientes pueden adquirir estos alimentos a precios reducidos o incluso de forma gratuita, ayudando a disminuir el desperdicio y fomentando un consumo más sostenible. Una aplicación ideal para quienes buscan opciones económicas y responsables con el medio ambiente.
-3.  **Campus Interactive Map Application**: Una aplicación de mapa interactivo diseñada para ayudar a estudiantes, personal y visitantes a orientarse dentro del campus, encontrar lugares para comer, estudiar o relajarse, y acceder a información útil sobre eventos y servicios. Con características como navegación GPS en tiempo real, rutas accesibles, recomendaciones personalizadas y guías con realidad aumentada, mejora la experiencia diaria en el campus y fomenta una mayor exploración y aprovechamiento de sus instalaciones. Ideal para nuevos usuarios o para quienes desean optimizar su tiempo y descubrir lo mejor del entorno universitario.
-4.  **Networking App**: Cuando las personas asisten a meetups, reuniones, universidades o cualquier entorno nuevo donde se busca conectar con otros, enfrentan un desafío común: iniciar conversaciones y generar conexiones significativas. Ya sea para hacer amigos o establecer relaciones profesionales, romper el hielo puede ser difícil y muchas oportunidades de networking se pierden por la falta de un punto de partida adecuado.
+List the **4 selected problems** from O1.  
 
----
+1. **Finances App:** A financial app designed for students and young adults to facilitate money management by promoting healthy financial habits. The application would allow users to track expenses, create personalized budgets using rules like the 50-30-20 rule, and generate detailed reports. With bank integration, users could automate transaction tracking and receive alerts about spending limits or irregular patterns. It would also include tools for setting savings goals, managing debts with efficient strategies, reminding users of bill payments, and participating in financial challenges. Additionally, it would offer financial education, gamification, and potential integrations with investment platforms or cryptocurrencies, becoming a comprehensive financial assistant.  
 
-### 2️⃣ Estructura de la Entrevista
+2. **Food Waste App:** An app designed to reduce food waste in Bogotá by connecting consumers with restaurants, bakeries, and cafés that have surplus food still in good condition. With this app, businesses can list their daily surplus, allowing users to see available options in real time. Customers can acquire these foods at reduced prices or even for free, helping to decrease waste and promote more sustainable consumption. This app is ideal for those looking for economical and environmentally responsible options.  
 
-* [Estructura de las entrevistas](Estructura-Entrevistas) 
+3. **Campus Interactive Map Application:** An interactive map app designed to help students, staff, and visitors navigate the campus, find places to eat, study, or relax, and access useful information about events and services. Features like real-time GPS navigation, accessible routes, personalized recommendations, and augmented reality guides enhance the daily campus experience and encourage greater exploration and utilization of its facilities. Ideal for newcomers or those looking to optimize their time and discover the best of the university environment.  
 
+4. **Networking App:** When people attend meetups, gatherings, universities, or any new setting where they seek to connect with others, they often face a common challenge: starting conversations and forming meaningful connections. Whether for making friends or establishing professional relationships, breaking the ice can be tough, and many networking opportunities are missed due to the lack of an appropriate starting point.  
 
----
+---  
 
-### 3️⃣ Resumen de Entrevistas 
+### 2️⃣ Interview Structure  
 
-* [Resumen De Entrevistas](Resumen-Entrevistas)
+* [Interview Structure](Interview-Structure)  
 
----
+---  
 
-### 4️⃣ Identificación de Situaciones
+### 3️⃣ Interview Summary  
 
-* [Identificacion de situaciones](Identificacion-De-Situaciones)
+* [Interview Summary](Interview-Summary)  
 
----
+---  
 
-### 5️⃣ Journey Maps
+### 4️⃣ Situation Identification  
 
+* [Situation Identification](Situation-Identification)  
 
-* [Journey Map 1]()
-* [Journey Map 2]()
+---  
 
+### 5️⃣ Journey Maps  
 
+* [Journey Map 1]()  
+* [Journey Map 2]()  
 
----
+---  
 
-### 6️⃣ Proceso de Lluvia de Ideas
+### 6️⃣ Brainstorming Process  
 
+* [Brainstorming Process](Brainstorming-Process)  
 
-* [Lluvia De Ideas](Lluvia-De-Ideas)  
+---  
 
----
+### 7️⃣ Prototype and Video  
 
-### 7️⃣ Prototipo y Video
+* [Video Link]()  
 
-* [Link Del Video]()  
-
----
 
 
