@@ -2,7 +2,7 @@
 
 ## Introducción  
 1. **Presentación Personal:**  
-   "Hola, soy [tu nombre], y estoy trabajando en una aplicación para mejorar la experiencia de navegación dentro del campus. Gracias por participar en esta entrevista."  
+   "Hola, soy Santiago, y estoy trabajando en una aplicación para mejorar la experiencia de navegación dentro del campus. Gracias por participar en esta entrevista."  
 
 2. **Propósito de la Entrevista:**  
    "Quiero aprender sobre tus necesidades y retos al moverte por el campus de la universidad y sus alrededores, esto con el fin de diseñar algo que realmente te sea útil."  
