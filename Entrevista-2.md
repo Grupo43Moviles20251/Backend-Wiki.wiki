@@ -1,9 +1,9 @@
-# Estructura de la Entrevista sobre Desperdicio de Alimentos (Food Waste)
+# Estructura Entrevista Food Waste
 
-## 1. Introducción y Consentimiento  
+## 1. Introducción
 
 ### **Presentación Personal**  
-**Propósito:** Presentar al entrevistador y generar empatía con el entrevistado.  
+**Propósito:** Realizar uan presentación y generar empatía con el entrevistado.  
 
 ### **Propósito de la Entrevista**  
 **Propósito:** Explicar el objetivo de la entrevista, que es comprender mejor el problema del desperdicio de alimentos desde la perspectiva del entrevistado.  
@@ -16,8 +16,8 @@
 ## 2. Conociendo al Entrevistado  
 
 ### **Pregunta 1:**  
-**Texto:** *"¿Podrías contarnos un poco sobre ti y tu relación con la compra y el consumo de alimentos?"*  
-**Propósito:** Conocer el perfil del entrevistado y su experiencia con la adquisición y consumo de alimentos.  
+**Texto:** *"¿Podrías contarnos un poco sobre como es tu relación con la compra y el consumo de alimentos?"*  
+**Propósito:** Conocer el perfil del entrevistado y su forma de adquirir y consumir alimentos.  
 
 ### **Pregunta 2:**  
 **Texto:** *"¿Cuánto tiempo dedicas a la planificación de tus comidas y compras de supermercado?"*  
@@ -29,7 +29,7 @@
 
 ### **Pregunta 3:**  
 **Texto:** *"¿Cuáles crees que son las principales razones por las que se desperdicia comida en tu hogar o en tu entorno?"*  
-**Propósito:** Identificar los factores que contribuyen al desperdicio de alimentos desde la perspectiva del entrevistado.  
+**Propósito:** Identificar los factores que facilitan el desperdicio de alimentos desde la perspectiva del entrevistado.  
 
 ### **Pregunta 4:**  
 **Texto:** *"¿Te ha pasado que compras alimentos y terminan en la basura sin haber sido consumidos? ¿Cuáles suelen ser esos alimentos?"*  
