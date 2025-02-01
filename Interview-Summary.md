@@ -1,28 +1,27 @@
-# 📌 Resumen de Entrevistas - MicroSprint 2  
+# 📌 Interview Summary - MicroSprint 2  
 
-En esta sección se presenta el resumen de las entrevistas realizadas. A continuación, se proporcionan los enlaces a los audios y las transcripciones correspondientes.  
+This section presents a summary of the interviews conducted. Below, you will find links to the corresponding audio recordings and transcripts.  
 
 ## 🎤 Individual Interviews  
 
-### Entrevista 1 - Leonardo 
-- **Interview Audios**: [Escuchar audio](Interview-1-Leo)  
+### Interview 1 - Leonardo  
+- **Interview Audio**: [Listen to audio](Interview-1-Leo)  
 
-### Entrevista 2 - Francois
-- **Audio de la Entrevista**: [Escuchar audio](audio/Entrevista_2.mp3)  
+### Interview 2 - Francois  
+- **Interview Audio**: [Listen to audio](audio/Entrevista_2.mp3)  
 
-### Entrevista 3 - Santiago Molina
-- **Audio de la Entrevista**: [Escuchar audio](audio/Entrevista_3.mp3)  
+### Interview 3 - Santiago Molina  
+- **Interview Audio**: [Listen to audio](audio/Entrevista_3.mp3)  
 
-### Entrevista 4 - Josue 
-- **Audio de la Entrevista**: [Escuchar audio](https://github.com/user-attachments/assets/07c74a34-74e0-4ad2-8d11-f1c2cbb3838e) 
+### Interview 4 - Josue  
+- **Interview Audio**: [Listen to audio](Interview-4-Josue)  
 
+---  
 
----
+## 🎤 Interview Summary  
 
-## 🎤 Resumen de Entrevistas  
+- **Conclusion**: [Listen to audio]()  
 
-- **Conclusión**: [Escuchar Audio]()
+---  
 
----
-
-Cada entrevista está documentada con su respectivo audio y transcripción. Los enlaces llevan directamente a los archivos correspondientes para su revisión.
+Each interview is documented with its corresponding audio and transcript. The links lead directly to the respective files for review.  
