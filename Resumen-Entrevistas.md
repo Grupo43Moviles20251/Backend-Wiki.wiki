@@ -21,7 +21,7 @@ En esta sección se presenta el resumen de las entrevistas realizadas. A continu
 
 ## 🎤 Resumen de Entrevistas  
 
-- **Conclusion"": [Escuchar Audio]()
+- **Conclusión**: [Escuchar Audio]()
 
 ---
 
