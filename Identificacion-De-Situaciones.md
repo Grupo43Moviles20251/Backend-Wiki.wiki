@@ -4,32 +4,33 @@ En este entregable, se presentan las **cuatro situaciones completas** identifica
 
 
 
-## 📋 Situaciones Identificadas
+## 📋 Identified Situations
 
-### **Entrevista 1 - Leonardo**  
+### **Interview 1 - Leonardo**  
+
 1. **Situación 1**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
+   - **What**: Difficulty in accurately tracking daily expenses.  
+   - **How**: Laura tries to manually record her expenses, but since it requires constant effort, she often forgets or stops doing it when she gets busy with other activities.  
+   - **Why**: The lack of an automated system to record transactions leads to losing track of small, everyday expenses, making it hard to maintain precise control over her finances.  
+   - **Who**: Laura.  
 
 2. **Situación 2**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
+   - **What**: Challenges in setting and meeting savings goals due to variable income.  
+   - **How**: Without a fixed monthly income, Laura finds it difficult to allocate specific percentages for savings because some months she has more funds while in others she has less.  
+   - **Why**: The uncertainty regarding the amount of money available each month prevents the establishment of consistent financial routines, leading to a day-to-day living approach that hinders structured saving.  
+   - **Who**: Laura.  
 
 3. **Situación 3**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
+   - **What**: Technical problems with the financial apps she currently uses.  
+   - **How**: Laura experiences app crashes and issues with card functionalities, which sometimes result in unexpected charges or difficulties completing transactions.  
+   - **Why**: System instability and technical failures reduce trust in the apps and complicate effective financial management.  
+   - **Who**: Laura.  
 
 4. **Situación 4**  
-   - **What**: Descripción del problema/situación.  
-   - **How**: Cómo ocurre la situación o qué acciones desencadenan el problema.  
-   - **Why**: Razones detrás de la situación.  
-   - **Who**: Quien es el que se habla.  
+   - **What**: Lack of automatic notifications and reminders to help manage her budget.  
+   - **How**: The absence of personalized alerts means that Laura does not receive warnings when nearing her budget limits or when she forgets to log transactions.  
+   - **Why**: Without automated integration with her bank or a notification system, small expenses are easily overlooked, leading to disorganized spending and difficulties in achieving savings goals.  
+   - **Who**: Laura.
 
 ---
 
