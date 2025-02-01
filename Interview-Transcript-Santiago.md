@@ -2,7 +2,7 @@
 
 ## 🔊 Listen to the complete audio (Spanish)
 
-🔗 [Listen the audio]()
+🔗 [Listen the audio](https://vocaroo.com/10bPAeU2wNw4)
 
 # Interview Transcription: Santiago (Interviewer) and Luis (Interviewee)
 
