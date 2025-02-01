@@ -4,10 +4,10 @@ This section documents the interviews conducted for MicroSprint 2. Each team mem
 
 ## 📋 Interview Structure  
 
-   - [Interview 1 (Leonardo)](Entrevista-1)  
-   - [Interview 2 (Francois)](Entrevista-2)  
-   - [Interview 3 (Santiago Molina)](Entrevista-3)  
-   - [Interview 4 (Josue)](Entrevista-4)  
+   - [Interview 1 (Leonardo)](Interview-1)  
+   - [Interview 2 (Francois)](Interview-2)  
+   - [Interview 3 (Santiago Molina)](Interview-3)  
+   - [Interview 4 (Josue)](Interview-4)  
 
 It can be verified that each member conducted at least one interview through the corresponding audio, which is available in the following deliverable.  
 
