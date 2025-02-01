@@ -2,13 +2,7 @@
 
 ## 🔊 Escuchar el Audio
 
-<!-- Opción 1: Insertar audio desde un archivo en el repositorio -->
-<audio controls>
-  <source src="Entrevista.m4a" type="audio/mp4">
-  Tu navegador no soporta el elemento de audio. 
-  [Descargar el audio](media/audio.mp3)
-</audio>
-
+🔗 [Escuchar el audio en Vocaroo](https://voca.ro/1frmD5GwOcQ6)
 
 ## 📝 Transcripción
 
