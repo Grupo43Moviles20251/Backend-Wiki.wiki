@@ -9,9 +9,15 @@
 - A group brainstorming session was held, where ideas were generated using a collaborative workspace board.  
 - Through interviews and research, the ideas were grounded in verifiable data and focused on addressing the specific challenges identified.
 
+
+![image](https://github.com/user-attachments/assets/fe533646-4637-4a93-8ef1-de96194ba536)
+
+
 ### **Step 3: Evaluating and Filtering Ideas**  
 - After the brainstorming session, a method was developed to evaluate which ideas resonated best with the team.  
 - The team voted for the four most favored ideas, allowing us to gather diverse perspectives and make informed conclusions about the solutions.
+
+![image](https://github.com/user-attachments/assets/cf3c0aab-f0b8-46dc-974a-ed67a240f137)
 
 ### **Step 4: Refining the Best Solutions**  
 - Based on the votes, the ideas that received the most support were selected.  
