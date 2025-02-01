@@ -3,13 +3,16 @@
 ## 1. Introducción
 
 ### **Presentación Personal**  
-**Propósito:** Realizar uan presentación y generar empatía con el entrevistado.  
+**Propósito:** Realizar uan presentación y generar empatía con el entrevistado.
+**Texto:** "Hola, mi nombre es Francois y estoy realizando una investigación sobre el desperdicio de alimentos. Me gustaría hacerte algunas preguntas para conocer tu perspectiva y experiencia sobre este tema."  
 
 ### **Propósito de la Entrevista**  
-**Propósito:** Explicar el objetivo de la entrevista, que es comprender mejor el problema del desperdicio de alimentos desde la perspectiva del entrevistado.  
+**Propósito:** Explicar el objetivo de la entrevista, que es comprender mejor el problema del desperdicio de alimentos desde la perspectiva del entrevistado. 
+**Texto:** "El objetivo de esta entrevista es entender mejor cómo las personas perciben y manejan el desperdicio de alimentos en su vida diaria y como se podria solucionar." 
 
 ### **Permiso para Grabar**  
 **Propósito:** Obtener el consentimiento del entrevistado para grabar la conversación, asegurando que los datos serán utilizados solo con fines académicos.  
+**Texto:** ¿estás de acuerdo en que grabe esta entrevista? Solo será utilizada con fines académicos."
 
 ---
 
