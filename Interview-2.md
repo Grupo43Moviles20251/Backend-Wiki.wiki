@@ -1,84 +1,85 @@
-# Estructura Entrevista Food Waste
+# **Interview Structure – Food Waste**
 
-## 1. Introducción
+## **1. Introduction**
 
-### **Presentación Personal**  
-**Propósito:** Realizar uan presentación y generar empatía con el entrevistado.
+### **Personal Introduction**
+**Purpose:** To introduce oneself and build rapport with the interviewee.
 
-**Texto:** "Hola, mi nombre es Francois y estoy realizando una investigación sobre el desperdicio de alimentos. Me gustaría hacerte algunas preguntas para conocer tu perspectiva y experiencia sobre este tema."  
+**Text:** "Hola, mi nombre es Francois y estoy realizando una investigación sobre el desperdicio de alimentos. Me gustaría hacerte algunas preguntas para conocer tu perspectiva y experiencia sobre este tema."
 
-### **Propósito de la Entrevista**  
-**Propósito:** Explicar el objetivo de la entrevista, que es comprender mejor el problema del desperdicio de alimentos desde la perspectiva del entrevistado. 
+### **Purpose of the Interview**
+**Purpose:** To explain the objective of the interview, which is to better understand the issue of food waste from the interviewee's perspective.
 
-**Texto:** "El objetivo de esta entrevista es entender mejor cómo las personas perciben y manejan el desperdicio de alimentos en su vida diaria y como se podria solucionar." 
+**Text:** "El objetivo de esta entrevista es entender mejor cómo las personas perciben y manejan el desperdicio de alimentos en su vida diaria y cómo se podría solucionar."
 
-### **Permiso para Grabar**  
-**Propósito:** Obtener el consentimiento del entrevistado para grabar la conversación, asegurando que los datos serán utilizados solo con fines académicos.  
-**Texto:** ¿estás de acuerdo en que grabe esta entrevista? Solo será utilizada con fines académicos."
+### **Permission to Record**
+**Purpose:** To obtain the interviewee’s consent to record the conversation, ensuring that the data will only be used for academic purposes.
 
----
-
-## 2. Conociendo al Entrevistado  
-
-### **Pregunta 1:**  
-**Texto:** *"¿Podrías contarnos un poco sobre como es tu relación con la compra y el consumo de alimentos?"*  
-**Propósito:** Conocer el perfil del entrevistado y su forma de adquirir y consumir alimentos.  
-
-### **Pregunta 2:**  
-**Texto:** *"¿Cuánto tiempo dedicas a la planificación de tus comidas y compras de supermercado?"*  
-**Propósito:** Identificar si el entrevistado tiene hábitos de planificación o si realiza compras y consumo sin estructura.  
+**Text:** "¿Estás de acuerdo en que grabe esta entrevista? Solo será utilizada con fines académicos."
 
 ---
 
-## 3. Identificación del Problema  
+## **2. Getting to Know the Interviewee**
 
-### **Pregunta 3:**  
-**Texto:** *"¿Cuáles crees que son las principales razones por las que se desperdicia comida en tu hogar o en tu entorno?"*  
-**Propósito:** Identificar los factores que facilitan el desperdicio de alimentos desde la perspectiva del entrevistado.  
+### **Question 1:**  
+**Text:** *"¿Podrías contarnos un poco sobre cómo es tu relación con la compra y el consumo de alimentos?"*  
+**Purpose:** To understand the interviewee's profile and their approach to purchasing and consuming food.
 
-### **Pregunta 4:**  
-**Texto:** *"¿Te ha pasado que compras alimentos y terminan en la basura sin haber sido consumidos? ¿Cuáles suelen ser esos alimentos?"*  
-**Propósito:** Detectar patrones en los alimentos más desperdiciados y las causas detrás de ello.  
-
-### **Pregunta 5:**  
-**Texto:** *"¿Cómo te sientes cuando tienes que desechar alimentos?"*  
-**Propósito:** Comprender la percepción emocional del entrevistado respecto al desperdicio de comida.  
+### **Question 2:**  
+**Text:** *"¿Cuánto tiempo dedicas a la planificación de tus comidas y compras de supermercado?"*  
+**Purpose:** To identify whether the interviewee follows structured planning habits or makes purchases and consumes food without a clear structure.
 
 ---
 
-## 4. Soluciones Actuales y Experiencias Previas  
+## **3. Identifying the Problem**
 
-### **Pregunta 6:**  
-**Texto:** *"¿Has intentado reducir el desperdicio de alimentos en tu hogar? ¿Qué estrategias has implementado?"*  
-**Propósito:** Conocer si el entrevistado ya ha adoptado alguna solución y qué tan efectivas han sido.  
+### **Question 3:**  
+**Text:** *"¿Cuáles crees que son las principales razones por las que se desperdicia comida en tu hogar o en tu entorno?"*  
+**Purpose:** To identify the factors contributing to food waste from the interviewee’s perspective.
 
-### **Pregunta 7:**  
-**Texto:** *"¿Has utilizado alguna aplicación, método o estrategia para reducir el desperdicio de alimentos? ¿Cómo fue tu experiencia?"*  
-**Propósito:** Entender si el entrevistado ha utilizado herramientas digitales o estrategias organizativas para minimizar el desperdicio.  
+### **Question 4:**  
+**Text:** *"¿Te ha pasado que compras alimentos y terminan en la basura sin haber sido consumidos? ¿Cuáles suelen ser esos alimentos?"*  
+**Purpose:** To detect patterns in the most wasted foods and the reasons behind them.
 
----
-
-## 5. Necesidades y Posibles Soluciones  
-
-### **Pregunta 8:**  
-**Texto:** *"Si existiera una aplicación o herramienta para ayudarte a reducir el desperdicio de alimentos, ¿qué funcionalidades te gustaría que tuviera?"*  
-**Propósito:** Recoger ideas sobre posibles soluciones tecnológicas que podrían ser útiles para el entrevistado.  
-
-### **Pregunta 9:**  
-**Texto:** *"¿Cómo crees que una mejor planificación de compras o un mejor almacenamiento de los alimentos podría ayudarte a reducir el desperdicio?"*  
-**Propósito:** Explorar enfoques que podrían ser efectivos según la perspectiva del entrevistado.  
-
-### **Pregunta 10:**  
-**Texto:** *"¿Qué incentivos crees que podrían motivar a las personas a reducir el desperdicio de alimentos?"*  
-**Propósito:** Identificar qué factores podrían incentivar un cambio de comportamiento respecto al desperdicio de comida.  
+### **Question 5:**  
+**Text:** *"¿Cómo te sientes cuando tienes que desechar alimentos?"*  
+**Purpose:** To understand the interviewee’s emotional perception of food waste.
 
 ---
 
-## 6. Cierre de la Entrevista  
+## **4. Current Solutions and Previous Experiences**
 
-### **Pregunta 11:**  
-**Texto:** *"¿Te gustaría agregar algo más sobre tu experiencia o ideas sobre cómo reducir el desperdicio de alimentos?"*  
-**Propósito:** Dar al entrevistado la oportunidad de compartir ideas adicionales que puedan ser relevantes.  
+### **Question 6:**  
+**Text:** *"¿Has intentado reducir el desperdicio de alimentos en tu hogar? ¿Qué estrategias has implementado?"*  
+**Purpose:** To determine if the interviewee has already adopted any solutions and how effective they have been.
 
-### **Agradecimiento**  
-**Propósito:** Agradecer al entrevistado por su tiempo y participación en la entrevista.  
+### **Question 7:**  
+**Text:** *"¿Has utilizado alguna aplicación, método o estrategia para reducir el desperdicio de alimentos? ¿Cómo fue tu experiencia?"*  
+**Purpose:** To understand if the interviewee has used digital tools or organizational strategies to minimize waste.
+
+---
+
+## **5. Needs and Potential Solutions**
+
+### **Question 8:**  
+**Text:** *"Si existiera una aplicación o herramienta para ayudarte a reducir el desperdicio de alimentos, ¿qué funcionalidades te gustaría que tuviera?"*  
+**Purpose:** To gather ideas about possible technological solutions that could be useful for the interviewee.
+
+### **Question 9:**  
+**Text:** *"¿Cómo crees que una mejor planificación de compras o un mejor almacenamiento de los alimentos podría ayudarte a reducir el desperdicio?"*  
+**Purpose:** To explore approaches that could be effective from the interviewee’s perspective.
+
+### **Question 10:**  
+**Text:** *"¿Qué incentivos crees que podrían motivar a las personas a reducir el desperdicio de alimentos?"*  
+**Purpose:** To identify factors that could encourage behavioral changes regarding food waste.
+
+---
+
+## **6. Closing the Interview**
+
+### **Question 11:**  
+**Text:** *"¿Te gustaría agregar algo más sobre tu experiencia o ideas sobre cómo reducir el desperdicio de alimentos?"*  
+**Purpose:** To give the interviewee the opportunity to share additional ideas that may be relevant.
+
+### **Gratitude**  
+**Purpose:** To thank the interviewee for their time and participation in the interview.
