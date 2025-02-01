@@ -72,14 +72,5 @@
   - **Texto:** "Entre las opciones de diseño y funcionalidades, ¿qué es lo más importante para ti: la simplicidad de uso, la personalización o la inclusión de funciones avanzadas?"
   - **Propósito:** Priorizar las preferencias del usuario en términos de usabilidad y funcionalidades, ayudando a enfocar el desarrollo de la app en lo que realmente importa.
 
-- **Pregunta 11:**  
-  - **Texto:** "¿Hay alguna función o aspecto adicional que consideres crucial para que la app te ayude a mejorar tu salud financiera?"
-  - **Propósito:** Brindar espacio para que el entrevistado aporte ideas o necesidades adicionales que no se hayan abordado, garantizando una visión completa de sus expectativas.
 
----
 
-## 7. Cierre y Retroalimentación Final
-
-- **Pregunta 12:**  
-  - **Texto:** "¿Tienes algún comentario, sugerencia o experiencia adicional que te gustaría compartir sobre la gestión de tus finanzas o sobre lo que esperas de una app financiera?"
-  - **Propósito:** Permitir al usuario expresar cualquier idea o detalle extra que pueda enriquecer la comprensión del problema y las posibles soluciones, cerrando la entrevista de forma abierta y colaborativa.
