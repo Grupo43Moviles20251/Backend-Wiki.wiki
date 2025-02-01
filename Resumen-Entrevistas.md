@@ -5,7 +5,7 @@ En esta sección se presenta el resumen de las entrevistas realizadas. A continu
 ## 🎤 Entrevistas individuales  
 
 ### Entrevista 1 - Leonardo 
-- **Audio de la Entrevista**: [Escuchar audio](Entrevista 1 Leo)  
+- **Audio de la Entrevista**: [Escuchar audio](Entrevista-1-Leo)  
 
 ### Entrevista 2 - Francois
 - **Audio de la Entrevista**: [Escuchar audio](audio/Entrevista_2.mp3)  
