@@ -4,7 +4,7 @@
 
 <!-- Opción 1: Insertar audio desde un archivo en el repositorio -->
 <audio controls>
-  <source src="media/audio.mp3" type="audio/mpeg">
+  <source src="Entrevista.m4a" type="audio/m4a">
   Tu navegador no soporta el elemento de audio. 
   [Descargar el audio](media/audio.mp3)
 </audio>
