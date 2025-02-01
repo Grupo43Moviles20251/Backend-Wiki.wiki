@@ -1,6 +1,6 @@
 # 🧠 Brainstorming Process and Derived Solutions (C2)
 
-## 1. Brainstorming Process
+## 1️⃣ Brainstorming Process
 
 ### **Step 1: Identifying the Problem**  
 - Based on the four issues identified from the presented problems, different ideas were generated to help improve these challenges.
@@ -19,7 +19,7 @@
 
 ---
 
-## 2. Derived Solutions
+## 2️⃣ Derived Solutions
 
 ### **Solution 1: Campus Interactive Map Application**  
 - **Description:** This solution aims to assist first-year students in navigating the campus without the need to ask for directions, enhancing their autonomy while moving around.  
@@ -33,6 +33,6 @@
 
 ---
 
-## 3. Conclusion  
+## 3️⃣ Conclusion  
 In conclusion, the proposed solution revolves around creating an assistant or application that enables users to find their way without getting lost or having to ask others. This would be a valuable tool for both students and travelers, offering guidance along with helpful recommendations. The concept of providing location-based assistance is a tangible and practical solution for enhancing navigation.
 
