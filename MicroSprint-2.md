@@ -1,10 +1,10 @@
-# 📌 MicroSprint 2 - Entregables
+# 📌 MicroSprint 2 - Deriverables
 
-Aquí encontrarás la descripción detallada de los entregables para **MS-2**.  
+Here you will find all Deriverables about **MS-2**.  
 
 ---
 
-## 📂 Derivables list
+## 📂 Deriverables list
 
 ### 1️⃣ Problems list 
  
