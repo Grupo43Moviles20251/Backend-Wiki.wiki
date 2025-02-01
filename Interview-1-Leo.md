@@ -5,7 +5,7 @@
 🔗 [Listen in Vocaroo](https://voca.ro/1frmD5GwOcQ6)
 
 
-## 📝 Transcription
+## 📝 Transcription **Translated from spanish**
 
 Leonardo:
 Hello, I’m Leonardo and I’m part of Group 43 of Mobile Application Development. We are developing a possible finance application for students and young adults. Thank you for participating in this interview. The goal of this interview is to better understand your financial habits, identify the challenges you face, and gather ideas on how we could help you manage your money more effectively—perhaps through an app. So, is it alright if we record this interview to analyze it later and make sure we capture all the necessary information?
@@ -76,5 +76,5 @@ Well, I believe that apps need to be very intuitive, especially because some peo
 Leonardo:
 Well, Laura, thank you very much for your time. I’ll let you know if there is any further development regarding this idea. Hopefully, it’s exactly what we’ve been looking for.
 
-**Translated from spanish**
+
 ---
