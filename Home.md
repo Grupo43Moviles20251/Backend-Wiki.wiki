@@ -1,18 +1,16 @@
-# 🏆 Construcción de Aplicaciones Móviles - Grupo 43 
+# 🏆 Mobile Application Development - Group 43  
 
-Bienvenido a la documentación general del proyecto. A continuación se encontrara la información de los diferentes entregables junto con el trabajo de cada integrante del grupo.
+Welcome to the general project documentation. Below, you will find information about the different deliverables along with the contributions of each team member.  
 
+***  
 
-***
-
-
-
-## 🚀 Sprints del Proyecto  
-Cada sprint tiene su propia página con detalles sobre los entregables y contribuciones.
+## 🚀 Project Sprints  
+Each sprint has its own page with details on deliverables and contributions.  
 
 - [Sprint 1](Sprint-1)  
 - [Sprint 2](Sprint-2)  
 - [Sprint 3](Sprint-3)  
 - [Sprint 4](Sprint-4)  
+
 
 
