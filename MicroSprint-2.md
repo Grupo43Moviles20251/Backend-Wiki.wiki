@@ -40,10 +40,11 @@ List the **4 selected problems** from O1.
 
 ### 5️⃣ Journey Maps  
 
-* [Journey Map 1]()  
+* [Journey Map 1](https://github.com/user-attachments/assets/08246fad-75c3-42b3-982e-f0f426720180)  
 * [Journey Map 2]()  
 
 ---  
+
 
 ### 6️⃣ Brainstorming Process  
 
