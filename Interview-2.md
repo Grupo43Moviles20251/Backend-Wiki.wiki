@@ -83,3 +83,4 @@
 
 ### **Gratitude**  
 **Purpose:** To thank the interviewee for their time and participation in the interview.
+**Text:** "Gracias por tu tiempo y por participar en la entrevista."
