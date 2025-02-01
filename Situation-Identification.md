@@ -63,28 +63,28 @@ In this deliverable, the **four complete situations** identified from the interv
 ### **Interview 3 - Santiago Molina**  
 
 1. **Situation 1**  
-   - **What**: Description of the problem/situation.  
-   - **How**: How the situation occurs or what actions trigger the problem.  
-   - **Why**: Reasons behind the situation.  
-   - **Who**: Who is being discussed.  
+   - **What**: Luis, a 19-year-old systems engineering student, struggles to find a building on campus. 
+   - **How**: He checks his phone and walks back and forth, looking frustrated and anxious.
+   - **Why**: As a first-year student, he is unfamiliar with the campus layout and finds online maps unclear.
+   - **Who**: Luis .
 
 2. **Situation 2**  
-   - **What**: Description of the problem/situation.  
-   - **How**: How the situation occurs or what actions trigger the problem.  
-   - **Why**: Reasons behind the situation.  
-   - **Who**: Who is being discussed.  
+   - **What**: Luis looks for a quiet study space but only finds occupied or unsuitable ones.
+   - **How**: He hurries from building to building, visibly tired and frustrated.
+   - **Why**: He doesn’t know which spaces are available, wasting time she could use to prepare for an exam.
+   - **Who**: Luis.
 
 3. **Situation 3**  
-   - **What**: Description of the problem/situation.  
-   - **How**: How the situation occurs or what actions trigger the problem.  
-   - **Why**: Reasons behind the situation.  
-   - **Who**: Who is being discussed.  
+   - **What**: Luis is hungry and trying to find the nearest cafeteria.
+   - **How**: HHe struggles to read an outdated campus map and walks in circles, looking stressed and impatient.  
+   - **Why**: The lack of clear information about cafeteria locations delays him, increasing frustration.  
+   - **Who**: Luis 
 
 4. **Situation 4**  
-   - **What**: Description of the problem/situation.  
-   - **How**: How the situation occurs or what actions trigger the problem.  
-   - **Why**: Reasons behind the situation.  
-   - **Who**: Who is being discussed.  
+   - **What**: Luis searches for a route to her building.
+   - **How**: He stops frequently, looking worried and discouraged, unable to find ramps or elevators.
+   - **Why**: The campus lacks clear information about accessible routes, leaving her feeling excluded. 
+   - **Who**: Luis
 
 ---
 
