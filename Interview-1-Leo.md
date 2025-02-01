@@ -1,10 +1,14 @@
-# 🎙️ Archivo de Audio y Transcripción
+# 🎙️ Audio archive and transcription
 
-## 🔊 Escuchar el Audio
+## 🔊 Listen to the complete audio
 
-🔗 [Escuchar el audio en Vocaroo](https://voca.ro/1frmD5GwOcQ6)
+🔗 [Listen in Vocaroo](https://voca.ro/1frmD5GwOcQ6)
 
-## 📝 Transcripción
+##  Listen to the summary audio
+
+🔗 [Listen in Vocaroo](https://voca.ro/1frmD5GwOcQ6)
+
+## 📝 Transcription
 
 Hola, soy Leonardo y hago parte del Grupo 43 de Desarrollo de Aplicaciones Móviles. Estamos desarrollando una posible aplicación de finanzas para los estudiantes y jóvenes adultos. Te agradezco por participar en esta entrevista. El objetivo de esta entrevista es conocer mejor los hábitos financieros, identificar cuáles desafíos enfrentas y recoger ideas sobre cómo podríamos ayudarte a gestionar tu dinero de una manera más efectiva, quizás mediante una aplicación. Entonces, ¿te parece bien si grabamos esta entrevista para poder analizarla y asegurarnos de que vamos a capturar toda la información que necesitamos? Claro que sí. Listo. 
 
