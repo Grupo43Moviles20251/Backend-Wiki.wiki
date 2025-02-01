@@ -36,7 +36,7 @@ In this deliverable, the **four complete situations** identified from the interv
 
 1. **Situation 1**  
    - **What**: Food is wasted because it expires or goes bad before being consumed.  
-   - **How**: Claudia buys food for the household, but sometimes it stays in the fridge and is forgotten, leading to its expiration. She only realizes that some food has gone bad when it's already too late, prompting her to throw it away..  
+   - **How**: Claudia buys food for the household, but sometimes it stays in the fridge and is forgotten, leading to its expiration. She only realizes that some food has gone bad when it's already too late, prompting her to throw it away. 
    - **Why**: Lack of awareness or attention to food expiration dates, and sometimes forgetting about items in the fridge.  
    - **Who**: Claudia.  
 
