@@ -24,6 +24,7 @@ Here you will find all the deliverables for **MS-3**.
 📎 [Empathy Map-1]() 
 📎 [Empathy Map-2]() 
 📎 [Empathy Map-3]()  
+📎 [Empathy Map-4]()  
 
 ---  
 
