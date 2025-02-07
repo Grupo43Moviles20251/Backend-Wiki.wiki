@@ -21,7 +21,9 @@ Here you will find all the deliverables for **MS-3**.
 
 ### 3️⃣ Empathy Maps  
 
-📎 [Empathy Map-1]() 
+📎 [Empathy Map-1](
+![image](https://github.com/user-attachments/assets/9d203d59-59b1-4002-bdbb-9303ddeddbc9)
+) 
 📎 [Empathy Map-2]() 
 📎 [Empathy Map-3]()  
 📎 [Empathy Map-4]()  
