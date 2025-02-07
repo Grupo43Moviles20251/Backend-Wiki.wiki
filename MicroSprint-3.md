@@ -22,7 +22,7 @@ Here you will find all the deliverables for **MS-3**.
 ### 3️⃣ Empathy Maps  
 
 📎 [Empathy Map-1](https://github.com/user-attachments/assets/9d203d59-59b1-4002-bdbb-9303ddeddbc9) 
-📎 [Empathy Map-2]() 
+📎 [Empathy Map-2](https://github.com/Grupo43Moviles20251/Backend/blob/705f9fd1b2f146dcd6e86ae4e64fb331fbb8180e/WhatsApp%20Image%202025-02-07%20at%2013.21.25.jpeg) 
 📎 [Empathy Map-3]()  
 📎 [Empathy Map-4]()  
 
