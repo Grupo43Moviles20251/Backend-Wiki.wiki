@@ -30,7 +30,7 @@ Here you will find all the deliverables for **MS-3**.
 
 ### 4️⃣ Personas  
 
-📎 [Persona-1]()  
+📎 [Persona-1](https://github.com/Grupo43Moviles20251/Backend/blob/main/Docs/persona%20pedro.png?raw=true)  
 📎 [Persona-2]()  
 
 ---  
