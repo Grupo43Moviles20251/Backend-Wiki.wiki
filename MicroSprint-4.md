@@ -35,7 +35,7 @@ A mobile application that connects restaurants and food businesses with consumer
 
 ### 4️⃣ Context Canvas 
 
-📎 [Conext Canvas] () 
+📎 [Conext Canvas]() 
 
 ---  
 
