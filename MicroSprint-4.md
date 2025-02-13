@@ -21,7 +21,7 @@ A mobile application that connects restaurants and food businesses with consumer
 ### 2️⃣ Analytics PERSONA 
 
 
-📎 [Persona](Analitycs-Persona)
+📎 [Persona](Analytics-Persona)
 
 ---  
 
