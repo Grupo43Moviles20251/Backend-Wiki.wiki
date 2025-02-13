@@ -8,7 +8,13 @@ Here you will find all the deliverables for **MS-4**.
 
 ### 1️⃣ Description of the problem and proposed solution
 
-zzzz 
+#### Problem Description
+
+Every day, restaurants, bakeries, and cafés discard large amounts of perfectly edible food due to overproduction or unsold inventory. This contributes to food waste, financial losses for businesses, and missed opportunities for consumers who seek affordable, high-quality meals.
+
+#### Proposed Solution
+
+A mobile application that connects restaurants and food businesses with consumers looking for discounted surplus food. Restaurants can list surplus meals at lower prices, reducing waste and recovering costs, while users get high-quality food at an affordable price, promoting sustainability and savings.
 
 ---  
 
