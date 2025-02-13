@@ -8,14 +8,14 @@ Here you will find all the deliverables for **MS-4**.
 
 ### 1️⃣ Description of the problem and proposed solution
 
-📎 [Description](new page) 
+zzzz 
 
 ---  
 
 ### 2️⃣ Analytics PERSONA 
 
 
-📎 [Decision Process](Decision-Process-MS3)  
+📎 [PERSONA]()  
 
 ---  
 
