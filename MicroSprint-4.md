@@ -42,7 +42,26 @@ A mobile application that connects restaurants and food businesses with consumer
 ### 5️⃣ Business questions 
 
 
-📎 [Questions]()  
+# Analytics Engine Questions for the Food Waste App
+
+## Type 1 – App's Telemetry
+- **¿Cuál es el porcentaje de sesiones en las que la aplicación experimenta un crash?**
+
+## Type 2 – Direct User Experience Improvement
+1. **¿Cuánto tiempo promedio invierte un usuario navegando por las ofertas de alimentos en la aplicación?**
+2. **¿Cuál es la tasa de conversión de notificaciones de ofertas en compras efectivas?**
+3. **¿Qué tan efectivos son los filtros de ubicación para facilitar la búsqueda de ofertas de alimentos?**
+4. **¿Cuál es el tiempo promedio transcurrido entre que un usuario recibe una notificación de oferta y realiza una compra?**
+
+## Type 3 – Features Analysis
+- **¿Cuántas solicitudes de nuevas funcionalidades están siendo enviadas por los usuarios, según sus comentarios y análisis de comportamiento?**
+
+## Type 4 – Benefits from Data
+- **¿Qué tipos de alimentos son los más desperdiciados por los usuarios en diferentes regiones y cómo podemos monetizar esta información con supermercados o productores de alimentos?**
+
+## Type 5 – Mixed
+- **¿Cuáles son los puntos de interacción dentro de la aplicación donde los usuarios pasan más tiempo y cómo podemos aprovechar estos espacios para mejorar la experiencia del usuario y aumentar ingresos por publicidad o alianzas estratégicas?**
+
 
 ---  
 
