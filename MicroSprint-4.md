@@ -21,9 +21,7 @@ A mobile application that connects restaurants and food businesses with consumer
 ### 2️⃣ Analytics PERSONA 
 
 
-📎 [Persona](
-![AnalitcsPersona drawio](https://github.com/user-attachments/assets/77728420-b19e-46ce-9dc6-5d0fa4f2943c)
-)  
+📎 [Persona]()
 
 ---  
 
