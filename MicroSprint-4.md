@@ -51,7 +51,9 @@ A mobile application that connects restaurants and food businesses with consumer
 4. **¿Cuál es el tiempo promedio transcurrido entre que un usuario recibe una notificación de oferta y realiza una compra?**
 
 ### Type 3 – Features Analysis
-- **¿Cuántas solicitudes de nuevas funcionalidades están siendo enviadas por los usuarios, según sus comentarios y análisis de comportamiento?**
+1. **¿Cuáles son las funcionalidades de la aplicación que los usuarios utilizan con menor frecuencia?**
+2. **¿Cuáles son las características más solicitadas por los usuarios en los comentarios y valoraciones de la aplicación?**
+3. **¿Qué funcionalidad nueva sugieren mayoritariamente los usuarios, basándose en sus comentarios y análisis de comportamiento?**
 
 ### Type 4 – Benefits from Data
 - **¿Qué tipos de alimentos son los más desperdiciados por los usuarios en diferentes regiones y cómo podemos monetizar esta información con supermercados o productores de alimentos?**
