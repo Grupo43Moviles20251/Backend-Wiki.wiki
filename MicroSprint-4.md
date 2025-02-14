@@ -35,7 +35,8 @@ A mobile application that connects restaurants and food businesses with consumer
 
 ### 4️⃣ Context Canvas 
 
-📎 [Conext Canvas]() 
+📎 [Conext Canvas](https://github.com/user-attachments/assets/1aef9090-738a-473e-b06a-661e9119b6bc) 
+
 
 ---  
 
