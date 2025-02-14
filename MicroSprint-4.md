@@ -42,26 +42,25 @@ A mobile application that connects restaurants and food businesses with consumer
 
 ### 5️⃣ Business questions 
 
-### Type 1 – App's Telemetry
-- **¿Cuál es el porcentaje de sesiones en las que la aplicación experimenta un crash?**
+### Type 1 – App's Telemetry  
+- **What is the number of sessions in which the app has crashed in the last month, and which features are causing it?**  
 
-### Type 2 – Direct User Experience Improvement
-1. **¿Cuánto tiempo promedio invierte un usuario navegando por las ofertas de alimentos en la aplicación?**
-2. **¿Cuál es la tasa de conversión de notificaciones de ofertas en compras efectivas?**
-3. **¿Qué tan efectivos son los filtros de ubicación para facilitar la búsqueda de ofertas de alimentos?**
-4. **¿Cuál es el tiempo promedio transcurrido entre que un usuario recibe una notificación de oferta y realiza una compra?**
+### Type 2 – Direct User Experience Improvement  
+1. **What is the average time a user spends browsing food offers in the app?**  
+2. **What is the conversion rate of offer notifications into actual purchases?**  
+3. **How many times in the last month has the user received a notification about a new offer relevant to their preferences?**  
+4. **What is the average time elapsed between a user receiving an offer notification and making a purchase?**  
 
-### Type 3 – Features Analysis
-1. **¿Cuáles son las funcionalidades de la aplicación que los usuarios utilizan con menor frecuencia?**
-2. **¿Cuáles son las características más solicitadas por los usuarios en los comentarios y valoraciones de la aplicación?**
-3. **¿Qué funcionalidad nueva sugieren mayoritariamente los usuarios, basándose en sus comentarios y análisis de comportamiento?**
+### Type 3 – Features Analysis  
+1. **Which app features are used the least by users?**  
+2. **Which features are most requested by users in reviews and ratings?**  
+3. **Which features generate the longest session duration in the app?**  
 
-### Type 4 – Benefits from Data
-- **¿Qué tipos de alimentos son los más desperdiciados por los usuarios en diferentes regiones y cómo podemos monetizar esta información con supermercados o productores de alimentos?**
+### Type 4 – Benefits from Data  
+- **What recurring purchasing and consumption patterns can be identified among users, and how could they be leveraged by partner suppliers or supermarkets?**  
 
-### Type 5 – Mixed
-- **¿Cuáles son los puntos de interacción dentro de la aplicación donde los usuarios pasan más tiempo y cómo podemos aprovechar estos espacios para mejorar la experiencia del usuario y aumentar ingresos por publicidad o alianzas estratégicas?**
-
+### Type 5 – Mixed  
+- **Which moments and screens in the app do users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?**  
 
 ---  
 
