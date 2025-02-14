@@ -28,7 +28,7 @@ A mobile application that connects restaurants and food businesses with consumer
 ### 3️⃣ Problem alternative solution (PAS) 
 
 
-📎 [PAS](New-Page)
+📎 [PAS](PAS)
 
 
 ---  
