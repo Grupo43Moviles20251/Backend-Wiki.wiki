@@ -1,0 +1,4 @@
+| # | Problem | Alternative | Solution |
+|---|---------|------------|----------|
+| 1 | I want to eat something tasty, but restaurant prices in my area are often high, and I don’t know which ones have options within my budget. | I walk around looking for options in cafés and restaurants or check social media, but this takes time, and I don’t always find a place that fits my taste and budget. | A feature that filters restaurants based on the user’s budget, showing affordable options and their prices. |
+| 2 | Sometimes I don’t know where to eat, and it takes me a long time to decide among so many options. | I ask friends or check multiple websites, but I always end up choosing the same places. | A recommendation system based on my preferences and nearby food places, suggesting quick and varied options. |
