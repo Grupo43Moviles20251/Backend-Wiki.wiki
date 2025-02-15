@@ -49,7 +49,7 @@ A mobile application that connects restaurants and food businesses with consumer
 ### 6️⃣ VD Map 
 
 
-📎 [VD Map](https://github.com/Grupo43Moviles20251/Backend/blob/2811c59e4559b5be7e44d5561b37f3a021bc99f8/Docs/vdmap.png)  
+📎 [VD Map](https://github.com/Grupo43Moviles20251/Backend/blob/2811c59e4559b5be7e44d5561b37f3a021bc99f8/Docs/vdmap.png?raw=true)  
 
 📎 [VD Map Drive](https://drive.google.com/file/d/1p9DO3WUPD07hMGa0HAJhmMt111JrkjDJ/view?usp=sharing)  
 
