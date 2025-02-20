@@ -54,9 +54,13 @@ Welcome! Here you will find all the deliverables for **Sprint 1**, organized cle
 ---
 ### 🔄 8. Functional Scenarios 
 
+[Functional Scenarios](Functional-Scenarios)
+
   
 ---
 ### 🔍 9. Quality Scenarios 
+
+[Quality Scenarios](Quality-Scenarios)
 
 ---
 
