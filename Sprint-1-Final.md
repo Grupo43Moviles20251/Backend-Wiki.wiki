@@ -8,16 +8,16 @@ Welcome! Here you will find all the deliverables for **Sprint 1**, organized cle
 
 ### 🏆 1. Problem and Solution 
 
-#### 😵 Problem Description
+### 😵 Problem Description
 
 Every day, restaurants, bakeries, and cafés discard large amounts of perfectly edible food due to overproduction or unsold inventory. This contributes to food waste, financial losses for businesses, and missed opportunities for consumers who seek affordable, high-quality meals.
 
-#### 💡 Proposed Solution
+### 💡 Proposed Solution
 
 A mobile application that connects restaurants and food businesses with consumers looking for discounted surplus food. Restaurants can list surplus meals at lower prices, reducing waste and recovering costs, while users get high-quality food at an affordable price, promoting sustainability and savings.
 
 
-#### 💰 Revenue Model
+### 💰 Revenue Model
 
 Our application generates revenue through the following strategies:
 
@@ -32,7 +32,7 @@ Our application generates revenue through the following strategies:
    - Justified as a security measure and transaction guarantee.
 
 
-#### 🎯 Value Proposition - Reducing Waste, Maximizing Opportunities
+### 🎯 Value Proposition - Reducing Waste, Maximizing Opportunities
 *"A platform that allows restaurants to sell surplus food at reduced prices, minimizing losses and promoting responsible consumption. We connect businesses with customers seeking quality, sustainability, and savings."*
 
 
