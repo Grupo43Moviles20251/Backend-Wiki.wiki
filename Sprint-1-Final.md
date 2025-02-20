@@ -35,7 +35,7 @@ Our application generates revenue through the following strategies:
 
 ---
 
-## 🎯 Value Proposition - "Reducing Waste, Maximizing Opportunities"**
+## 🎯 Value Proposition - Reducing Waste, Maximizing Opportunities
 *"A platform that allows restaurants to sell surplus food at reduced prices, minimizing losses and promoting responsible consumption. We connect businesses with customers seeking quality, sustainability, and savings."*
 
 
