@@ -73,7 +73,7 @@ Our application generates revenue through the following strategies:
   
 ---
 ### 💼 6. Business Questions 
-
+📎 [Business Questions](Business-questions)
 
 ---
 ### 📍 7. VD Map 
