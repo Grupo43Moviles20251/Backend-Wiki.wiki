@@ -16,9 +16,8 @@ Every day, restaurants, bakeries, and cafés discard large amounts of perfectly 
 
 A mobile application that connects restaurants and food businesses with consumers looking for discounted surplus food. Restaurants can list surplus meals at lower prices, reducing waste and recovering costs, while users get high-quality food at an affordable price, promoting sustainability and savings.
 
----
 
-## 💰 Revenue Model
+#### 💰 Revenue Model
 
 Our application generates revenue through the following strategies:
 
@@ -33,9 +32,7 @@ Our application generates revenue through the following strategies:
    - Justified as a security measure and transaction guarantee.
 
 
----
-
-## 🎯 Value Proposition - Reducing Waste, Maximizing Opportunities
+#### 🎯 Value Proposition - Reducing Waste, Maximizing Opportunities
 *"A platform that allows restaurants to sell surplus food at reduced prices, minimizing losses and promoting responsible consumption. We connect businesses with customers seeking quality, sustainability, and savings."*
 
 
