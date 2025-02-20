@@ -40,8 +40,9 @@ List the **4 selected problems** from O1.
 
 ### 5️⃣ Journey Maps  
 
-* [Journey Map 1](https://github.com/user-attachments/assets/08246fad-75c3-42b3-982e-f0f426720180)  
+* [Journey Map 1](https://github.com/user-attachments/assets/2c204770-6ccd-4203-9d0d-fe2633058967)  
 * [Journey Map 2](https://github.com/Grupo43Moviles20251/Backend/blob/main/Docs/Activities.png?raw=true)  
+
 
 ---  
 
