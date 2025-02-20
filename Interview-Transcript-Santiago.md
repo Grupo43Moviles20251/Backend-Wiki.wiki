@@ -33,7 +33,7 @@ Alright. First question: Can you tell me a little about yourself and your experi
 - And what places do you frequent the most?  
 
 **Interviewee (Luis):**  
-My name is Luis. I’m studying systems engineering, and I’ve been at the university for a year. I’m currently in my second semester.  
+My name is Luis, and I’ve been at the university for a year.  
 
 The places I frequent the most are… well, City U, mainly because I haven’t really explored other places yet. I usually go there for activities and such.  
 
