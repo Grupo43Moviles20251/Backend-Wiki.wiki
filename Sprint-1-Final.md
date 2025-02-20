@@ -8,11 +8,13 @@ Welcome! Here you will find all the deliverables for **Sprint 1**, organized cle
 
 ### 🏆 1. Problem and Solution 
 
+
 ---
 
-
-
 ### 🏗️ 2. YXPAS Structure 
+
+
+📎 [PAS](PAS)
 
 
 ---
@@ -25,6 +27,11 @@ Welcome! Here you will find all the deliverables for **Sprint 1**, organized cle
 ---
 
 ### 🎭 4. Personas Description 
+
+
+📎 [Persona-1](https://github.com/Grupo43Moviles20251/Backend/blob/main/Docs/persona%20pedro.png?raw=true)  
+📎 [Persona-2](https://github.com/Grupo43Moviles20251/Backend/blob/8f22b9ef631ff42afedca0688403de7b2497fea1/Docs/persona2.drawio.png)  
+📎 [Analytics-Persona](Analytics-Persona)
 
 
 ---
