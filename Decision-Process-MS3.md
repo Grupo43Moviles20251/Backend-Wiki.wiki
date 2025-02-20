@@ -15,4 +15,8 @@ By using this voting methodology, we ensured that:
 - The **implementation feasibility** was taken into account 🔧.  
 - The **potential user impact** was considered 🌍.  
 
-This approach allowed us to reach a consensus efficiently while ensuring that our final idea would be both **practical and meaningful**! 🚀  
+This approach allowed us to reach a consensus efficiently while ensuring that our final idea would be both **practical and meaningful**! 🚀 
+
+## Voting evidence 💯 
+![image](https://github.com/user-attachments/assets/5105c9ed-16c7-451a-843c-820d84dcf2a7)
+
