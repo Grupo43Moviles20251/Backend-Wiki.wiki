@@ -32,8 +32,9 @@ Our application generates revenue through the following strategies:
    - Justified as a security measure and transaction guarantee.
 
 
-### 🎯 Value Proposition - Reducing Waste, Maximizing Opportunities
-*"A platform that allows restaurants to sell surplus food at reduced prices, minimizing losses and promoting responsible consumption. We connect businesses with customers seeking quality, sustainability, and savings."*
+### 🎯 Value Proposition - Smart Food for a Sustainable World
+*"We turn food surplus into savings and sustainability opportunities. Our app connects restaurants and consumers to reduce waste, improve business profitability, and offer affordable meals."*
+
 
 
 ---
