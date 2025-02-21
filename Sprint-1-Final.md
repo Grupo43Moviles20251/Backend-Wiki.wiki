@@ -77,7 +77,7 @@ Our application generates revenue through the following strategies:
 
 ---
 ### 📍 7. VD Map 
-
+📎 [Updated VDMAP](https://github.com/Grupo43Moviles20251/Backend/blob/main/Docs/VdMapUpdated.drawio.png?raw=true)
 
 ---
 ### 🔄 8. Functional Scenarios 
