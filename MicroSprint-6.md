@@ -83,7 +83,7 @@ From the main page, users can navigate to their profile settings to update their
 
 ## 📍 Main Page to Location Page
 
-![image](https://github.com/user-attachments/assets/771e5cab-f3d9-4ffc-8f53-2db17095f4d1)
+![image](https://github.com/user-attachments/assets/ed5da0cd-6b2d-4d12-84ba-d6edac267b20)
 
 This section allows users to view their location and determine which restaurants are nearby for a convenient dining experience. 🗺️
 
