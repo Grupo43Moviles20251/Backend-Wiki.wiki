@@ -78,8 +78,7 @@ On the main page, users can explore different restaurants available in their are
 
 ## 👤 Main Page to User Profile
 
-![image](https://github.com/user-attachments/assets/ea9870a8-e995-4f54-b579-875b60e73ff3)
-
+![image](https://github.com/user-attachments/assets/a060b082-6b5c-4644-93e0-3f33b487bf8c)
 From the main page, users can navigate to their profile settings to update their preferences, search for their favorite places, and customize their experience. ⚙️
 
 ## 📍 Main Page to Location Page
