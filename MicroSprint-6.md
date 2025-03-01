@@ -24,6 +24,8 @@ Most food apps focus on regular deliveries or last-minute discounts, but **our s
 
 By choosing our platform, users are not just saving money—they are joining a **movement for responsible food consumption.** 
 ## Colour Palette
+![image](https://github.com/user-attachments/assets/f2c8c11e-2d4a-47cc-a44e-6399ac2898f3)
+
 
 The selected color palette reflects the **core values** and **purpose** of the app: sustainability, community connection, and positive environmental impact. Each color plays a specific role in shaping the visual identity and ensuring a clear and pleasant user experience.
 
