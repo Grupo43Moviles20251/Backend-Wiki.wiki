@@ -72,7 +72,7 @@ Users can log in to the app using these two pages. If they don't have an account
 
 ## 🏠 Login to Main Page
 
-![image](https://github.com/user-attachments/assets/5e27ebed-48bc-4aff-be60-4e4a1ce451b1)
+![image](https://github.com/user-attachments/assets/dfe68f10-ceb8-4353-ab66-320c037b73be)
 
 On the main page, users can explore different restaurants available in their area to find the best option for them. 🍽️
 
