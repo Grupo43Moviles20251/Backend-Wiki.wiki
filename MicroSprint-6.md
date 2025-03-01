@@ -89,6 +89,6 @@ This section allows users to view their location and determine which restaurants
 
 ## ❤️ Main Page to Favorites Page
 
-![image](https://github.com/user-attachments/assets/481cbacc-8088-46b9-8dc5-ad4724859da2)
+![image](https://github.com/user-attachments/assets/bbdf4c4c-cbf9-4c14-8466-3db9e483dd62)
 
 Users can access their favorites page from the main page to quickly browse and manage their most-loved restaurants. ⭐
