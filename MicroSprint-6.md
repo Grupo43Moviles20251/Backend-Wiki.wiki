@@ -27,13 +27,20 @@ By choosing our platform, users are not just saving money—they are joining a *
 
 The selected color palette reflects the **core values** and **purpose** of the app: sustainability, community connection, and positive environmental impact. Each color plays a specific role in shaping the visual identity and ensuring a clear and pleasant user experience.
 
-| Color | HEX Code | Description |
-|---|---|---|
-| ![#38677A](https://via.placeholder.com/20/38677A/000000?text=+) | `#38677A` | **Deep Teal**: A solid base representing **trust, responsibility, and environmental awareness**. It conveys reliability, essential for an app connecting users with local food businesses. |
-| ![#2A9D8F](https://via.placeholder.com/20/2A9D8F/000000?text=+) | `#2A9D8F` | **Greenish Teal**: A fresh, vibrant color symbolizing **sustainability, freshness, and action**. It highlights the eco-friendly mission and evokes a sense of fresh products and healthy choices. |
-| ![#F4A261](https://via.placeholder.com/20/F4A261/000000?text=+) | `#F4A261` | **Warm Orange**: A friendly and energetic accent color used for **promotions, call-to-actions, and offers**. Its warmth creates a **welcoming, approachable** feel, encouraging user engagement. |
-| ![#FFFFFF](https://via.placeholder.com/20/FFFFFF/000000?text=+) | `#FFFFFF` | **Pure White**: Provides **clarity and breathing space**, ensuring the interface feels clean and modern. It enhances **readability** and creates strong contrast with key elements. |
-| ![#2F2F2F](https://via.placeholder.com/20/2F2F2F/000000?text=+) | `#2F2F2F` | **Charcoal Black**: Used for **text and key UI components**. It ensures **strong contrast** for accessibility and serves as a neutral anchor for the design system. |
+**Deep Teal** (#38677A)  
+This solid, deep teal serves as a foundation color, representing trust, responsibility, and environmental awareness. It conveys a sense of reliability, essential for an app that connects users with local food businesses.
+
+**Greenish Teal** (#2A9D8F)  
+A vibrant and fresh tone symbolizing sustainability, freshness, and action. It highlights the app’s eco-friendly mission and evokes the feeling of fresh produce and healthy choices.
+
+**Warm Orange** (#F4A261)  
+This inviting, energetic color is used for promotions, call-to-actions, and offers. Its warmth adds a friendly, approachable tone that encourages users to take action.
+
+**Pure White** (#FFFFFF)  
+White provides clarity and breathing space, ensuring the interface feels clean and modern. It enhances readability and creates strong contrast with the primary colors.
+
+**Charcoal Black** (#2F2F2F)  
+This neutral, grounded color is used for text and essential UI elements. It ensures strong contrast, supporting accessibility and providing a solid foundation for the design.
 
 
 ## Fonts
