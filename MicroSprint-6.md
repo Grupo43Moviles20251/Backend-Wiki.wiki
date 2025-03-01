@@ -30,4 +30,9 @@ The font used throughout the app is Montserrat Alternates, chosen for its contem
 
 ![image](https://github.com/user-attachments/assets/6b7150df-895f-43c2-a5a4-137f8f2f9385)
 
+The headlines throughout the app are set also in **Montserrat Alternates**, leveraging its modern character and subtle personality to create a distinctive and memorable first impression. Its clean lines and geometric construction provide a contemporary feel, while the Alternates version introduces slight typographic quirks that add warmth and individuality to the brand’s voice.
+
+To establish clear visual hierarchy, bold and semi-bold weights are primarily used for headlines, ensuring they stand out while maintaining harmony with the rest of the interface. The generous letter spacing and balanced proportions also enhance readability, especially on mobile devices, making sure the messaging is clear and accessible at a glance.
+
+The choice of Montserrat Alternates for headlines not only reflects the app’s modern and approachable tone but also helps create a cohesive visual identity that ties seamlessly into the overall design system.
 
