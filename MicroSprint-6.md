@@ -24,6 +24,17 @@ Most food apps focus on regular deliveries or last-minute discounts, but **our s
 
 By choosing our platform, users are not just saving money—they are joining a **movement for responsible food consumption.** 
 ## Colour Palette
+The chosen color palette reflects the core values and purpose of the app: sustainability, community connection, and positive environmental impact. Each color plays a specific role in building the app’s personality and ensuring a clear, pleasant user experience.
+	•	#38677A (Deep Teal)
+This strong yet calming teal serves as a foundation color, representing trust, responsibility, and environmental awareness. It brings a sense of reliability, crucial for an app that connects users with local food businesses.
+	•	#2A9D8F (Greenish Teal)
+A vibrant, fresh color symbolizing sustainability, freshness, and action. It emphasizes the app’s eco-friendly mission and evokes the feeling of fresh produce and healthy choices.
+	•	#F4A261 (Warm Orange)
+This inviting, energetic accent color highlights offers, calls to action, and promotions. Its warmth adds a friendly, approachable touch, encouraging users to act quickly while maintaining a sense of excitement.
+	•	#FFFFFF (Pure White)
+White provides clarity and breathing space, ensuring the interface feels clean and modern. It also enhances readability and creates contrast for key elements.
+	•	#2F2F2F (Charcoal Black)
+Used for text and key UI elements, this neutral shade grounds the design, ensuring strong contrast and high accessibility. Its simplicity supports the modern, no-frills approach of the app.
 ![image](https://github.com/user-attachments/assets/707a6125-686c-4d8a-a9bc-1fad81cb3697)
 
 ## Fonts
