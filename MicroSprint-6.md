@@ -58,3 +58,38 @@ To establish clear visual hierarchy, bold and semi-bold weights are primarily us
 
 The choice of Montserrat Alternates for headlines not only reflects the app’s modern and approachable tone but also helps create a cohesive visual identity that ties seamlessly into the overall design system.
 
+# UI Prototype 🚀
+
+[Figma Link](https://www.figma.com/design/I1C995X7nxAYs7mlmGu8vP/AppMoviles?node-id=8-147&t=VagZ7p3TeNE1rKAz-1)
+
+# Navigational Patterns 🔍
+
+## 🔑 Login and Sign Up Navigation
+
+![image](https://github.com/user-attachments/assets/b55b5a0f-cf89-4cca-b30c-5a3e09d0c467)
+
+Users can log in to the app using these two pages. If they don't have an account, they can create one by signing up. 📝
+
+## 🏠 Login to Main Page
+
+![image](https://github.com/user-attachments/assets/5e27ebed-48bc-4aff-be60-4e4a1ce451b1)
+
+On the main page, users can explore different restaurants available in their area to find the best option for them. 🍽️
+
+## 👤 Main Page to User Profile
+
+![image](https://github.com/user-attachments/assets/ea9870a8-e995-4f54-b579-875b60e73ff3)
+
+From the main page, users can navigate to their profile settings to update their preferences, search for their favorite places, and customize their experience. ⚙️
+
+## 📍 Main Page to Location Page
+
+![image](https://github.com/user-attachments/assets/771e5cab-f3d9-4ffc-8f53-2db17095f4d1)
+
+This section allows users to view their location and determine which restaurants are nearby for a convenient dining experience. 🗺️
+
+## ❤️ Main Page to Favorites Page
+
+![image](https://github.com/user-attachments/assets/481cbacc-8088-46b9-8dc5-ad4724859da2)
+
+Users can access their favorites page from the main page to quickly browse and manage their most-loved restaurants. ⭐
