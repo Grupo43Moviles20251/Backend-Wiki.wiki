@@ -66,7 +66,7 @@ The choice of Montserrat Alternates for headlines not only reflects the app’s 
 
 ## 🔑 Login and Sign Up Navigation
 
-![image](https://github.com/user-attachments/assets/b55b5a0f-cf89-4cca-b30c-5a3e09d0c467)
+![image](https://github.com/user-attachments/assets/75095e4d-3428-4d47-848a-4dd4f6d13aa2)
 
 Users can log in to the app using these two pages. If they don't have an account, they can create one by signing up. 📝
 
