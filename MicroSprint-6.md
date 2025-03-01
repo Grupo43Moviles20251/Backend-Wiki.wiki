@@ -58,6 +58,11 @@ To establish clear visual hierarchy, bold and semi-bold weights are primarily us
 
 The choice of Montserrat Alternates for headlines not only reflects the app’s modern and approachable tone but also helps create a cohesive visual identity that ties seamlessly into the overall design system.
 
+# Icons, logos and images
+
+![image](https://github.com/user-attachments/assets/5ee0b6a5-df40-4086-a341-ac43f9318975)
+
+
 # UI Prototype 🚀
 
 [Figma Link](https://www.figma.com/design/I1C995X7nxAYs7mlmGu8vP/AppMoviles?node-id=8-147&t=VagZ7p3TeNE1rKAz-1)
