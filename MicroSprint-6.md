@@ -23,7 +23,7 @@ Most food apps focus on regular deliveries or last-minute discounts, but **our s
 - The **environment benefits** from a significant reduction in food waste.  
 
 By choosing our platform, users are not just saving money—they are joining a **movement for responsible food consumption.**  
-*Fonts*
+#Fonts
 ![image](https://github.com/user-attachments/assets/87445997-f516-485f-9c48-ec2d7466e681)
 
 ![image](https://github.com/user-attachments/assets/6b7150df-895f-43c2-a5a4-137f8f2f9385)
