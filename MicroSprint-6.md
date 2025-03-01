@@ -22,8 +22,10 @@ Most food apps focus on regular deliveries or last-minute discounts, but **our s
 - Consumers **save money** on high-quality food.  
 - The **environment benefits** from a significant reduction in food waste.  
 
-By choosing our platform, users are not just saving money—they are joining a **movement for responsible food consumption.**  
-# Fonts
+By choosing our platform, users are not just saving money—they are joining a **movement for responsible food consumption.** 
+## Colour Palette
+ 
+## Fonts
 The font used throughout the app is Montserrat Alternates, chosen for its contemporary, friendly, and slightly distinctive aesthetic, which enhances the app’s unique visual identity. Its balanced design, with smooth curves and modern proportions, makes it suitable for both headlines and body text, ensuring consistency across all components. A range of font weights, from Thin to Bold, is strategically applied to establish a clear typographic hierarchy, improving readability and visual flow. Montserrat Alternates also offers excellent legibility on various screen sizes and resolutions, while maintaining strong contrast to support accessibility guidelines.
 
 ![image](https://github.com/user-attachments/assets/87445997-f516-485f-9c48-ec2d7466e681)
