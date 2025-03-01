@@ -80,13 +80,7 @@ The icons represent **essential actions and sections** within the app, such as:
 The icons are primarily presented in **charcoal black** for high contrast, ensuring optimal readability across both light and dark backgrounds.  
 In selected cases, such as **active states** or highlighted buttons, they adopt the **deep teal** (`#38677A`) from the app’s core palette, reinforcing the brand identity.
 
-## Custom Touch
-The **heart-shaped logo with the basket** combines the brand colors and serves as a recognizable visual mark.  
-This custom icon immediately communicates the app’s focus: **saving food and promoting sustainability** through community-driven action.
 
----
-
-Let me know if you want me to create a full **Style Guide** in Markdown, including colors, typography, buttons, and more.
 
 ![image](https://github.com/user-attachments/assets/acaeec9c-e3ab-4e98-923e-143548ce8746)
 
