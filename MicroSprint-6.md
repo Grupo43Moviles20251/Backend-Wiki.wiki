@@ -63,6 +63,33 @@ The choice of Montserrat Alternates for headlines not only reflects the app’s 
 ![image](https://github.com/user-attachments/assets/5ee0b6a5-df40-4086-a341-ac43f9318975)
 
 
+The icons used across the app follow a **simple, clean, and modern line style**, ensuring they are easily recognizable at a glance. This minimalist approach aligns with the app’s focus on clarity and usability, avoiding unnecessary embellishments to maintain a **lightweight and intuitive experience**.
+
+## Icon Style
+- **Outlined design** provides a modern and elegant look that complements the app’s typography and color palette.
+- **Consistent stroke width** ensures visual harmony across all icons, contributing to a cohesive interface.
+- **Minimal detailing** keeps icons recognizable even at smaller sizes, enhancing usability and accessibility.
+
+## Functional Purpose
+The icons represent **essential actions and sections** within the app, such as:
+- Navigation: home, location, profile, settings.
+- Actions: search, favorite, contact.
+- Status indicators: visibility, security.
+
+## Color Integration
+The icons are primarily presented in **charcoal black** for high contrast, ensuring optimal readability across both light and dark backgrounds.  
+In selected cases, such as **active states** or highlighted buttons, they adopt the **deep teal** (`#38677A`) from the app’s core palette, reinforcing the brand identity.
+
+## Custom Touch
+The **heart-shaped logo with the basket** combines the brand colors and serves as a recognizable visual mark.  
+This custom icon immediately communicates the app’s focus: **saving food and promoting sustainability** through community-driven action.
+
+---
+
+Let me know if you want me to create a full **Style Guide** in Markdown, including colors, typography, buttons, and more.
+
+![image](https://github.com/user-attachments/assets/acaeec9c-e3ab-4e98-923e-143548ce8746)
+
 # UI Prototype 🚀
 
 [Figma Link](https://www.figma.com/design/I1C995X7nxAYs7mlmGu8vP/AppMoviles?node-id=8-147&t=VagZ7p3TeNE1rKAz-1)
