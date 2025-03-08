@@ -1,6 +1,6 @@
 # 📌 MicroSprint 7 - Deliverables  
 
-Here you will find all the deliverables for **MS-6**.  
+Here you will find all the deliverables for **MS-7**.  
 
 ---  
 
