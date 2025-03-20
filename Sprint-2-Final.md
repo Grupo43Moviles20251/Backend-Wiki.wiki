@@ -12,6 +12,9 @@ respective type (and rationale
 **What is the number of sessions in which the app has crashed in the last month, and which features are causing it?**
 > This is a type 1 question because it focuses on measuring app stability by tracking the number of sessions in which the app has crashed over the last month. It also identifies the specific features responsible for these crashes. This data is used internally by the development team to diagnose issues and improve overall reliability.
 
+**What is the average time a user spends browsing food offers in the app?**
+> This is a type 2 question because it focuses on user behavior analytics, specifically measuring the average time users spend browsing food offers in the app. This insight helps the product and marketing teams understand engagement levels and optimize the user experience to encourage longer sessions or more efficient navigation.
+
 # Analytics Pipeline
 
 ## Description (For each bq)
