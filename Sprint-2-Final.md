@@ -152,7 +152,7 @@ The overall architecture efficiently distributes tasks across different environm
 ### Kotlin
 
 ![image](https://github.com/user-attachments/assets/8acad0fa-a62a-41fd-b8df-f53ba89fb02f)
-In the previous diagram, we can see the different components developed in the Flutter app. The diagram portrays the interactions among the three principal developed elements: views (blue), view models (yellow), and repositories (cyan). Additionally, it highlights the data sources (purple) which the repositories interact with to provide data to the application.
+In the previous diagram, we can see the different components developed in the Kotlin app. The diagram portrays the interactions among the three principal developed elements: views (blue), view models (yellow), and repositories (cyan). Additionally, it highlights the data sources (purple) which the repositories interact with to provide data to the application.
 
 The architecture follows the MVVM pattern (Model-View-ViewModel), where:
 
