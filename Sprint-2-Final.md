@@ -152,6 +152,21 @@ The overall architecture efficiently distributes tasks across different environm
 ### Kotlin
 
 ![image](https://github.com/user-attachments/assets/8acad0fa-a62a-41fd-b8df-f53ba89fb02f)
+In the previous diagram, we can see the different components developed in the Flutter app. The diagram portrays the interactions among the three principal developed elements: views (blue), view models (yellow), and repositories (cyan). Additionally, it highlights the data sources (purple) which the repositories interact with to provide data to the application.
+
+The architecture follows the MVVM pattern (Model-View-ViewModel), where:
+
+1. Views (blue) represent the UI elements and screens that the users interact with. These include the login screen, home screen, profile screen, and other screens that guide the user through the app’s functionalities. The NavGraph manages navigation between these screens.
+
+2. ViewModels (yellow) handle the business logic and UI-related data for each view. They expose methods to be used by the views and are responsible for maintaining the state of the UI. ViewModels receive data from repositories and update the views accordingly.
+
+3. Repositories (cyan) act as an abstraction layer between the data sources and the ViewModels. They expose methods that interact with backend services, databases, or local storage. Repositories ensure data consistency and offer well-defined methods to access data.
+
+Data Sources (purple) provide the actual implementation for data storage and retrieval. They include connections to Firebase Firestore, Firebase Auth, and Fused Location Provider for location services.
+
+The app architecture separates concerns by clearly defining each component’s responsibilities, allowing for scalability and modularity. The use of repositories ensures that data sources can be changed without affecting the higher layers, while ViewModels encapsulate the business logic and communicate with views. This makes the codebase maintainable and allows new features to be added with minimal impact on existing components.
+
+The architectural pattern used, MVVM, is particularly suitable for the reactive nature of Flutter apps, where data changes are efficiently propagated to the UI using state management techniques. Additionally, dependency injection is used to manage references and facilitate testing.
 
 ![image](https://github.com/user-attachments/assets/4b9f9da2-7b5a-4195-ad61-59a03e91e9bf)
 > The Data Layer (Model) is composed of repositories and data sources. Repositories act as intermediaries, determining the appropriate data source (such as a database or API) to fulfill requests from the ViewModel. Once the data sources retrieve the required information, it flows back through the repositories to the ViewModel and, finally, to the UI layer. This structured separation enhances code maintainability, promotes clarity, and ensures a well-organized data flow across the application.
