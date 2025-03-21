@@ -56,7 +56,7 @@ etc
 
 
 ## 2. Functionality that answers type 2 questions
-> In our map screen we implemented a feature that responds to **(Type 2: Are all the nearby restaurants displayed when users open the map and allow GPS access?) BQ. This map shows all the restaurants nearby to the user location. The map shows with markers all the restaurants and are clickable to see more info about the place.
+> In our map screen we implemented a feature that responds to **(Type 2: Are all the nearby restaurants displayed when users open the map and allow GPS access?)** BQ. This map shows all the restaurants nearby to the user location. The map shows with markers all the restaurants and are clickable to see more info about the place.
 
 ## 3. Functionality that is context aware
 > Because both sub teams have 2 members, we preferred to choose the 1 (Functionality with sensor). before 3.
