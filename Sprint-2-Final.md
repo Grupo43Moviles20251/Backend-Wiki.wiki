@@ -9,8 +9,8 @@ respective type (and rationale
 
 # Implemented Business Questions.
 
-**Type 2: Is there a new restaurant nearby when te users open the map and allow to use gps?**
-> This is a type 2 question because it focuses on user interaction with location-based services, specifically detecting whether a new restaurant is nearby when users open the map and allow GPS access. This insight helps improve personalization and enhance user engagement by recommending relevant dining options in real-time.
+**Type 2: Are all the nearby restaurants displayed when users open the map and allow GPS access?**
+> This is a type 2 question because it focuses on user experience and location-based services by determining whether all nearby restaurants are displayed when users open the map and allow GPS access. This insight helps improve data accuracy and ensures users receive relevant recommendations based on their location.
 > This is a corrected business question because we find out that our previous Type 2 BQs do not satisfy their own meaning as direct user experience questions.
 
 **Type 3: Which app features are used the least by users?**
