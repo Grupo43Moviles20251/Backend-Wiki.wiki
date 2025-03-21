@@ -2,7 +2,7 @@
 
 Welcome! Here you will find all the deliverables for **Sprint 2**, organized clearly. ✅  
 
-## Edited BQ's
+## Edited BQ's from sprint 1
 **Type 2: Are all the nearby restaurants displayed when users open the map and allow GPS access?**
 > This is a type 2 question because it focuses on user experience and location-based services by determining whether all nearby restaurants are displayed when users open the map and allow GPS access. This insight helps improve data accuracy and ensures users receive relevant recommendations based on their location.
 > This is a corrected business question because we find out that some of our previous Type 2 BQs do not satisfy their own meaning as direct user experience questions.
