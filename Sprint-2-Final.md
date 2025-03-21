@@ -9,11 +9,16 @@ respective type (and rationale
 
 # Implemented Business Questions.
 
-**What is the number of sessions in which the app has crashed in the last month, and which features are causing it?**
-> This is a type 1 question because it focuses on measuring app stability by tracking the number of sessions in which the app has crashed over the last month. It also identifies the specific features responsible for these crashes. This data is used internally by the development team to diagnose issues and improve overall reliability.
+**Type 2: Is there a new restaurant nearby when te users open the map and allow to use gps?**
+> This is a type 2 question because it focuses on user interaction with location-based services, specifically detecting whether a new restaurant is nearby when users open the map and allow GPS access. This insight helps improve personalization and enhance user engagement by recommending relevant dining options in real-time.
+> This is a corrected business question because we find out that our previous Type 2 BQs do not satisfy their own meaning as direct user experience questions.
 
-**What is the average time a user spends browsing food offers in the app?**
-> This is a type 2 question because it focuses on user behavior analytics, specifically measuring the average time users spend browsing food offers in the app. This insight helps the product and marketing teams understand engagement levels and optimize the user experience to encourage longer sessions or more efficient navigation.
+**Type 3: Which app features are used the least by users?**
+> This is a type 3 question because it focuses on feature adoption and user engagement by identifying which app features are used the least. This information is valuable for product managers and designers to decide whether to improve, promote, or remove underutilized features, ensuring the app remains relevant and efficient.
+
+**Type 3: Which features have shown a consistent increase in usage over the past three months?**
+> This is a type 3 question because it focuses on feature adoption trends by identifying which app features have shown a consistent increase in usage over the past three months. This insight helps product teams understand user preferences, prioritize feature improvements, and allocate resources effectively to enhance engagement and retention.
+
 
 # Analytics Pipeline
 
