@@ -5,9 +5,8 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 <details>
  <summary><h1>Contributions</h1></summary>
-
-## **Juan Leonardo Rangel Barrera Contributions:**
-
+   <details>
+ <summary><h2>**Juan Leonardo Rangel Barrera Contributions:**</h2></summary>
 ### MS5
 - Including material design components  
 - Prototyping of login screen, sign-up screen and forgot password screen.  
@@ -30,7 +29,7 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 - Development of own business question in pipeline diagram and API.  
 - Description of patterns used in the Kotlin app.  
 - Participation in ethics video.  
-
+</details>
 </details>
 
 # Implemented Business Questions.
