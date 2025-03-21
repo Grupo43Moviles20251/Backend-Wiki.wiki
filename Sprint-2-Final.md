@@ -105,7 +105,7 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 # Architectural Design
 
-## Class Diagram
+
 
 ## Domain Model
 
