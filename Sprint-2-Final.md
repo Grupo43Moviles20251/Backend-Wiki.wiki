@@ -138,8 +138,6 @@ etc
 ## 6. Functionality that uses external services
 > For this functionality's we implemented some external services. For example; we use Firebase storage in order to save the collections about the restaurants, persists the users and saving the analytics. Another example is the google maps API who allows us to use their map in the LocationScreen
 
-## Additional features
-
 # Ethics Video
 
 
