@@ -103,7 +103,7 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 ### Domain Model
 
 ### Firebase collections
-![image](https://github.com/user-attachments/assets/467c19fe-70b9-4718-b880-6cecfd3c16aa)
+![image](https://github.com/user-attachments/assets/3327146c-ec41-4fd2-8a0f-18122e2db2b1)
 In this schema, we maintain the core domain concepts while leveraging the flexibility of NoSQL databases to optimize data retrieval and minimize query complexity. The User collection stores user-specific information independently, as it does not impact other collections. This separation ensures efficient user data management without unnecessary dependencies.
 
 The Restaurant collection embeds a list of products offered by each restaurant, allowing for quick querying without requiring multiple joins or additional queries. Each restaurant entry contains relevant details such as address, location coordinates, and ratings, ensuring fast access to restaurant information.
