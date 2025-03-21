@@ -3,10 +3,8 @@
 Welcome! Here you will find all the deliverables for **Sprint 2**, organized clearly. ✅  
 
 
-## 📂 Deliverables and Evaluation  
-
 <details>
-  <summary><strong>Contributions</strong></summary>
+  <summary><strong># Contributions</strong></summary>
 
 ## **Juan Leonardo Rangel Barrera Contributions:**
 
