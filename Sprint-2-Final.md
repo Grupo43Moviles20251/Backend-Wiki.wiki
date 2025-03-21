@@ -122,6 +122,16 @@ The screen_times collection records detailed user activity by tracking session d
 By structuring the data this way, we take advantage of NoSQL’s ability to handle embedded structures, lists, and maps, improving query efficiency and reducing redundancy. This schema ensures optimized data retrieval while maintaining flexibility for future enhancements.
 
 ## Deployment Diagram
+![image](https://github.com/user-attachments/assets/1de0d020-3b2c-4ed0-bff0-bb0e3e9e46f3)
+This deployment model represents the system’s architecture, illustrating how different components interact across user devices, cloud services, and external APIs to ensure a seamless user experience. It is structured into three main environments: the user device running the Freshlink application, the cloud-based backend server, and an analytics dashboard running on another user device.
+
+The Freshlink application operates on a client workstation (user device) and follows the MVVM (Model-View-ViewModel) architecture. The UI (Screen) component provides the interface that users interact with, while the ViewModel handles the business logic and facilitates communication between the UI and the Model, which is responsible for data management. The application connects to Google Maps via HTTPS to retrieve location-based data and interacts with Firebase via TCP/IP for authentication, data storage, and real-time updates.
+
+The backend server is hosted in a gcp environment (E2 MICRO) and runs using FastAPI. It consists of two execution environments: Main, which handles the core application logic, and Analytics, which processes user interaction data. The backend server communicates with Firebase via TCP/IP, ensuring seamless data exchange and real-time updates. This cloud-based infrastructure enables efficient request processing, data storage, and system scalability.
+
+Additionally, a second client workstation is used for data analytics and runs Power BI. This environment retrieves data from the Analytics module of the cloud server using HTTP, allowing for the visualization and analysis of user behavior, feature usage, and system performance metrics. By leveraging Power BI, stakeholders can gain valuable insights into user engagement and application efficiency.
+
+The overall architecture efficiently distributes tasks across different environments, ensuring that data processing, storage, and retrieval are optimized. The use of cloud computing and real-time databases enhances scalability and responsiveness, while the integration of external APIs like Google Maps improves the user experience. We believe this structure promotes a clean separation of concerns, enabling maintainability, system efficiency, and real-time data-driven decision-making.
 
 ## Components Diagram
 ### Kotlin
