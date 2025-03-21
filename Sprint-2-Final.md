@@ -99,9 +99,9 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 ## Class Diagram
 
-### Domain Model
+## Domain Model
 
-### Firebase collections
+## Firebase collections
 ![image](https://github.com/user-attachments/assets/3327146c-ec41-4fd2-8a0f-18122e2db2b1)
 In this schema, we maintain the core domain concepts while leveraging the flexibility of NoSQL databases to optimize data retrieval and minimize query complexity. The User collection stores user-specific information independently, as it does not impact other collections. This separation ensures efficient user data management without unnecessary dependencies.
 
@@ -113,7 +113,7 @@ The screen_times collection records detailed user activity by tracking session d
 
 By structuring the data this way, we take advantage of NoSQL’s ability to handle embedded structures, lists, and maps, improving query efficiency and reducing redundancy. This schema ensures optimized data retrieval while maintaining flexibility for future enhancements.
 
-## Deployment Diagram
+# Deployment Diagram
 
 ## Components Diagram
 ### Kotlin
@@ -121,11 +121,6 @@ By structuring the data this way, we take advantage of NoSQL’s ability to hand
 
 ## Patterns
 ### Kotlin
-facade
-singleton
-repository
-observer 
-etc
 ### Flutter/Dart
 
 # Implemented Features
