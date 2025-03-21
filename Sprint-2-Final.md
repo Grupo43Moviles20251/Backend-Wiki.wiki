@@ -7,6 +7,7 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
  <summary><h1>Contributions</h1></summary>
    <details>
  <summary><h2>**Juan Leonardo Rangel Barrera Contributions:**</h2></summary>
+
 ### MS5
 - Including material design components  
 - Prototyping of login screen, sign-up screen and forgot password screen.  
