@@ -117,7 +117,7 @@ The screen_times collection records detailed user activity by tracking session d
 
 By structuring the data this way, we take advantage of NoSQL’s ability to handle embedded structures, lists, and maps, improving query efficiency and reducing redundancy. This schema ensures optimized data retrieval while maintaining flexibility for future enhancements.
 
-# Deployment Diagram
+## Deployment Diagram
 
 ## Components Diagram
 ### Kotlin
