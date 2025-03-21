@@ -146,7 +146,29 @@ Components Diagram
 ### Flutter/Dart
 
 ## Patterns
-### Kotlin
+
+## Kotlin
+
+### Repository
+![image](https://github.com/user-attachments/assets/a089007c-b6e2-4cd6-acb7-8aa289c75eed)
+The Repository Pattern is a software design pattern that abstracts the data access layer, enabling a clear separation between business logic and data retrieval from different sources, such as databases, web services, or APIs. This pattern is structured into three fundamental layers:
+
+```kotlin
+class RestaurantRepository @Inject constructor(
+    private val firestore: FirebaseFirestore
+) {
+    suspend fun getAllRestaurants(): List<Restaurant> {
+        return try {
+            val snapshot = firestore.collection("retaurants").get().await()  // asegúrate de que esto esté bien escrito
+            val list = snapshot.documents.mapNotNull { it.toObject(Restaurant::class.java) }
+            list
+        } catch (e: Exception) {
+            emptyList()
+        }
+    }
+}
+
+
 ### Flutter/Dart
 
 # Implemented Features
