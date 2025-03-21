@@ -90,7 +90,7 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 **Type 3: Which features have shown a consistent increase in usage over the past three months?**
 > This is a type 3 question because it focuses on feature adoption trends by identifying which app features have shown a consistent increase in usage over the past three months. This insight helps product teams understand user preferences, prioritize feature improvements, and allocate resources effectively to enhance engagement and retention.
 
-**Type 2: What is the average time a user spends browsing food offers in the app?
+**Type 2: What is the average time a user spends browsing food offers in the app?**
 >This is a Type 2 question because it focuses on improving the direct user experience by measuring the time users spend browsing food offers in the app. This information is valuable for product managers and designers to understand user engagement and identify whether users are exploring enough offers. It helps in determining whether the app’s user interface, offer visibility, or other aspects need to be enhanced to increase time spent on food-related content, ultimately driving user satisfaction and engagement.
 
 
