@@ -246,7 +246,7 @@ class HomeViewModel : ViewModel() {
         }
     }
 }
-
+```
 
 ### Flutter/Dart
 
