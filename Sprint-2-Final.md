@@ -102,6 +102,8 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 ### Domain Model
 
+### Firebase collections
+
 ## Deployment Diagram
 
 ## Components Diagram
