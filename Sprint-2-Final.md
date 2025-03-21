@@ -167,6 +167,7 @@ class RestaurantRepository @Inject constructor(
         }
     }
 }
+```
 
 ### Flutter/Dart
 
