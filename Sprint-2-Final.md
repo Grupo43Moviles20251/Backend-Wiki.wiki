@@ -40,14 +40,29 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
  <summary><h3>Francois Morales Segura Contributions:</h3></summary>
 
 ### MS5
+- Prototyping of home screen
+- Prototyping of search screen
 
 ### MS6
-
+- Prototype Logos
+- Prototype Icons
+- Prototype Image
+- Icon Style
+- Functional Purpose
 
 ### MS7
- 
+- Enhancement of the value proposal.  
 
 ### Sprint 2
+- Development of the home screen
+- Development of the search screen
+- Deployment of the application on GCP
+- Deployment of the analytics engine on GCP
+- Setup of the analytics engine for data processing and visualization
+- Implementation of BQ #10 type 2
+- Backend development for the home screen
+- Backend development for the search screen
+- Restaurant filtering by name, type, and product for an optimized search experience
  
 </details>
 
