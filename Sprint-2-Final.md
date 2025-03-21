@@ -150,7 +150,7 @@ Components Diagram
 ## Kotlin
 
 ### Repository
-![image](https://github.com/user-attachments/assets/a089007c-b6e2-4cd6-acb7-8aa289c75eed)
+![image](https://github.com/user-attachments/assets/63aecbd6-298f-407a-ba50-b51138319c1f)
 The Repository Pattern is a software design pattern that abstracts the data access layer, enabling a clear separation between business logic and data retrieval from different sources, such as databases, web services, or APIs. This pattern is structured into three fundamental layers:
 
 **Function In the viewModel called by the Screen.**
