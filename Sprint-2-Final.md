@@ -172,7 +172,7 @@ class RestaurantRepository @Inject constructor(
 ) {
     suspend fun getAllRestaurants(): List<Restaurant> {
         return try {
-            val snapshot = firestore.collection("retaurants").get().await()  // asegúrate de que esto esté bien escrito
+            val snapshot = firestore.collection("retaurants").get().await() 
             val list = snapshot.documents.mapNotNull { it.toObject(Restaurant::class.java) }
             list
         } catch (e: Exception) {
