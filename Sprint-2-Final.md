@@ -6,7 +6,7 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 <details>
  <summary><h1>Contributions</h1></summary>
    <details>
- <summary><h2>**Juan Leonardo Rangel Barrera Contributions:**</h2></summary>
+ <summary><h3>Juan Leonardo Rangel Barrera Contributions:</h3></summary>
 
 ### MS5
 - Including material design components  
@@ -31,6 +31,55 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 - Description of patterns used in the Kotlin app.  
 - Participation in ethics video.  
 </details>
+
+<details>
+ <summary><h3>Francois Morales Segura Contributions:</h3></summary>
+
+### MS5
+
+### MS6
+
+
+
+### MS7
+ 
+
+### Sprint 2
+ 
+</details>
+
+<details>
+ <summary><h3>Josue Vega Contributions:</h3></summary>
+
+### MS5
+
+### MS6
+
+
+
+### MS7
+ 
+
+### Sprint 2
+ 
+</details>
+
+<details>
+ <summary><h3> Santiago Molina Contributions:</h3></summary>
+
+### MS5
+
+### MS6
+
+
+
+### MS7
+ 
+
+### Sprint 2
+ 
+</details>
+
 </details>
 
 # Implemented Business Questions.
