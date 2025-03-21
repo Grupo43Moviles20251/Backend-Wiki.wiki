@@ -125,6 +125,12 @@ By structuring the data this way, we take advantage of NoSQL’s ability to hand
 
 ## Components Diagram
 ### Kotlin
+
+![image](https://github.com/user-attachments/assets/4b9f9da2-7b5a-4195-ad61-59a03e91e9bf)
+> The Data Layer (Model) is composed of repositories and data sources. Repositories act as intermediaries, determining the appropriate data source (such as a database or API) to fulfill requests from the ViewModel. Once the data sources retrieve the required information, it flows back through the repositories to the ViewModel and, finally, to the UI layer. This structured separation enhances code maintainability, promotes clarity, and ensures a well-organized data flow across the application.
+
+
+
 ### Flutter/Dart
 
 ## Patterns
