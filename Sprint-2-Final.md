@@ -200,6 +200,27 @@ data class Restaurant(
 )
 ```
 
+#### View
+
+```kotlin
+@Composable
+fun HomeScreen(
+    navController: NavController,
+    viewModel: HomeViewModel
+) {
+   PlaceholderRestaurantCard(
+                        placeName = restaurant.name,
+                        productName = restaurant.products[0].productName,
+                        originalPrice = restaurant.products[0].originalPrice.toInt(),
+                        discountPrice = restaurant.products[0].discountPrice.toInt(),
+                        rating = restaurant.rating,
+                        image = restaurant.imageUrl
+                    )
+                }
+}
+```
+
+
 ### Flutter/Dart
 
 # Implemented Features
