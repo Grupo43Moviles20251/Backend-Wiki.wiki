@@ -201,6 +201,7 @@ data class Restaurant(
 ```
 
 #### View
+The Screen is responsible for rendering the UI and capturing user interactions. It observes changes in the ViewModel and updates the UI accordingly.
 
 ```kotlin
 @Composable
@@ -219,6 +220,32 @@ fun HomeScreen(
                 }
 }
 ```
+
+#### ViewModel
+The ViewModel serves as an intermediary between the View and the Model, managing UI logic, transforming data, and presenting it to the View while ensuring lifecycle awareness.
+
+```kotlin
+class HomeViewModel : ViewModel() {
+
+    init {
+        getRestaurants()
+    }
+
+    fun getRestaurants() {
+        println("Llamando a getRestaurants")
+        viewModelScope.launch {
+            repository.getRestaurants { restaurants, error ->
+                if (restaurants != null) {
+                    _restaurants.value = restaurants
+                    println("Lista de restaurantes cargada correctamente: $restaurants")
+
+                } else {
+                    _errorMessage.value = error
+                }
+            }
+        }
+    }
+}
 
 
 ### Flutter/Dart
