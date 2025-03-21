@@ -5,36 +5,35 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 ## 📂 Deliverables and Evaluation  
 
-# Contributions
+<details>
+  <summary><strong>Contributions</strong></summary>
 
 ## **Juan Leonardo Rangel Barrera Contributions:**
 
 ### MS5
-
-- Including material design components
-- Prototyping of login screen, sign up screen and forgot password screen.
-- Prototyping of navigation across this screens
-- Prototype integration of styles and colors
+- Including material design components  
+- Prototyping of login screen, sign-up screen and forgot password screen.  
+- Prototyping of navigation across these screens  
+- Prototype integration of styles and colors  
 
 ### MS6
-
-- Color Palette
-- Fonts
+- Color Palette  
+- Fonts  
 
 ### MS7
-
-- Enhancement of the value proposal.
+- Enhancement of the value proposal.  
 
 ### Sprint 2
+- Setup of Firebase services.  
+- Setup of base Kotlin project.  
+- Setup of base backend.  
+- Implementation of login, register, profile, and location screens in the Kotlin app with their features.  
+- Development of Kotlin app components diagram.  
+- Development of own business question in pipeline diagram and API.  
+- Description of patterns used in the Kotlin app.  
+- Participation in ethics video.  
 
-- Setup of firebase services.
-- Setup of base Kotlin project.
-- Setup of base backend.
-- Implementation of login, register, profile, and location screens in the kotlin app with their features.
-- Development of Kotlin app components diagram.
-- Development of own business question in pipeline diagram and API.
-- Description of patterns used in the kotlin app.
-- Participation in ethics video.
+</details>
 
 # Implemented Business Questions.
 
