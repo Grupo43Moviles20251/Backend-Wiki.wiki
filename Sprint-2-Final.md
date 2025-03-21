@@ -182,6 +182,24 @@ class RestaurantRepository @Inject constructor(
 }
 ```
 
+### MVVM
+#### Model
+The MVVM (Model-View-ViewModel) pattern is designed to separate concerns within an application, enhancing modularity, testability, and maintainability. Its structured approach makes it a popular choice for modern Android development.
+
+```kotlin
+data class Restaurant(
+    val name: String,
+    val imageUrl: String,
+    val description: String,
+    val latitude: Double,
+    val longitude: Double,
+    val address: String,
+    val products: List<Product>,
+    val rating: Double,
+    val type: Int
+)
+```
+
 ### Flutter/Dart
 
 # Implemented Features
