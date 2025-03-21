@@ -151,7 +151,7 @@ The overall architecture efficiently distributes tasks across different environm
 ## Components Diagram
 ### Kotlin
 
-![image](https://github.com/user-attachments/assets/8acad0fa-a62a-41fd-b8df-f53ba89fb02f)
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/c6221054-95e0-443f-a81b-557d5677c82c" />
 In the previous diagram, we can see the different components developed in the Kotlin app. The diagram portrays the interactions among the three principal developed elements: views (blue), view models (yellow), and repositories (cyan). Additionally, it highlights the data sources (purple) which the repositories interact with to provide data to the application.
 
 The architecture follows the MVVM pattern (Model-View-ViewModel), where:
