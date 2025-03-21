@@ -4,8 +4,15 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 
 ## 📂 Deliverables and Evaluation  
+
+# Contributions
+
+### **Juan Leonardo Rangel Barrera Contributions:**
+
+#### MS5
+
 List all the business questions that you will implement with their
-respective type (and rationale
+respective type (and rationale)
 
 # Implemented Business Questions.
 
@@ -27,6 +34,8 @@ respective type (and rationale
 # Architectural Design
 
 ## Class Diagram
+
+### Domain Model
 
 ## Deployment Diagram
 
