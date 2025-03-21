@@ -7,12 +7,17 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 # Contributions
 
-### **Juan Leonardo Rangel Barrera Contributions:**
+## **Juan Leonardo Rangel Barrera Contributions:**
 
-#### MS5
+### MS5
 
-List all the business questions that you will implement with their
-respective type (and rationale)
+- Including material design components
+- Prototyping of login screen, sign up screen and forgot password screen.
+- Prototyping of navigation across this screens
+- Prototype integration of styles and colors
+
+### MS6
+
 
 # Implemented Business Questions.
 
