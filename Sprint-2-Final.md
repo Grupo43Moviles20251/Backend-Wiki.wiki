@@ -248,6 +248,27 @@ class HomeViewModel : ViewModel() {
 }
 ```
 
+#### Singleton
+
+
+The RepositoryModule is a Dagger Hilt module responsible for providing dependencies related to the RestaurantRepository. It is annotated with @Module to indicate that it provides dependencies and @InstallIn(SingletonComponent::class) to ensure that these dependencies persist throughout the application’s lifecycle.
+
+```kotlin
+@Module
+@InstallIn(SingletonComponent::class)
+object RepositoryModule {
+
+    @Provides
+    @Singleton
+    fun provideRestaurantRepository(
+        firestore: FirebaseFirestore
+    ): RestaurantRepository {
+        return RestaurantRepository(firestore)
+    }
+}
+```
+
+
 ### Flutter/Dart
 
 # Implemented Features
