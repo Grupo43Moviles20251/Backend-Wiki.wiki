@@ -52,21 +52,23 @@ etc
 # Implemented Features
 
 ## 1. Functionality that uses at least one sensor in the phone
+> In our map screen we implemented a feature that allows user to use a google map implementation using user current location thanks to the GPS sensor built in phones.
+
 
 ## 2. Functionality that answers type 2 questions
-
-**Type 2: Are all the nearby restaurants displayed when users open the map and allow GPS access?**
-> This is a type 2 question because it focuses on user experience and location-based services by determining whether all nearby restaurants are displayed when users open the map and allow GPS access. This insight helps improve data accuracy and ensures users receive relevant recommendations based on their location.
-> This is a corrected business question because we find out that our previous Type 2 BQs do not satisfy their own meaning as direct user experience questions.
+> In our map screen we implemented a feature that responds to **(Type 2: Are all the nearby restaurants displayed when users open the map and allow GPS access?) BQ. This map shows all the restaurants nearby to the user location. The map shows with markers all the restaurants and are clickable to see more info about the place.
 
 ## 3. Functionality that is context aware
-> Because both sub teams have 2 members, we prefered to choose the 1. before 3.
+> Because both sub teams have 2 members, we preferred to choose the 1 (Functionality with sensor). before 3.
 
 ## 4. Functionality that is considered as a smart feature
+> In our map screen when the users click in some near restaurant they have a button that gives them instructions to go to that place redirecting to google maps. 
  
 ## 5. Functionality that allows users authentication
+> For this feature we implemented a sign in, register and forgot password in our app with the integration of firebase Auth.
 
 ## 6. Functionality that uses external services
+> For this functionality's we implemented some external services. For example; we use Firebase storage in order to save the collections about the restaurants, persists the users and saving the analytics. Another example is the google maps API who allows us to use their map in the LocationScreen
 
 ## Additional features
 
