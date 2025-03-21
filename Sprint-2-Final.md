@@ -21,6 +21,21 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 - Color Palette
 - Fonts
 
+### MS7
+
+- Enhancement of the value proposal.
+
+### Sprint 2
+
+- Setup of firebase services.
+- Setup of base Kotlin project.
+- Setup of base backend.
+- Implementation of login, register, profile, and location screens in the kotlin app with their features.
+- Development of Kotlin app components diagram.
+- Development of own business question in pipeline diagram and API.
+- Description of patterns used in the kotlin app.
+- Participation in ethics video.
+
 # Implemented Business Questions.
 
 
