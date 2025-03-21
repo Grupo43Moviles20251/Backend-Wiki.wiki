@@ -114,9 +114,9 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 
 
-# Analy
+# Analytics Pipeline
 ![MotorAnalítica1 drawio](https://github.com/user-attachments/assets/a67df178-000c-4ecc-9fab-884ae2cfdbaa)
-tics Pipeline
+
 
 ## Analytics Pipeline Overview
 
