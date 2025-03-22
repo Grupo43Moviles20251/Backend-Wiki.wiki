@@ -128,6 +128,8 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 **Type 2: What is the average time a user spends browsing food offers in the app?**
 >This is a Type 2 question because it focuses on improving the direct user experience by measuring the time users spend browsing food offers in the app. This information is valuable for product managers and designers to understand user engagement and identify whether users are exploring enough offers. It helps in determining whether the app’s user interface, offer visibility, or other aspects need to be enhanced to increase time spent on food-related content, ultimately driving user satisfaction and engagement.
 
+**Type 3: Which moments and screens in the app do users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?**  
+> This is a type 3 question because it focuses on user behavior and engagement by identifying the moments and screens where users spend the most time. Understanding these high-engagement areas allows product managers and designers to optimize the user experience, improve retention, and strategically integrate monetization opportunities without disrupting the flow. This ensures the app remains user-friendly while maximizing revenue potential.
 
 
 # Analytics Pipeline
