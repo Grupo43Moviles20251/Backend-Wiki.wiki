@@ -193,18 +193,18 @@ For data processing, we utilize FastAPI to retrieve and compute the average time
 This processed data can be used to optimize the user experience and identify potential areas where the app can be improved for higher engagement and retention.
 
 
-### Type 3: What are the moments and screens in the app where users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?  
+### Type 5: What are the moments and screens in the app where users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?  
 
 To answer this question, the first layer involves capturing user interactions within the app, where raw data is collected based on navigation events. This includes tracking when users enter and exit specific screens, allowing us to measure the time spent on each page. By analyzing these patterns, we can identify high-engagement areas and optimize them for better user experience and monetization.  
 
-During the integration step, we track interactions across various screens and log key fields such as `screen_name` (the name of the page), `entry_timestamp` (when the user enters the screen), and `exit_timestamp` (when they leave). This data is then transferred to Firestore and stored in the `screen_activity` collection for further processing.  
+During the integration step, we track interactions across various screens and log key fields such as `screen_name` (the name of the page), `duración ` (when the user enters the screen). This data is then transferred to Firestore and stored in the `screenpages` collection for further processing.  
 
 For data analysis, we use FastAPI to retrieve and compute user engagement metrics. This involves aggregating the total time users spend on each screen, identifying the most visited pages, and analyzing retention patterns. By understanding these trends, we can make informed decisions on UI improvements, feature enhancements, and ad placements.  
 
 #### Steps to Implement:  
-1. Retrieve the `screen_pages` collection from the database.  
+1. Retrieve the `screenpages` collection from the database.  
 2. Convert all entries into Python dictionaries.  
-3. Calculate the duration of each screen visit using `duración `.  
+3. Calculate the duration of each screen visit using `duration `.  
 4. Aggregate total time spent on each screen Per hour of the day and identify high-engagement areas.  
 5. Use insights to optimize screen layouts, improve navigation, and enhance monetization strategies.  
 
