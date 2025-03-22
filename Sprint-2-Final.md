@@ -172,6 +172,9 @@ The following diagram represents a structured process for collecting, analyzing,
 This pipeline offers a detailed understanding of how users interact with the app, identifies pain points like crashes, and delivers tailored insights to improve both user experience and app stability.
 
 ## Description (For each bq)
+
+
+
 ### Type 2: What is the average time a user spends browsing food offers in the app?
 
 To answer this question, the first layer involves capturing user interactions within the app, where raw data is collected based on actions such as navigating to the homepage or search page, and browsing through food offers. By tracking the entry and exit timestamps of each screen visit, we measure the duration a user spends on these pages. This data is then ingested and stored, allowing us to calculate the average time users spend on food-related screens, which helps in understanding user engagement and enhancing app performance.
@@ -189,6 +192,23 @@ For data processing, we utilize FastAPI to retrieve and compute the average time
 
 This processed data can be used to optimize the user experience and identify potential areas where the app can be improved for higher engagement and retention.
 
+
+### Type 3: What are the moments and screens in the app where users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?  
+
+To answer this question, the first layer involves capturing user interactions within the app, where raw data is collected based on navigation events. This includes tracking when users enter and exit specific screens, allowing us to measure the time spent on each page. By analyzing these patterns, we can identify high-engagement areas and optimize them for better user experience and monetization.  
+
+During the integration step, we track interactions across various screens and log key fields such as `screen_name` (the name of the page), `entry_timestamp` (when the user enters the screen), and `exit_timestamp` (when they leave). This data is then transferred to Firestore and stored in the `screen_activity` collection for further processing.  
+
+For data analysis, we use FastAPI to retrieve and compute user engagement metrics. This involves aggregating the total time users spend on each screen, identifying the most visited pages, and analyzing retention patterns. By understanding these trends, we can make informed decisions on UI improvements, feature enhancements, and ad placements.  
+
+#### Steps to Implement:  
+1. Retrieve the `screen_pages` collection from the database.  
+2. Convert all entries into Python dictionaries.  
+3. Calculate the duration of each screen visit using `duración `.  
+4. Aggregate total time spent on each screen Per hour of the day and identify high-engagement areas.  
+5. Use insights to optimize screen layouts, improve navigation, and enhance monetization strategies.  
+
+This processed data provides valuable insights into user behavior, allowing us to refine the app’s design for better usability and strategically place monetization elements where users are most engaged.  
 
 # Architectural Design
 
