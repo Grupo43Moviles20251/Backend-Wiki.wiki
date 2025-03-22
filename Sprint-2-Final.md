@@ -161,6 +161,36 @@ The following diagram represents a structured process for collecting, analyzing,
 This pipeline offers a detailed understanding of how users interact with the app, identifies pain points like crashes, and delivers tailored insights to improve both user experience and app stability.
 
 ## Description (For each bq)
+### Type 2: What is the average time a user spends browsing food offers in the app?
+
+To answer this question, the first layer captures user interaction data by tracking the time spent on specific screens, such as the homepage and search page. The raw data is recorded every time the user enters and exits these pages. To measure this, we capture the duration of time that the user spends browsing food offers by logging the screen entry and exit timestamps.
+
+#### Ingestion:
+During the integration process, we capture the data when the user interacts with specific pages. We collect the following fields:
+
+- `screen_name`: The name of the screen the user interacts with (e.g., HomePage, SearchPage).
+- `duration`: The time the user spends on that screen.
+- `timestamp`: The time the interaction occurred.
+
+This data is stored in the Firestore database, specifically in the `screen_times` collection. Each entry contains the screen name, duration, and timestamp of when the user started and ended the interaction.
+
+#### Data Processing:
+For the data processing layer, we use FastAPI to retrieve and process the data from Firestore. The steps are as follows:
+
+1. Retrieve the `screen_times` collection.
+2. Convert all entries into Python dictionaries.
+3. Calculate the total duration of time spent on each screen by user.
+4. Filter the data to consider only the HomePage and SearchPage.
+5. Calculate the average time spent on these screens across all users.
+
+This process helps us understand how much time users are spending browsing food offers in the app, which is crucial for improving the user experience and optimizing the app.
+
+#### Data Presentation:
+Finally, the processed data can be visualized in Power BI or any data analysis tool as:
+
+- A **line graph** showing the average time spent on screens.
+- **Bar charts** to represent user engagement on different screens.
+
 
 # Architectural Design
 
