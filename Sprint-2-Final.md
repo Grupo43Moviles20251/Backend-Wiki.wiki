@@ -150,6 +150,14 @@ This pipeline offers a detailed understanding of how users interact with the app
 
 ## Domain Model
 
+![Clase UML (1)](https://github.com/user-attachments/assets/5650a3b2-9847-453b-a63a-60e2917debe6)
+
+A UML class diagram illustrates our no-foodwaste system with interconnected entities. The Restaurant class contains attributes including address, description, imageUrl, latitude, longitude, name, and an array of products. Each restaurant maintains a one-to-many relationship with products.
+The Product class features attributes such as amount, available status, discountPrice, productId, and productName. Products are connected to restaurants (with many products belonging to a single restaurant) and to order items (where one product can appear in multiple order items).
+The User class includes attributes for address, available status, discountPrice, productId, and productName. Users can place multiple orders, establishing a one-to-many relationship with the Order class.
+The Order class contains attributes for amount, available status, discountPrice, productId, and productName. Orders are connected to users (with many orders belonging to one user) and can contain multiple order items.
+The OrderItem class includes attributes for amount, available status, discountPrice, productId, and productName. Order items serve as the connection between orders and products, with many order items belonging to one order and many order items potentially referencing a single product.
+
 ## Firebase collections
 ![image](https://github.com/user-attachments/assets/3327146c-ec41-4fd2-8a0f-18122e2db2b1)
 In this schema, we maintain the core domain concepts while leveraging the flexibility of NoSQL databases to optimize data retrieval and minimize query complexity. The User collection stores user-specific information independently, as it does not impact other collections. This separation ensures efficient user data management without unnecessary dependencies.
@@ -200,6 +208,15 @@ The architectural pattern used, MVVM, is particularly suitable for the reactive 
 
 
 ### Flutter/Dart
+The application follows the MVVM (Model-View-ViewModel) architecture, organizing the codebase into three layers: View, ViewModel, and Model. The View layer handles UI rendering and user interactions, with screens like HomePage, LoginPage, SignUpPage, ForgotPasswordPage, and MapPage. Each screen is associated with a dedicated ViewModel, such as AuthViewModel, MapViewModel, SearchViewModel, and HomeViewModel, which manage business logic, process data, and update the View. The ViewModel communicates with repositories (e.g., AuthRepository, RestaurantRepository) to fetch or update data, ensuring modularity and testability.
+
+The Model layer manages data interactions with external sources like Firebase for authentication and real-time data, local sensors for device-specific data (e.g., GPS), and APIs for external data retrieval. This separation of concerns ensures maintainability, scalability, and flexibility. The View observes ViewModel state changes reactively, keeping the UI updated. For example, in the LoginPage, user input triggers the AuthViewModel to validate credentials via AuthRepository, which interacts with Firebase. The ViewModel processes the response and updates the View accordingly.
+
+This architecture promotes modularity, reusability, and testability, allowing new features to be added without disrupting existing functionality. Reactive programming ensures efficient data flow and a smooth user experience.
+
+
+![image](https://github.com/user-attachments/assets/dce27ce7-c418-427a-8a21-c05a70363d51)
+
 
 ## Patterns
 
