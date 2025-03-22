@@ -326,7 +326,100 @@ object RepositoryModule {
 
 
 ### Flutter/Dart
+### Repository
+![image](https://github.com/user-attachments/assets/63aecbd6-298f-407a-ba50-b51138319c1f)
+The Repository Pattern is a software design pattern that abstracts the data access layer, enabling a clear separation between business logic and data retrieval from different sources, such as databases, web services, or APIs. This pattern is structured into three fundamental layers:
 
+**Function In the viewModel called by the Screen.**
+
+
+```dart
+class RestaurantRepository {
+  final String apiUrl = "http://192.168.0.134:8000/restaurants"; // URL del backend
+  
+  Future<List<Restaurant>> fetchRestaurants() async {
+    try {
+      var response = await http.get(Uri.parse(apiUrl));
+
+      if (response.statusCode == 200) {
+        List<dynamic> jsonList = json.decode(response.body);
+        return jsonList.map((json) => Restaurant.fromJson(json)).toList();
+      } else {
+        throw Exception("Error al obtener restaurantes.");
+      }
+    } catch (e) {
+      print("Error en fetchRestaurants: $e");
+      return [];
+    }
+  }
+}
+
+```
+
+### MVVM
+#### Model
+The MVVM (Model-View-ViewModel) pattern is designed to separate concerns within an application, enhancing modularity, testability, and maintainability. Its structured approach makes it a popular choice for modern Android development.
+
+```dart
+class Restaurant {
+  final String name;
+  final String imageUrl;
+  final String description;
+  final double latitude;
+  final double longitude;
+  final String address;
+  final List<Product> products;
+  final double rating;
+  final int type;
+```
+
+#### View
+The Screen is responsible for rendering the UI and capturing user interactions. It observes changes in the ViewModel and updates the UI accordingly.
+
+```dart
+ChangeNotifierProvider(
+  create: (_) => HomeViewModel()..loadRestaurants(), // Llamada al ViewModel y carga de restaurantes
+  child: Consumer<HomeViewModel>(
+    builder: (context, viewModel, child) {
+      return CustomScaffold(
+        body: viewModel.isLoading
+            ? Center(child: CircularProgressIndicator()) // Indicador de carga
+            : ListView.builder(
+                itemCount: viewModel.restaurants.length, // Muestra el número de restaurantes obtenidos
+                itemBuilder: (context, index) {
+                  Restaurant restaurant = viewModel.restaurants[index]; // Toma el restaurante del modelo
+                  return _buildRestaurantCard(restaurant); // Muestra el restaurante en una tarjeta
+                },
+              ),
+        selectedIndex: selectedIndex, // Establece el índice seleccionado
+      );
+    },
+  ),
+);
+
+```
+
+#### ViewModel
+The ViewModel serves as an intermediary between the View and the Model, managing UI logic, transforming data, and presenting it to the View while ensuring lifecycle awareness.
+
+```kotlin
+class HomeViewModel extends ChangeNotifier {
+  final RestaurantRepository _restaurantRepository = RestaurantRepository();
+  List<Restaurant> restaurants = [];
+  bool isLoading = true;
+
+  Future<void> loadRestaurants() async {
+    isLoading = true;
+    notifyListeners();
+    
+    restaurants = await _restaurantRepository.fetchRestaurants();
+    
+    isLoading = false;
+    notifyListeners();
+  }
+}
+
+```
 # Implemented Features
 
 ## 1. Functionality that uses at least one sensor in the phone
