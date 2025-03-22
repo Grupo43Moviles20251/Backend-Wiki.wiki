@@ -201,11 +201,11 @@ During the integration step, each time a user interacts with a screen, the app u
 For data processing, we use FastAPI to query the database and analyze feature usage over a selected time frame. By aggregating the usage counts, we can determine which features are used the least, helping the product team decide whether to improve, promote, or remove these features.
 
 #### Steps to Implement:
-	1.	Retrieve all documents from the feature_usage collection for the desired date range.
-	2.	Convert each document into a dictionary.
-	3.	Sum the usage counts for each screen across all documents.
-	4.	Sort features by usage count in ascending order.
-	5.	Identify and report the least used features.
+1.	Retrieve all documents from the feature_usage collection for the desired date range.
+2.	Convert each document into a dictionary.
+3.	Sum the usage counts for each screen across all documents.
+4.	Sort features by usage count in ascending order.
+5.	Identify and report the least used features.
 
 This processed data helps product designers and developers focus on improving underutilized parts of the app, ensuring resources are invested in features that bring value to users.
 
@@ -219,11 +219,11 @@ In the integration step, daily logs are created automatically, with each documen
 For data analysis, we retrieve data from the last three months and group it by week or month to identify long-term trends. Using this grouped data, we calculate the usage growth for each feature and identify those with a consistent upward trend.
 
 #### Steps to Implement:
-	1.	Retrieve all documents from the feature_usage collection over the last three months.
-	2.	Convert the documents into time-series data grouped by screen and date.
-	3.	Aggregate usage counts by weekly or monthly intervals.
-	4.	Analyze usage trends and calculate growth rates for each feature.
-	5.	Identify features with consistent growth in usage over time.
+1.	Retrieve all documents from the feature_usage collection over the last three months.
+2.	Convert the documents into time-series data grouped by screen and date.
+3.	Aggregate usage counts by weekly or monthly intervals.
+4.	Analyze usage trends and calculate growth rates for each feature.
+5.	Identify features with consistent growth in usage over time.
 
 This analysis provides insight into which features are becoming more relevant to users, allowing the product team to prioritize enhancements and invest in areas that drive user engagement.
 
