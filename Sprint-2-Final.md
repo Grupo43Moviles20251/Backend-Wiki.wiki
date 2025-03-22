@@ -71,14 +71,30 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 
 ### MS5
 
+- Prototyping of profile screen
+- Prototyping of favorite restaurants screen
+
 ### MS6
 
-
+- Icon Styling in the UI
 
 ### MS7
- 
+
+- Navigational Patterns
 
 ### Sprint 2
+
+- Development of the sign up screen
+- Development of the log in screen
+- Development of the forgot password screen
+- Development of the map screen
+- Implementation of BQ #13 type 5
+- Backend development for the sign up screen
+- Backend development for the log in screen
+- Backend development for the map screen
+- Components diagram
+- Domain model
+
  
 </details>
 
