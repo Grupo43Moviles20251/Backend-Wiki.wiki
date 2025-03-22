@@ -63,6 +63,7 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 - Backend development for the home screen
 - Backend development for the search screen
 - Restaurant filtering by name, type, and product for an optimized search experience
+- Participation in ethics video. 
  
 </details>
 
@@ -94,6 +95,7 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
 - Backend development for the map screen
 - Components diagram
 - Domain model
+- Participation in ethics video
 
  
 </details>
@@ -102,15 +104,24 @@ Welcome! Here you will find all the deliverables for **Sprint 2**, organized cle
  <summary><h3> Santiago Molina Contributions:</h3></summary>
 
 ### MS5
-
+- Prototyping of Map Page
 ### MS6
-
+- Functional Purpose
 
 
 ### MS7
- 
+- Enhancement of the value proposal. 
 
 ### Sprint 2
+
+- Backend development for the home screen FLUTTER
+- Backend development for the search screen FLUTTER
+- Development of the home screen FLUTTER
+- Development of the search screen FLUTTER
+- Analytic Pipeline Diagram and description.
+- Implementation of BQ #3 type 2
+- Description of patterns used in the Flutter app.  
+- Participation in ethics video.  
  
 </details>
 
