@@ -192,8 +192,42 @@ For data processing, we utilize FastAPI to retrieve and compute the average time
 
 This processed data can be used to optimize the user experience and identify potential areas where the app can be improved for higher engagement and retention.
 
+### Type 3: Which app features are used the least by users?
 
-### Type 5: What are the moments and screens in the app where users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?  
+To answer this question, the first step is to capture how often users interact with each feature of the app. This is done by incrementing usage counters each time a user opens a specific screen. These counters are stored daily in the feature_usage collection in Firestore, where each document corresponds to a specific date and contains fields such as HomeScreen, LoginScreen, ProfileScreen, etc.
+
+During the integration step, each time a user interacts with a screen, the app updates the corresponding field in the feature_usage collection. The fields logged include the name of the screen and a usage counter, along with a last_used_by field to track the latest user interaction.
+
+For data processing, we use FastAPI to query the database and analyze feature usage over a selected time frame. By aggregating the usage counts, we can determine which features are used the least, helping the product team decide whether to improve, promote, or remove these features.
+
+#### Steps to Implement:
+	1.	Retrieve all documents from the feature_usage collection for the desired date range.
+	2.	Convert each document into a dictionary.
+	3.	Sum the usage counts for each screen across all documents.
+	4.	Sort features by usage count in ascending order.
+	5.	Identify and report the least used features.
+
+This processed data helps product designers and developers focus on improving underutilized parts of the app, ensuring resources are invested in features that bring value to users.
+
+
+### Type 3: Which features have shown a consistent increase in usage over the past three months?
+
+To answer this question, we analyze historical usage data stored in the feature_usage collection. Each document corresponds to a date and records the number of times each feature was used on that day. By analyzing these trends over time, we can identify which features are gaining popularity.
+
+In the integration step, daily logs are created automatically, with each document containing fields like HomeScreen, SearchScreen, ProfileScreen, and so on. This setup provides a time series of usage data for each screen.
+
+For data analysis, we retrieve data from the last three months and group it by week or month to identify long-term trends. Using this grouped data, we calculate the usage growth for each feature and identify those with a consistent upward trend.
+
+#### Steps to Implement:
+	1.	Retrieve all documents from the feature_usage collection over the last three months.
+	2.	Convert the documents into time-series data grouped by screen and date.
+	3.	Aggregate usage counts by weekly or monthly intervals.
+	4.	Analyze usage trends and calculate growth rates for each feature.
+	5.	Identify features with consistent growth in usage over time.
+
+This analysis provides insight into which features are becoming more relevant to users, allowing the product team to prioritize enhancements and invest in areas that drive user engagement.
+
+### Type 3: What are the moments and screens in the app where users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?  
 
 To answer this question, the first layer involves capturing user interactions within the app, where raw data is collected based on navigation events. This includes tracking when users enter and exit specific screens, allowing us to measure the time spent on each page. By analyzing these patterns, we can identify high-engagement areas and optimize them for better user experience and monetization.  
 
