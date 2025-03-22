@@ -282,6 +282,7 @@ This architecture promotes modularity, reusability, and testability, allowing ne
 
 
 ![image](https://github.com/user-attachments/assets/dce27ce7-c418-427a-8a21-c05a70363d51)
+![image](https://github.com/user-attachments/assets/4b9f9da2-7b5a-4195-ad61-59a03e91e9bf)
 
 
 ## Patterns
