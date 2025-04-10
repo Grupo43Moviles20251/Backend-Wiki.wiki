@@ -563,3 +563,7 @@ class HomeViewModel extends ChangeNotifier {
 
 [Ethics Video](https://youtu.be/Gc33eMKC4ks)
 
+
+# DashBoard
+![image](https://github.com/user-attachments/assets/4d9e9002-03aa-41a6-8223-76b08f352885)
+
