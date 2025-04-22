@@ -40,6 +40,23 @@
 
 Type 1: What is the users number of each device? leo
 
+# Eventual Connectivity Strategies
+
+## Kotlin
+
+| Feature / Screen       | Sign In Screen |
+|------------------------|----------------|
+| **Event Description**  | The user tries to sign in using email/password or Google Sign-In while there is no internet connection. |
+| **System Response**    | The system will notify the user to log in when internet connection is available.  |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          | The login process requires real-time communication with Backend and Firebase Authentication services. If the user is offline, any attempt to sign in will fail. To maintain a good user experience and avoid silent failures or freezes, the system detects the lack of connectivity and displays a clear, non-blocking message. This avoids security risks and confusion that could arise from storing or attempting to cache sensitive credentials without authentication. |
+
+
+
+
 # Multithreading Strategy
 
 ## Kotlin
