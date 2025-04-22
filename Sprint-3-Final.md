@@ -55,7 +55,7 @@ Type 1: What is the users number of each model of mobile device? leo
 | **Stored Data Type**   | N/A |
 | **Rationale**          | The login process requires real-time communication with Backend and Firebase Authentication services. If the user is offline, any attempt to sign in will fail. To maintain a good user experience and avoid silent failures or freezes, the system detects the lack of connectivity and displays a clear, non-blocking message. This avoids security risks and confusion that could arise from storing or attempting to cache sensitive credentials without authentication. |
 
-|------------------------|----------------|
+
 | **Event Description**  | The user tries to sign in but losses internet connection while the app is checking his credentials. |
 | **System Response**    | The system will notify the user that there was an error during the credential verification.  |
 | **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
