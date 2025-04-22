@@ -125,3 +125,7 @@ suspend fun getFavorites(allRestaurants: List<Restaurant>): List<Restaurant> = w
 ## Kotlin
 
 sharedpreferences bla bla....
+
+# Caching Strategy
+
+## Kotlin
