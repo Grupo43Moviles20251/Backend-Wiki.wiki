@@ -61,8 +61,6 @@ Using these correctly helps ensure that the **main thread stays free for UI upda
 
 ---
 
-## Implementation in Our App
-
 We implemented **multithreading** with `Dispatchers.IO` in the `FavoriteRepository`, where we manage favorites using `SharedPreferences`.
 
 ### FavoriteRepository (Concurrency at the Repository Layer)
