@@ -44,6 +44,8 @@ Type 1: What is the users number of each model of mobile device? leo
 
 ## Kotlin
 
+### Login Screen
+
 | Feature / Screen       | Log In Screen |
 |------------------------|----------------|
 | **Event Description**  | The user tries to sign in using email/password or Google Sign-In while there is no internet connection. |
@@ -64,7 +66,7 @@ Type 1: What is the users number of each model of mobile device? leo
 | **Stored Data Type**   | N/A |
 | **Rationale**          | Since sign-in depends on real-time server access to validate credentials, an unexpected loss of connectivity can prevent the authentication process from completing. Clearly notifying the user about the connectivity issue helps avoid confusion and sets clear expectations for when to retry. This approach enhances the user experience by providing specific error information and reducing the frustration caused by vague or stalled actions. |
 
-
+### Sign Up screen
 
 | Feature / Screen       | Sign Up Screen |
 |------------------------|----------------|
