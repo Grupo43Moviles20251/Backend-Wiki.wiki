@@ -78,8 +78,7 @@ suspend fun getFavorites(allRestaurants: List<Restaurant>): List<Restaurant> = w
     val favorites = getFavoriteNames()
     allRestaurants.filter { it.name in favorites }
 }
+```
 
 # Local Storage Strategy
-
-## Kotlin
 
