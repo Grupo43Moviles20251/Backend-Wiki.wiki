@@ -44,7 +44,8 @@ Type 1: What is the users number of each model of mobile device? leo
 
 ## Kotlin
 
-| Feature / Screen       | Log In Screen |
+### Login Screen
+
 |------------------------|----------------|
 | **Event Description**  | The user tries to sign in using email/password or Google Sign-In while there is no internet connection. |
 | **System Response**    | The system will notify the user to log in when internet connection is available.  |
@@ -54,7 +55,6 @@ Type 1: What is the users number of each model of mobile device? leo
 | **Stored Data Type**   | N/A |
 | **Rationale**          | The login process requires real-time communication with Backend and Firebase Authentication services. If the user is offline, any attempt to sign in will fail. To maintain a good user experience and avoid silent failures or freezes, the system detects the lack of connectivity and displays a clear, non-blocking message. This avoids security risks and confusion that could arise from storing or attempting to cache sensitive credentials without authentication. |
 
-| Feature / Screen       | Log In Screen |
 |------------------------|----------------|
 | **Event Description**  | The user tries to sign in but losses internet connection while the app is checking his credentials. |
 | **System Response**    | The system will notify the user that there was an error during the credential verification.  |
@@ -65,8 +65,8 @@ Type 1: What is the users number of each model of mobile device? leo
 | **Rationale**          | Since sign-in depends on real-time server access to validate credentials, an unexpected loss of connectivity can prevent the authentication process from completing. Clearly notifying the user about the connectivity issue helps avoid confusion and sets clear expectations for when to retry. This approach enhances the user experience by providing specific error information and reducing the frustration caused by vague or stalled actions. |
 
 
+### Sign Up Screen
 
-| Feature / Screen       | Sign Up Screen |
 |------------------------|----------------|
 | **Event Description**  | The user tries to sign up (create user) using email/password while there is no internet connection. |
 | **System Response**    | The system will notify the user to try the register later when internet connection is available.  |
