@@ -123,3 +123,5 @@ suspend fun getFavorites(allRestaurants: List<Restaurant>): List<Restaurant> = w
 # Local Storage Strategy
 
 ## Kotlin
+
+sharedpreferences bla bla....
