@@ -110,25 +110,29 @@ Type 1: What is the users number of each model of mobile device?
 
 ### Profile screen
 
-| Feature / Screen       | Profile Screen |
-|------------------------|----------------|
-| **Event Description**  |  |
-| **System Response**    |  |
-| **Possible Antipatterns** |  |
-| **Caching + Retrieving Strategy** | N/A |
-| **Storage Type**       | N/A |
-| **Stored Data Type**   | N/A |
-| **Rationale**          | |
+
 
 | Feature / Screen       | Profile Screen |
 |------------------------|----------------|
-| **Event Description**  | The user tries to change his profile photo when offline. |
-| **System Response**    |  |
-| **Possible Antipatterns** |  |
+| **Event Description**  | The user tries to view their profile photo while offline. |
+| **System Response**    | If a photo has been previously uploaded, it is shown from cache. Otherwise, a generic placeholder image is displayed. |
+| **Possible Antipatterns** | `#3 Non-informative message` (if fallback image is shown without any context) |
+| **Caching + Retrieving Strategy** | Coil image caching + local storage fallback |
+| **Storage Type**       | Local file storage (e.g., internal directory or cache) |
+| **Stored Data Type**   | Profile image (bitmap or URI) |
+| **Rationale**          | To support offline access and improve user experience, the app uses image caching and local storage. This ensures that if a user has previously set a profile photo, they can still view it even without internet access. A fallback image avoids blank states. |
+
+
+
+| Feature / Screen       | Profile Screen |
+|------------------------|----------------|
+| **Event Description**  | The user tries to change their profile photo when offline. |
+| **System Response**    | A Toast message informs the user that changing the profile picture requires an internet connection. |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` (if no feedback is given) |
 | **Caching + Retrieving Strategy** | N/A |
 | **Storage Type**       | N/A |
 | **Stored Data Type**   | N/A |
-| **Rationale**          | |
+| **Rationale**          | Updating a profile photo requires uploading a new image to Firebase Storage. Without internet, this operation cannot proceed. A clear Toast message avoids confusion or app freeze, maintaining usability. |
 
 
 
