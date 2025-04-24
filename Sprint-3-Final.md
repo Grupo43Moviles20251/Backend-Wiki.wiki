@@ -124,7 +124,11 @@ suspend fun getFavorites(allRestaurants: List<Restaurant>): List<Restaurant> = w
 
 ## Kotlin
 
-sharedpreferences bla bla....
+| what is saved?       | why is it saved?                                                                 | where is it saved?                                      |
+|----------------------|----------------------------------------------------------------------------------|----------------------------------------------------------|
+| **User Credentials** | To maintain the session and access user data without needing to re-login        | **hybrid**<br>**local:** Firebase Auth cache<br>**remote:** Firebase Authentication backend |
+
+
 
 # Caching Strategy
 
