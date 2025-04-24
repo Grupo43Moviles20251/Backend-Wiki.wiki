@@ -16,6 +16,8 @@
 
 - Implementation of one Local Storage Strategy.
 
+- Implementation of one cache strategy.
+
 
 </details>
 
@@ -52,7 +54,13 @@
 
 2. Use the google maps code API and the google play map services to show the user the locations of restaurants near them.
 
-3. 
+3. The home screen shows all the restaurants.
+
+4. The search screen shows the restaurants filtered by search, cafeteria, restaurants or supermarkets.
+
+5. Profile screen that shows basic information about the user.
+
+6. Login, sign up and forgot password screens that are useful for the login or registering flow.
 
 # Implemented Business Questions.
 
