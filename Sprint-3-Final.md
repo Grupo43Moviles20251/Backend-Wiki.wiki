@@ -217,6 +217,12 @@ suspend fun fetchRestaurants(): Result<List<RestaurantDto>> = withContext(Dispat
 | **Favorites restaurant** | Because its a way to save the favorites locally using SharedPreferences        | **local:** SharedPreferences<br> |
 
 
+## Flutter
+
 # Caching Strategy
 
 ## Kotlin
+
+
+
+## Flutter
