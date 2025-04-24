@@ -214,7 +214,7 @@ suspend fun fetchRestaurants(): Result<List<RestaurantDto>> = withContext(Dispat
 |----------------------|----------------------------------------------------------------------------------|----------------------------------------------------------|
 | **User Credentials** | To maintain the session and access user data without needing to re-login        | **hybrid**<br>**local:** Firebase Auth cache<br>**remote:** Firebase Authentication backend |
 | **User Information** | To keep the basic user information with-out internet connection        | **hybrid**<br>**local:** Coil cache<br>**remote:** Firebase Collections |
-
+| **Favorites restaurant** | Because its a way to save the favorites locally using SharedPreferences        | **local:** SharedPreferences<br> |
 
 
 # Caching Strategy
