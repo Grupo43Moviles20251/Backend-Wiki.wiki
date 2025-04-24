@@ -216,7 +216,24 @@ suspend fun fetchRestaurants(): Result<List<RestaurantDto>> = withContext(Dispat
 | **User Information** | To keep the basic user information with-out internet connection        | **hybrid**<br>**local:** Coil cache (LRU)<br>**remote:** Firebase Collections |
 | **Favorites restaurant** | Because its a way to save the favorites locally using SharedPreferences        | **local:** SharedPreferences<br> |
 
+## Local Storage with SharedPreferences (`FavoriteRepository`)
 
+The `FavoriteRepository` provides a local persistence mechanism for user favorites using Android's `SharedPreferences`. This technique allows the app to store simple data (e.g., favorite restaurant names) locally and retrieve it across sessions, even without an internet connection.
+
+### How It Works
+
+`SharedPreferences` is used to save and retrieve a `Set<String>` representing the names of favorite restaurants. All operations are wrapped in `Dispatchers.IO` coroutines to keep them off the main thread and ensure smooth app performance.
+
+
+#### 1. **Storing Favorite Restaurant Names**
+
+```kotlin
+private fun saveFavoriteNames(favorites: Set<String>) {
+    sharedPreferences.edit()
+        .putStringSet(FAVORITES_KEY, favorites)
+        .apply()
+}
+```
 ## Flutter
 
 # Caching Strategy
