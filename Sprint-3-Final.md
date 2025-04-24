@@ -14,6 +14,8 @@
 
 - Implementation of the Favorites Screen.
 
+- Implementation of one Local Storage Strategy.
+
 
 </details>
 
