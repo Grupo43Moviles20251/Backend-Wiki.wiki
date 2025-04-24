@@ -106,7 +106,7 @@ Type 1: What is the users number of each model of mobile device?
 | **Caching + Retrieving Strategy** | N/A |
 | **Storage Type**       | N/A |
 | **Stored Data Type**   | N/A |
-| **Rationale**          | The password change process requires real-time communication with Firebase auth services. If the user is offline, any attempt to request password change  will fail. To maintain a good user experience and avoid silent failures or freezes, the system detects the lack of connectivity and displays a clear, non-blocking message. This avoids security risks and confusion that could arise from storing or attempting to cache sensitive credentials without authentication. |
+| **Rationale**          | The password change process requires real-time communication with Firebase auth services. If the user is offline, any attempt to request password change  will fail. To maintain a good user experience and avoid silent failures or freezes, the system detects the lack of connectivity and displays a clear, non-blocking message. |
 
 ### Profile screen
 
