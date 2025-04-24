@@ -5,6 +5,16 @@
  <summary><h3>Juan Leonardo Rangel Barrera Contributions:</h3></summary>
 
 ### Sprint 3
+
+** In Kotlin **
+
+- Implementation of the type 1 BQ question about users per mobile device.
+
+- Implementation of the multithreading strategy.
+
+- Implementation of the Favorites Screen.
+
+
 </details>
 
 <details>
@@ -36,9 +46,15 @@
 
 ## Sprint 2
 
+1. In the map screen, the map shows with markers the locations of restaurants that are nearby to the user location and allows with a button to use google maps to indicate the best route to the restaurant.
+
+2. Use the google maps code API and the google play map services to show the user the locations of restaurants near them.
+
+3. 
+
 # Implemented Business Questions.
 
-Type 1: What is the users number of each model of mobile device? leo
+Type 1: What is the users number of each model of mobile device?
 
 # Eventual Connectivity Strategies
 
