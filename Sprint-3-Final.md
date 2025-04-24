@@ -227,6 +227,11 @@ suspend fun fetchRestaurants(): Result<List<RestaurantDto>> = withContext(Dispat
 
 The `ProfileScreen` uses [Coil](https://coil-kt.github.io/coil/) to load and cache the user's profile image. This allows the app to display the image even when offline, improving the user experience and reducing repeated network usage.
 
+```kotlin
+import coil.compose.rememberAsyncImagePainter
+import coil.request.CachePolicy
+import coil.request.ImageRequest
+```
 
 ```kotlin
 Image(
