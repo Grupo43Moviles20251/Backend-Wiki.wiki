@@ -96,6 +96,40 @@ Type 1: What is the users number of each model of mobile device?
 | **Stored Data Type**   | N/A |
 | **Rationale**          | The Sign Up process requires real-time communication with Backend and Firebase Registering services. If the user is offline, any attempt to register  will fail. To maintain a good user experience and avoid silent failures or freezes, the system detects the lack of connectivity and displays a clear, non-blocking message. This avoids security risks and confusion that could arise from storing or attempting to cache sensitive credentials without authentication. |
 
+### ForgotPassword Screen
+
+| Feature / Screen       | Forgot Password Screen |
+|------------------------|----------------|
+| **Event Description**  |  |
+| **System Response**    | The system will notify the user to try the password change later when internet connection is available.  |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          | The password change process requires real-time communication with Firebase auth services. If the user is offline, any attempt to request password change  will fail. To maintain a good user experience and avoid silent failures or freezes, the system detects the lack of connectivity and displays a clear, non-blocking message. This avoids security risks and confusion that could arise from storing or attempting to cache sensitive credentials without authentication. |
+
+### Profile screen
+
+| Feature / Screen       | Profile Screen |
+|------------------------|----------------|
+| **Event Description**  |  |
+| **System Response**    |  |
+| **Possible Antipatterns** |  |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          | |
+
+| Feature / Screen       | Profile Screen |
+|------------------------|----------------|
+| **Event Description**  | The user tries to change his profile photo when offline. |
+| **System Response**    |  |
+| **Possible Antipatterns** |  |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          | |
+
 
 
 # Multithreading Strategy
