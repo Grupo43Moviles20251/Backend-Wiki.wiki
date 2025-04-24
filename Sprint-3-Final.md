@@ -228,6 +228,11 @@ The `FavoriteRepository` provides a local persistence mechanism for user favorit
 #### 1. **Storing Favorite Restaurant Names**
 
 ```kotlin
+
+private val sharedPreferences: SharedPreferences = context.getSharedPreferences(
+        PREFS_NAME, Context.MODE_PRIVATE
+    )
+
 private fun saveFavoriteNames(favorites: Set<String>) {
     sharedPreferences.edit()
         .putStringSet(FAVORITES_KEY, favorites)
