@@ -223,6 +223,22 @@ suspend fun fetchRestaurants(): Result<List<RestaurantDto>> = withContext(Dispat
 
 ## Kotlin
 
+### Profile Image Caching with Coil
 
+The `ProfileScreen` uses [Coil](https://coil-kt.github.io/coil/) to load and cache the user's profile image. This allows the app to display the image even when offline, improving the user experience and reducing repeated network usage.
+
+
+```kotlin
+Image(
+    painter = rememberAsyncImagePainter(
+        model = ImageRequest.Builder(context)
+            .data(photoUrl ?: R.drawable.profileicon) // Fallback image if no URL is available
+            .crossfade(true)                          // Smooth transition
+            .diskCachePolicy(CachePolicy.ENABLED)     // Enables disk caching
+            .build()
+    ),
+    contentDescription = "Profile Image"
+)
+```
 
 ## Flutter
