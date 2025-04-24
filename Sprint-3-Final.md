@@ -6,7 +6,7 @@
 
 ### Sprint 3
 
-** In Kotlin **
+**In Kotlin**
 
 - Implementation of the type 1 BQ question about users per mobile device.
 
