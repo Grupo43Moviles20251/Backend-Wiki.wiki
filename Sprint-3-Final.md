@@ -233,6 +233,11 @@ private fun saveFavoriteNames(favorites: Set<String>) {
         .putStringSet(FAVORITES_KEY, favorites)
         .apply()
 }
+
+companion object {
+        private const val PREFS_NAME = "favorites_prefs"
+        private const val FAVORITES_KEY = "favorites_list"
+    }
 ```
 ## Flutter
 
