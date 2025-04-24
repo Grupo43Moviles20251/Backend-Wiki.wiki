@@ -184,6 +184,28 @@ suspend fun getFavorites(allRestaurants: List<Restaurant>): List<Restaurant> = w
 }
 ```
 
+###  `BackendServiceAdapter` (Network Calls with Concurrency)
+
+All network operations are encapsulated within `Dispatchers.IO` coroutines to ensure that they are executed on a thread optimized for blocking IO operations like HTTP requests.
+
+```kotlin
+suspend fun fetchRestaurants(): Result<List<RestaurantDto>> = withContext(Dispatchers.IO) {
+    try {
+        val request = Request.Builder().url("${Constants.BASE_URL}/restaurants").build()
+        val response = client.newCall(request).execute()
+
+        if (response.isSuccessful) {
+            val body = response.body?.string() ?: return@withContext Result.failure(Exception("Empty body"))
+            Result.success(parseRestaurantsJson(body))
+        } else {
+            Result.failure(Exception("HTTP ${response.code}: ${response.message}"))
+        }
+    } catch (e: Exception) {
+        Result.failure(e)
+    }
+}
+```
+
 # Local Storage Strategy
 
 ## Kotlin
