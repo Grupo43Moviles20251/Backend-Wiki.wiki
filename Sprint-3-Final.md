@@ -288,8 +288,10 @@ The `FavoriteRepository` provides a local persistence mechanism for user favorit
 
 ### How It Works
 
-`SharedPreferences` is used to save and retrieve a `Set<String>` representing the names of favorite restaurants. All operations are wrapped in `Dispatchers.IO` coroutines to keep them off the main thread and ensure smooth app performance.
+The `FavoriteRepository` class handles saving and retrieving a `Set<String>` representing the names of favorite restaurants using `SharedPreferences`.
+All operations are executed inside `Dispatchers.IO` coroutines to ensure smooth app performance by avoiding main thread blocking.
 
+`SharedPreferences` was chosen instead of heavier solutions like Room or DataStore because the favorites data is small and simple (only strings), making a lightweight key-value storage approach ideal for this case.
 
 #### 1. **Storing Favorite Restaurant Names**
 
@@ -304,6 +306,39 @@ private fun saveFavoriteNames(favorites: Set<String>) {
         .putStringSet(FAVORITES_KEY, favorites)
         .apply()
 }
+
+```
+
+### Retrieving favorite restaurant names
+```kotlin
+private fun getFavoriteNames(): Set<String> {
+    return sharedPreferences.getStringSet(FAVORITES_KEY, emptySet()) ?: emptySet()
+}
+```
+
+### Managing favorites
+
+```kotlin
+suspend fun addFavorite(restaurantName: String) = withContext(Dispatchers.IO) {
+    val favorites = getFavoriteNames().toMutableSet()
+    favorites.add(restaurantName)
+    saveFavoriteNames(favorites)
+}
+
+suspend fun removeFavorite(restaurantName: String) = withContext(Dispatchers.IO) {
+    val favorites = getFavoriteNames().toMutableSet()
+    favorites.remove(restaurantName)
+    saveFavoriteNames(favorites)
+}
+
+suspend fun isFavorite(restaurantName: String): Boolean = withContext(Dispatchers.IO) {
+    getFavoriteNames().contains(restaurantName)
+}
+```
+
+### Constants
+
+```kotlin
 
 companion object {
         private const val PREFS_NAME = "favorites_prefs"
