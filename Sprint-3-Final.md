@@ -436,6 +436,81 @@ Image(
 
 ## Flutter
 
+### Caching Images with `CachedNetworkImage`
+
+In Flutter, **image caching** is essential to avoid loading the same image repeatedly, thus reducing network requests and improving performance. We use the `CachedNetworkImage` package to download and cache images locally. This package automatically handles caching and reusing images from the cache when the network is unavailable.
+
+### Example: `RestaurantCard` with Cached Images
+
+The `RestaurantCard` widget uses `CachedNetworkImage` to load and cache restaurant images. This allows the app to display the images quickly even when offline, providing a better user experience.
+
+```dart
+ClipRRect(
+  borderRadius: BorderRadius.vertical(top: Radius.circular(15)),
+  child: CachedNetworkImage(
+    imageUrl: restaurant.imageUrl,  // URL of the image
+    height: 150,
+    width: double.infinity,
+    fit: BoxFit.cover,
+    placeholder: (context, url) => Center(child: CircularProgressIndicator()), // Placeholder while image is loading
+    errorWidget: (context, url, error) => Icon(Icons.error), // Error image if loading fails
+  ),
+)
+```
+
+In this code, the `CachedNetworkImage` widget is used to load the restaurant image from a URL and cache it locally. The `placeholder` shows a loading spinner while the image is being fetched, and the `errorWidget` displays an error icon if the image fails to load.
+
+### How It Works
+
+When the `CachedNetworkImage` widget is used, it automatically checks if the image is already cached locally. If it is, it will display the cached image immediately, reducing network requests and improving the performance of the app. If the image is not cached, it will be fetched from the network and then cached for future use.
+
+## Caching Restaurant Data
+
+In addition to caching images, **SharedPreferences** is used to cache restaurant data locally for offline usage. When restaurant data is fetched from the network, it is cached in **SharedPreferences** so that it can be quickly accessed when the user is offline.
+
+```dart
+class HomeViewModel extends ChangeNotifier {
+  static const _cacheKey = 'restaurants_cache';
+  static const _cacheDurationKey = 'restaurants_cache_timestamp';
+  static const _cacheDuration = Duration(hours: 1); // Cache expires after 1 hour
+
+  Future<void> loadRestaurants() async {
+    final prefs = await SharedPreferences.getInstance();
+    final isConnected = await connectivityService.isConnected();
+
+    if (isConnected) {
+      try {
+        restaurants = await _restaurantRepository.fetchRestaurants();
+        final cacheData = restaurants.map((r) => r.toJson()).toList();
+        await prefs.setString(_cacheKey, json.encode(cacheData));
+        await prefs.setInt(_cacheDurationKey, DateTime.now().millisecondsSinceEpoch);
+      } catch (e) {
+        await _loadFromCache(prefs);
+      }
+    } else {
+      await _loadFromCache(prefs);
+    }
+  }
+
+  Future<void> _loadFromCache(SharedPreferences prefs) async {
+    final cachedData = prefs.getString(_cacheKey);
+    final cachedTimestamp = prefs.getInt(_cacheDurationKey) ?? 0;
+    final cacheAge = DateTime.now().difference(DateTime.fromMillisecondsSinceEpoch(cachedTimestamp));
+
+    if (cachedData != null && cacheAge < _cacheDuration) {
+      final List<dynamic> jsonData = json.decode(cachedData);
+      restaurants = jsonData.map((json) => Restaurant.fromJson(json)).toList();
+    } else {
+      restaurants = [];
+    }
+  }
+}
+```
+
+In this example, the list of restaurants is cached in **SharedPreferences**. If the app detects that there is no internet connection, it will use the cached data, ensuring the user has access to restaurant information even while offline.
+
+
+
 # Ethics Video
 
 [Ethics Video](https://youtu.be/iD2eRv8IHLY)
