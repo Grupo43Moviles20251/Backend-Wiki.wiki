@@ -345,6 +345,16 @@ companion object {
         private const val FAVORITES_KEY = "favorites_list"
     }
 ```
+
+### Why SharedPreferences?
+
+- Lightweight: Ideal for small datasets like names of favorite restaurants.
+- Simple Setup: No need for database schemas or migrations.
+- Asynchronous: Works easily with Kotlin Coroutines for background execution.
+- Fast Access: Minimal latency for key-value data reads and writes.
+
+SharedPreferences provides an efficient, low-overhead method for managing simple user preferences without impacting app performance.
+
 ##Flutter
 
 # Caching Strategy
