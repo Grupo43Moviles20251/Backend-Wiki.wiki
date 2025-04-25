@@ -388,4 +388,4 @@ Image(
 
 # Ethics Video
 
-[Ethics Video](https://youtu.be/Gc33eMKC4ks)
+[Ethics Video](https://youtu.be/iD2eRv8IHLY)
