@@ -385,3 +385,7 @@ Image(
 ```
 
 ## Flutter
+
+# Ethics Video
+
+[Ethics Video](https://youtu.be/Gc33eMKC4ks)
