@@ -266,9 +266,7 @@ Future<List<Restaurant>> fetchRestaurants() async {
 
 In this example, **network requests** to fetch restaurants are handled using `async/await`, ensuring that the app can continue to function smoothly while waiting for the response from the backend.
 
-### Conclusion
 
-The app effectively uses **isolates**, **streams**, and **futures/async** to handle background processing, real-time data updates, and asynchronous tasks. These strategies improve the app's performance, responsiveness, and overall user experience by ensuring that the main thread remains free for UI updates, while data-heavy operations are handled efficiently in the background.
 
 # Local Storage Strategy
 
