@@ -355,7 +355,57 @@ companion object {
 
 SharedPreferences provides an efficient, low-overhead method for managing simple user preferences without impacting app performance.
 
-##Flutter
+## Flutter
+
+| What is saved?              | Why is it saved?                                                                 | Where is it saved?                                          |
+|-----------------------------|----------------------------------------------------------------------------------|------------------------------------------------------------|
+| **User Credentials**         | To maintain the session and access user data without needing to re-login        | **hybrid**<br>**local:** Firebase Auth cache<br>**remote:** Firebase Authentication backend |
+| **User Information**         | To keep the basic user information without an internet connection               | **hybrid**<br>**local:** Firebase Collections cache<br>**remote:** Firebase Collections |
+| **Favorite Restaurants**     | To save the favorite restaurants locally, allowing persistence across sessions  | **local:** SharedPreferences |
+| **Restaurants Cache**        | To improve performance by caching restaurant data for offline use               | **local:** SharedPreferences |
+
+## Local Storage with SharedPreferences (`FavoritesRepository`)
+
+The `FavoritesRepository` provides a local persistence mechanism for user favorites using Flutter's `SharedPreferences`. This technique allows the app to store simple data (e.g., favorite restaurant names) locally and retrieve it across sessions, even when offline.
+
+### How It Works
+
+`SharedPreferences` is used to save and retrieve a `Set<String>` representing the names of favorite restaurants. The operations are wrapped in `Future` and handled asynchronously to ensure smooth app performance without blocking the UI thread.
+
+#### 1. Storing Favorite Restaurant Names
+
+```dart
+class FavoritesRepository {
+  static const _key = 'favorite_restaurant_names';
+
+  Future<SharedPreferences> get _prefs async => await SharedPreferences.getInstance();
+
+  Future<void> addFavorite(String restaurantName) async {
+    final p = await _prefs;
+    final names = await getFavoriteNames();
+    names.add(restaurantName);
+    await p.setStringList(_key, names.toList());
+  }
+
+  Future<Set<String>> getFavoriteNames() async {
+    final p = await _prefs;
+    return p.getStringList(_key)?.toSet() ?? <String>{};
+  }
+}
+```
+
+In this example, **SharedPreferences** is used to store a set of favorite restaurant names. The `addFavorite` method adds a restaurant name to the list of favorites, and the list is persisted locally using the `SharedPreferences` API. The data is stored in a key-value pair format.
+
+#### 2. Retrieving Favorite Restaurant Names
+
+```dart
+Future<Set<String>> getFavoriteNames() async {
+  final p = await _prefs;
+  return p.getStringList(_key)?.toSet() ?? <String>{};
+}
+```
+
+When the user returns to the app, the favorite restaurants are retrieved from **SharedPreferences** and displayed in the UI. The method `getFavoriteNames()` fetches the list of stored favorites and converts it into a `Set<String>` for easy lookup and modification.
 
 # Caching Strategy
 
