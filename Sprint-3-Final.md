@@ -206,6 +206,70 @@ suspend fun fetchRestaurants(): Result<List<RestaurantDto>> = withContext(Dispat
 }
 ```
 
+
+## Flutter
+
+### Isolates for Background Processing
+
+In Flutter, **isolates** are used to perform tasks in parallel without blocking the main thread. This is especially useful for data-intensive tasks like parsing JSON or processing large datasets. In our app, isolates are used to offload the parsing of restaurant data in the `BackendServiceAdapterImpl` class, ensuring that the UI thread remains free for rendering.
+
+```dart
+Future<List<Restaurant>> _processInIsolate(String jsonData) async {
+  final receivePort = ReceivePort();
+  await Isolate.spawn(
+    _parseRestaurantsJson,
+    _IsolateData(receivePort.sendPort, jsonData),
+  );
+  final restaurants = await receivePort.first;
+  return restaurants as List<Restaurant>;
+}
+
+static void _parseRestaurantsJson(_IsolateData data) {
+  final jsonList = json.decode(data.jsonData) as List;
+  final restaurants = jsonList.map((json) => Restaurant.fromJson(json)).toList();
+  data.sendPort.send(restaurants);
+}
+```
+
+This implementation uses **isolates** to offload the task of **JSON parsing** to a separate thread, preventing the UI thread from being blocked and ensuring smooth user interaction.
+
+### Streams for Real-Time Data
+
+**Streams** are utilized to manage real-time data updates. In this app, streams are employed in view models like `HomeViewModel`, `FavoritesViewModel`, and `SearchViewModel` to emit restaurant and favorite data whenever they change. The UI listens to these streams and rebuilds automatically when the data changes, ensuring that the user always sees the most up-to-date information.
+
+```dart
+final StreamController<List<Restaurant>> _restaurantsStreamController = StreamController<List<Restaurant>>.broadcast();
+Stream<List<Restaurant>> get restaurantsStream => _restaurantsStreamController.stream;
+```
+
+By using streams, the app ensures that the UI stays in sync with the data, providing real-time updates whenever the restaurant list or favorites are updated.
+
+### Futures and Async for Asynchronous Operations
+
+**Futures** and **async/await** are fundamental for handling operations that take time to complete, like network requests or database reads/writes. These operations run asynchronously, which prevents blocking the main UI thread and keeps the app responsive.
+
+```dart
+Future<List<Restaurant>> fetchRestaurants() async {
+  try {
+    final response = await http.get(Uri.parse('$baseUrl/restaurants'));
+    if (response.statusCode == 200) {
+      return _processInIsolate(response.body);
+    } else {
+      throw Exception('Error fetching restaurants');
+    }
+  } catch (e) {
+    print("Error in fetchRestaurants: $e");
+    return [];
+  }
+}
+```
+
+In this example, **network requests** to fetch restaurants are handled using `async/await`, ensuring that the app can continue to function smoothly while waiting for the response from the backend.
+
+### Conclusion
+
+The app effectively uses **isolates**, **streams**, and **futures/async** to handle background processing, real-time data updates, and asynchronous tasks. These strategies improve the app's performance, responsiveness, and overall user experience by ensuring that the main thread remains free for UI updates, while data-heavy operations are handled efficiently in the background.
+
 # Local Storage Strategy
 
 ## Kotlin
