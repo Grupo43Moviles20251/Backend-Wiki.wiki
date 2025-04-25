@@ -312,7 +312,7 @@ companion object {
 ```
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Local Storage Strategy</h1>
+
 <h2>Flutter</h2>
 
 What is saved? | Why is it saved? | Where is it saved?
