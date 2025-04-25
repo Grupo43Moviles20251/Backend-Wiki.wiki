@@ -218,7 +218,10 @@ suspend fun fetchRestaurants(): Result<List<RestaurantDto>> = withContext(Dispat
 
 ## Local Storage with SharedPreferences (`FavoriteRepository`)
 
-The `FavoriteRepository` provides a local persistence mechanism for user favorites using Android's `SharedPreferences`. This technique allows the app to store simple data (e.g., favorite restaurant names) locally and retrieve it across sessions, even without an internet connection.
+The `FavoriteRepository` provides a local persistence mechanism for user favorites using Android's `SharedPreferences`. This technique allows the app to store simple data (e.g., favorite restaurant names) locally and retrieve it across sessions.
+
+![image](https://github.com/user-attachments/assets/a2461641-52b9-4a1c-8ee1-5f90ea0c8f07)
+
 
 ### How It Works
 
