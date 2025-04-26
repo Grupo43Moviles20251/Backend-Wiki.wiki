@@ -517,6 +517,7 @@ fun saveRestaurantsToCache(context: Context, restaurants: List<Restaurant>) {
     }
 }
 
+---
 
 ## Flutter
 
