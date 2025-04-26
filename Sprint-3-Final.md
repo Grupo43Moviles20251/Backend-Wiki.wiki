@@ -535,6 +535,128 @@ fun getRestaurantsFromCache(context: Context): List<Restaurant> {
 
 ```
 
+## 3. Clearing the Cache
+Before saving new restaurant data, the app clears the existing cached data to avoid serving outdated information.
+
+```kotlin
+fun clearCache(context: Context) {
+    val sharedPreferences = context.getSharedPreferences("restaurants_cache", Context.MODE_PRIVATE)
+    sharedPreferences.edit() {
+        remove("restaurants_cache_key")
+    }
+}
+
+```
+
+## 4. Connectivity Detection
+The app monitors internet connectivity status using a StateFlow to determine whether to fetch from the network or fallback to cached data.
+```kotlin
+val connection: StateFlow<Boolean> = connectivityHandler.isConnected
+val isConnected = connection.value
+
+```
+
+## 5. Restaurant Retrieval Logic (Network Fallback to Cache)
+The ViewModel handles the logic to fetch restaurants based on the connectivity status. If there is an active internet connection, it fetches data from the network and saves it to cache. If offline, it loads data from the cache.
+
+```kotlin
+suspend fun getRestaurants(): Result<List<Restaurant>> {
+    return if (isConnected) {
+        val result = backendServiceAdapter.fetchRestaurants()
+        if (result.isSuccess) {
+            val dtoList = result.getOrNull() ?: return Result.failure(Exception("Empty result"))
+            val domainList = dtoList.map { it.toDomain() }
+
+            saveRestaurantsToCache(context, domainList)
+            Result.success(domainList)
+        } else {
+            Result.failure(result.exceptionOrNull() ?: Exception("Unknown error"))
+        }
+    } else {
+        val cachedRestaurants = getRestaurantsFromCache(context)
+        if (cachedRestaurants.isNotEmpty()) {
+            Result.success(cachedRestaurants)
+        } else {
+            Result.failure(Exception("No internet connection and no cached data available"))
+        }
+    }
+}
+
+```
+
+## 6. Cache Usage in HomeScreen and FavoritesScreen
+Both HomeScreen and FavoritesScreen use cached restaurant data when offline. This allows the user to continue interacting with their favorite restaurants even without internet access.
+
+```kotlin
+val restaurants by viewModel.restaurants.collectAsStateWithLifecycle()
+
+LazyColumn {
+    items(restaurants.size) { index ->
+        val restaurant = restaurants[index]
+        PlaceholderRestaurantCard(
+            restaurant = restaurant,
+            viewModel = viewModel,
+            navController = navController,
+            detailViewModel = detailViewModel
+        ) {
+            viewModel.toggleFavorite(it)
+        }
+    }
+}
+```
+
+## 7. Offline Handling in DetailScreen (Including Map Management)
+The DetailScreen caches restaurant details and handles the map differently when offline to avoid crashes. When the app is offline, it replaces the live map with a static image indicating that no internet connection is available.
+
+```kotlin
+if (isConnected) {
+    GoogleMapView(
+        modifier = Modifier.fillMaxSize(),
+        location = restaurant.location
+    )
+} else {
+    Image(
+        painter = painterResource(id = R.drawable.no_internet_map),
+        contentDescription = "Offline Map Placeholder",
+        contentScale = ContentScale.Crop,
+        modifier = Modifier.fillMaxSize()
+    )
+}
+
+```
+
+## 8. Search Screen Offline Behavior
+The SearchScreen does not cache search results. When offline, it displays a "No Internet Connection" image and an informative message to guide the user.
+
+```kotlin
+if (!isConnected) {
+    Image(
+        painter = painterResource(id = R.drawable.no_internet_search),
+        contentDescription = "No Internet Connection",
+        contentScale = ContentScale.Crop,
+        modifier = Modifier.fillMaxSize()
+    )
+    Text(
+        text = "No internet connection. Please check your network settings.",
+        textAlign = TextAlign.Center,
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(16.dp)
+    )
+}
+
+```
+
+## 9. Error Handling When No Cache is Available
+
+```kotlin
+if (cachedRestaurants.isEmpty()) {
+    showErrorMessage("No internet connection and no cached data available.")
+}
+
+```
+
+
 ## Flutter
 
 ### Caching Images with `CachedNetworkImage`
