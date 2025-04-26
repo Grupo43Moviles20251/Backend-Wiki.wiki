@@ -23,8 +23,8 @@
 
 <details>
  <summary><h3>Francois Morales Segura Contributions:</h3></summary>
+
 ###Sprint 3
-## Contributions
 
 - Implementation of the Detail Screen
 - Cache management for the Home Screen
