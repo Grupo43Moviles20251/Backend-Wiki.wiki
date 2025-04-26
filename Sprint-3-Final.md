@@ -501,6 +501,8 @@ Caching is implemented for the following screens:
 
 The Search Screen does **not** use caching but provides user feedback when offline.
 
+The caching mechanism and logic explained below are primarily demonstrated through the Home Screen examples, but the caching is handled in the same way across other views
+
 ---
 
 ## 1. Saving Restaurants to Cache
