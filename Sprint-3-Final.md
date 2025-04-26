@@ -23,6 +23,20 @@
 
 <details>
  <summary><h3>Francois Morales Segura Contributions:</h3></summary>
+###Sprint 3
+## Contributions
+
+- Implementation of the Detail Screen
+- Cache management for the Home Screen
+- Cache management for the Detail Screen
+- Cache management for the Favorites Screen
+- Internet connectivity detection for the application
+- Implementation of the endpoint in the analytics engine to retrieve the most liked restaurants of the month
+- Modification of the Analytics Manager to fetch the most liked restaurants in the application
+- Creation of a new collection in Firebase for the implemented Big Query
+- Development of a Type 2 Big Query (BQ Type 2)
+- Implementation of the "No Internet Connection" screen
+
 
 
 ### Sprint 3
