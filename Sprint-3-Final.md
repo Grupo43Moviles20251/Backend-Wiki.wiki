@@ -94,6 +94,24 @@
 
 6. Login, sign up and forgot password screens that are useful for the login or registering flow.
 
+## Sprint 3
+
+1. **Restaurant Detail Page**  
+   A detailed view of each restaurant that displays information such as name, description, address, opening hours, image, and rating. This page is accessed by tapping on a restaurant card.
+
+2. **Order Items from Detail Page**  
+   Users can browse the menu and select items directly from the restaurant detail page. Selected items are added to a shopping cart for checkout.
+
+3. **Favorites Page**  
+   A dedicated screen that lists all restaurants the user has marked as favorites. This allows users to quickly access their preferred restaurants.
+
+4. **Profile Page**  
+   Displays user-specific information such as name, email, and profile photo. It also provides options for managing account preferences.
+
+5. **Edit Profile Page**  
+   Enables users to update their personal information, including name, email, and profile picture, with real-time validation and feedback.
+
+
 # Implemented Business Questions.
 
 - Type 1: What is the users number of each model of mobile device?
@@ -539,6 +557,12 @@ SharedPreferences provides an efficient, low-overhead method for managing simple
 ## Local Storage with sqflite (Favorites Feature)
 
 The favorites functionality is implemented using the sqflite plugin, which enables Flutter apps to use a SQLite database for local data persistence. Unlike SharedPreferences, which is designed for simple key-value pairs, SQLite is more robust and suitable for structured data like tables of favorite restaurants.
+
+
+
+![image](https://github.com/user-attachments/assets/ef7f35f2-2640-44bf-b067-229d7804b939)
+
+
 
 ### 📁 FavoritesViewModel Overview
 
