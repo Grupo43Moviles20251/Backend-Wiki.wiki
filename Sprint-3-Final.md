@@ -90,6 +90,7 @@
 
 
 </details>
+</details>
 
 # Implemented Features
 
