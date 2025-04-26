@@ -517,7 +517,23 @@ fun saveRestaurantsToCache(context: Context, restaurants: List<Restaurant>) {
     }
 }
 ```
+## 2. Retrieving Restaurants from Cache
+When the app is offline, it attempts to load the restaurant list from local storage. This ensures that users can continue interacting with the app without needing a constant network connection.
 
+```kotlin
+fun getRestaurantsFromCache(context: Context): List<Restaurant> {
+    val sharedPreferences = context.getSharedPreferences("restaurants_cache", Context.MODE_PRIVATE)
+    val json = sharedPreferences.getString("restaurants_cache_key", null)
+    return if (json != null) {
+        val gson = Gson()
+        val type = object : TypeToken<List<Restaurant>>() {}.type
+        gson.fromJson(json, type)
+    } else {
+        emptyList()
+    }
+}
+
+```
 
 ## Flutter
 
