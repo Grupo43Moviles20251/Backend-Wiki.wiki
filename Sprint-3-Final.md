@@ -48,6 +48,24 @@
 
 ### Sprint 3
 
+**In Flutter**
+
+- Implementation of the Type 4 BQ question about orders per product
+
+- Implementation of eventual connectivity strategies in all features
+
+- Implementation of the profile page
+
+- Implementation of profile page editing
+
+- Implementation of one local storage strategy
+
+- Implementation of one cache strategy
+
+- Implementation of the endpoint in the analytics engine to retrieve the most ordered products
+
+- Modification of the Analytics Manager to fetch the most ordered  products in the application
+
  
 </details>
 
@@ -81,6 +99,7 @@
 - Type 1: What is the users number of each model of mobile device?
 - Type 2: What restaurants have been the most liked this month?
 - Type 3: What is the relative usage frequency of the 'Directions' feature versus the 'Order' feature?"
+- Type 4: What are the top-selling products across all restaurants on the platform?
 
 # Eventual Connectivity Strategies
 
@@ -197,6 +216,105 @@
 | **Storage Type**        | N/A |
 | **Stored Data Type**    | N/A |
 | **Rationale**           | Since search functionality requires a live connection to fetch updated results, it is not possible to cache searches. Instead, clearly informing the user through a message and an image prevents confusion, avoids empty screens, and maintains a good user experience by providing clear feedback about the connectivity issue. |
+
+
+## Flutter
+
+### Sign In / Log In Screen
+
+| Feature / Screen       | Log In Screen |
+|------------------------|----------------|
+| **Event Description**  | The user tries to log in while offline. |
+| **System Response**    | A `ScaffoldMessenger` displays a message informing the user that login is not possible due to no internet connection. Once internet is restored, the user can tap the button again to retry. |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          | Login relies on backend and Firebase authentication services. Without internet, login is impossible. To avoid silent failure or app freezing, a clear message is shown using `ScaffoldMessenger`. When internet is back, login can proceed normally. |
+
+### Forgot Password Screen
+
+| Feature / Screen       | Forgot Password Screen |
+|------------------------|----------------|
+| **Event Description**  | The user tries to reset their password while offline. |
+| **System Response**    | A `ScaffoldMessenger` notifies the user that password reset is not possible without an internet connection. |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          | Resetting a password requires real-time communication with Firebase. The system avoids blocking behavior or confusing errors by notifying the user clearly when there's no internet. |
+
+### Home Page
+
+| Feature / Screen       | Home Screen |
+|------------------------|-------------|
+| **Event Description**  | The user opens the Home Page while offline. |
+| **System Response**    | If cached restaurants are available, they are shown. If not, a page is displayed informing the user that no internet or products are available. |
+| **Possible Antipatterns** | `#1 Empty State`, `#2 Non-resilient Application`, `#4 Silent Failure` |
+| **Caching + Retrieving Strategy** | Network fallback to cache; Cache is populated after successful API call. |
+| **Storage Type**       | SharedPreferences |
+| **Stored Data Type**   | Restaurant objects and images |
+| **Rationale**          | Showing cached restaurants when offline keeps the app usable. If no cache exists, the user is informed appropriately, maintaining clarity and usability. |
+
+### Detail Restaurant Page
+
+| Feature / Screen       | Detail Restaurant |
+|------------------------|----------------|
+| **Event Description**  | The user opens a restaurant's detail page while offline. |
+| **System Response**    | Cached restaurant data is displayed normally. Order and Google Maps buttons are disabled |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | Cached restaurant details |
+| **Storage Type**       | Local file storage or database |
+| **Stored Data Type**   | Restaurant information |
+| **Rationale**          | Viewing details is allowed offline via cache. However, actions that require internet (ordering, directions) are blocked with a clear message to prevent confusion. |
+
+### Favorites Page
+
+| Feature / Screen       | Favorites Page |
+|------------------------|----------------|
+| **Event Description**  | The user opens the favorites page while offline. |
+| **System Response**    | A message is shown indicating there's no internet. Once internet is back, the system notifies the user and loads favorites from local relational database. |
+| **Possible Antipatterns** | `#2 Non-resilient Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | Favorites stored and retrieved locally |
+| **Storage Type**       | Relational database (e.g., Room) |
+| **Stored Data Type**   | Favorite restaurant entries |
+| **Rationale**          | Ensures favorites are accessible offline while still notifying users about changes in connectivity. Feedback on reconnection improves trust and interactivity. |
+
+### Search Page
+
+| Feature / Screen       | Search Page |
+|------------------------|----------------|
+| **Event Description**  | The user tries to search while offline. |
+| **System Response**    | A message is displayed informing the user that search and filtering are unavailable without internet. A retry connection button is shown. |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          | Searching requires real-time API calls. Disabling the feature with feedback and retry option improves UX by clearly communicating the limitation. |
+
+### Maps Page
+
+| Feature / Screen       | Maps Page |
+|------------------------|----------------|
+| **Event Description**  | The user opens the map while offline. |
+| **System Response**    | A message is displayed indicating that maps cannot be used without internet. A retry connection button is provided. |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          | Maps require connectivity to load and display data. Clear feedback with retry improves transparency and avoids poor user perception. |
+
+### Profile Page
+
+| Feature / Screen       | Profile Page |
+|------------------------|----------------|
+| **Event Description**  | The user opens the profile page while offline. |
+| **System Response**    | Profile page displays normally. However, Edit and Sign Out buttons are disabled and a message is shown indicating internet is required. |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | Profile image cached (if previously loaded) |
+| **Storage Type**       | Local file storage |
+| **Stored Data Type**   | Profile image |
+| **Rationale**          | While read-only access is allowed offline, edit and sign-out actions require network access. Disabling them with a message keeps UX clear and avoids unexpected behavior. |
 
 
 # Multithreading Strategy
@@ -409,58 +527,129 @@ companion object {
 - Fast Access: Minimal latency for key-value data reads and writes.
 
 SharedPreferences provides an efficient, low-overhead method for managing simple user preferences without impacting app performance.
+# Flutter
 
-## Flutter
+| What is saved?           | Why is it saved?                                                                 | Where is it saved?                                                                 |
+|--------------------------|----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| User Credentials         | To maintain the session and access user data without needing to re-login         | **hybrid**<br>local: Firebase Auth cache<br>remote: Firebase Authentication backend |
+| User Information         | To keep the basic user information without an internet connection                | **hybrid**<br>local: Firebase Collections cache<br>remote: Firebase Collections     |
+| Favorite Restaurants     | To save the user's favorite restaurants and persist them across sessions         | local: SQLite (sqflite database)                                                  |
+| Restaurants Cache        | To improve performance by caching restaurant data for offline use                | local: SharedPreferences                                                          |
 
-| What is saved?              | Why is it saved?                                                                 | Where is it saved?                                          |
-|-----------------------------|----------------------------------------------------------------------------------|------------------------------------------------------------|
-| **User Credentials**         | To maintain the session and access user data without needing to re-login        | **hybrid**<br>**local:** Firebase Auth cache<br>**remote:** Firebase Authentication backend |
-| **User Information**         | To keep the basic user information without an internet connection               | **hybrid**<br>**local:** Firebase Collections cache<br>**remote:** Firebase Collections |
-| **Favorite Restaurants**     | To save the favorite restaurants locally, allowing persistence across sessions  | **local:** SharedPreferences |
-| **Restaurants Cache**        | To improve performance by caching restaurant data for offline use               | **local:** SharedPreferences |
+## Local Storage with sqflite (Favorites Feature)
 
-## Local Storage with SharedPreferences (`FavoritesRepository`)
+The favorites functionality is implemented using the sqflite plugin, which enables Flutter apps to use a SQLite database for local data persistence. Unlike SharedPreferences, which is designed for simple key-value pairs, SQLite is more robust and suitable for structured data like tables of favorite restaurants.
 
-The `FavoritesRepository` provides a local persistence mechanism for user favorites using Flutter's `SharedPreferences`. This technique allows the app to store simple data (e.g., favorite restaurant names) locally and retrieve it across sessions, even when offline.
+### 📁 FavoritesViewModel Overview
 
-### How It Works
-
-`SharedPreferences` is used to save and retrieve a `Set<String>` representing the names of favorite restaurants. The operations are wrapped in `Future` and handled asynchronously to ensure smooth app performance without blocking the UI thread.
-
-#### 1. Storing Favorite Restaurant Names
+The FavoritesViewModel manages the favorite restaurants list using a SQLite database stored locally. It also exposes a stream to notify the UI of any changes in the favorites list.
 
 ```dart
-class FavoritesRepository {
-  static const _key = 'favorite_restaurant_names';
+class FavoritesViewModel extends ChangeNotifier {
+  final RestaurantRepository _repo = RestaurantRepository();
+  List<Restaurant> favorites = [];
+  bool isLoading = true;
+  static Database? _database;
+  
+  final StreamController<List<Restaurant>> _favoritesStreamController =
+    StreamController<List<Restaurant>>.broadcast();
+  Stream<List<Restaurant>> get favoritesStream => _favoritesStreamController.stream;
 
-  Future<SharedPreferences> get _prefs async => await SharedPreferences.getInstance();
+  FavoritesViewModel() {
+    _initDatabase().then((_) => fetchFavorites());
+  }
+}
 
-  Future<void> addFavorite(String restaurantName) async {
-    final p = await _prefs;
-    final names = await getFavoriteNames();
-    names.add(restaurantName);
-    await p.setStringList(_key, names.toList());
+```
+
+## Initializing the SQLite Database
+
+On app launch, the SQLite database is initialized. A table called favorites is created if it does not exist.
+
+```dart
+Future<void> _initDatabase() async {
+  _database = await openDatabase(
+    join(await getDatabasesPath(), 'favorites_database.db'),
+    onCreate: (db, version) {
+      return db.execute(
+        'CREATE TABLE favorites(id INTEGER PRIMARY KEY, name TEXT UNIQUE)',
+      );
+    },
+    version: 1,
+  );
+}
+
+```
+
+## Checking if a restaurant is a favorite
+This method checks if a specific restaurant is stored in the favorites table.
+
+```dart
+Future<bool> isFavorite(Restaurant r) async {
+  if (_database == null) await _initDatabase();
+
+  final List<Map<String, dynamic>> maps = await _database!.query(
+    'favorites',
+    where: 'name = ?',
+    whereArgs: [r.name],
+  );
+
+  return maps.isNotEmpty;
+}
+```
+## Toggling Favorite Status
+Adds or removes a restaurant from the favorites table depending on its current status.
+```dart
+Future<void> toggleFavorite(Restaurant r) async {
+  if (_database == null) await _initDatabase();
+
+  final isFav = await isFavorite(r);
+
+  if (isFav) {
+    await _database!.delete(
+      'favorites',
+      where: 'name = ?',
+      whereArgs: [r.name],
+    );
+  } else {
+    await _database!.insert(
+      'favorites',
+      {'name': r.name},
+      conflictAlgorithm: ConflictAlgorithm.replace,
+    );
   }
 
-  Future<Set<String>> getFavoriteNames() async {
-    final p = await _prefs;
-    return p.getStringList(_key)?.toSet() ?? <String>{};
-  }
+  await fetchFavorites();
 }
 ```
 
-In this example, **SharedPreferences** is used to store a set of favorite restaurant names. The `addFavorite` method adds a restaurant name to the list of favorites, and the list is persisted locally using the `SharedPreferences` API. The data is stored in a key-value pair format.
-
-#### 2. Retrieving Favorite Restaurant Names
+## Fetching All Favorite Restaurants
+This function retrieves all favorite restaurants from the database and filters them from the full list.
 
 ```dart
-Future<Set<String>> getFavoriteNames() async {
-  final p = await _prefs;
-  return p.getStringList(_key)?.toSet() ?? <String>{};
+Future<void> fetchFavorites() async {
+  isLoading = true;
+  notifyListeners();
+
+  try {
+    if (_database == null) await _initDatabase();
+
+    final List<Map<String, dynamic>> favMaps = await _database!.query('favorites');
+    final Set<String> favNames = favMaps.map((map) => map['name'] as String).toSet();
+
+    final all = await _repo.fetchRestaurants();
+    favorites = all.where((r) => favNames.contains(r.name)).toList();
+
+    _favoritesStreamController.add(favorites);
+  } catch (e) {
+    favorites = [];
+    print("Error loading favorites: $e");
+  }
+
+  isLoading = false;
+  notifyListeners();
 }
 ```
-
-When the user returns to the app, the favorite restaurants are retrieved from **SharedPreferences** and displayed in the UI. The method `getFavoriteNames()` fetches the list of stored favorites and converts it into a `Set<String>` for easy lookup and modification.
 
 # Caching Strategy
 
@@ -659,16 +848,15 @@ if (cachedRestaurants.isEmpty()) {
 
 ```
 
-
 ## Flutter
 
 ### Caching Images with `CachedNetworkImage`
 
-In Flutter, **image caching** is essential to avoid loading the same image repeatedly, thus reducing network requests and improving performance. We use the `CachedNetworkImage` package to download and cache images locally. This package automatically handles caching and reusing images from the cache when the network is unavailable.
+In Flutter, **image caching** is essential to avoid loading the same image repeatedly, reducing network requests and improving performance. The `CachedNetworkImage` package is commonly used for this, as it automatically handles caching and reusing images when the network is unavailable.
 
-### Example: `RestaurantCard` with Cached Images
+#### Example: `RestaurantCard` with Cached Images
 
-The `RestaurantCard` widget uses `CachedNetworkImage` to load and cache restaurant images. This allows the app to display the images quickly even when offline, providing a better user experience.
+The `RestaurantCard` widget uses `CachedNetworkImage` to load and cache restaurant images, improving user experience by displaying images quickly, even when offline.
 
 ```dart
 ClipRRect(
@@ -684,57 +872,252 @@ ClipRRect(
 )
 ```
 
-In this code, the `CachedNetworkImage` widget is used to load the restaurant image from a URL and cache it locally. The `placeholder` shows a loading spinner while the image is being fetched, and the `errorWidget` displays an error icon if the image fails to load.
+In this code, the CachedNetworkImage widget loads the image from the provided URL and caches it. If the image is already cached, it is loaded from the cache. The placeholder is shown while the image is loading, and the errorWidget is displayed if there is an error loading the image.
 
-### How It Works
+## How it works
 
-When the `CachedNetworkImage` widget is used, it automatically checks if the image is already cached locally. If it is, it will display the cached image immediately, reducing network requests and improving the performance of the app. If the image is not cached, it will be fetched from the network and then cached for future use.
+The CachedNetworkImage widget checks if the image is already cached locally. If it is, it uses the cached image, reducing the need for network requests and improving performance. If not, the image is fetched from the network and cached for future use.
 
-## Caching Restaurant Data
+# Caching with LRU (Least Recently Used)
 
-In addition to caching images, **SharedPreferences** is used to cache restaurant data locally for offline usage. When restaurant data is fetched from the network, it is cached in **SharedPreferences** so that it can be quickly accessed when the user is offline.
+In addition to CachedNetworkImage, we can implement a more efficient caching mechanism with LRU (Least Recently Used) caching. This approach ensures that we keep the most recently accessed images in memory and remove the least used ones when the cache exceeds a set size.
+
+Below is an example implementation of an LRU caching system for images:
 
 ```dart
-class HomeViewModel extends ChangeNotifier {
-  static const _cacheKey = 'restaurants_cache';
-  static const _cacheDurationKey = 'restaurants_cache_timestamp';
-  static const _cacheDuration = Duration(hours: 1); // Cache expires after 1 hour
+import 'dart:collection';
+import 'dart:ui' as ui;
 
-  Future<void> loadRestaurants() async {
-    final prefs = await SharedPreferences.getInstance();
-    final isConnected = await connectivityService.isConnected();
+class ProfileImageCache {
+  static final ProfileImageCache _instance = ProfileImageCache._internal();
+  final int maxSize = 3;  // Maximum number of items in cache
+  final LinkedHashMap<String, ui.Image> _cache = LinkedHashMap();
 
-    if (isConnected) {
-      try {
-        restaurants = await _restaurantRepository.fetchRestaurants();
-        final cacheData = restaurants.map((r) => r.toJson()).toList();
-        await prefs.setString(_cacheKey, json.encode(cacheData));
-        await prefs.setInt(_cacheDurationKey, DateTime.now().millisecondsSinceEpoch);
-      } catch (e) {
-        await _loadFromCache(prefs);
-      }
-    } else {
-      await _loadFromCache(prefs);
-    }
+  factory ProfileImageCache() {
+    return _instance;
   }
 
-  Future<void> _loadFromCache(SharedPreferences prefs) async {
-    final cachedData = prefs.getString(_cacheKey);
-    final cachedTimestamp = prefs.getInt(_cacheDurationKey) ?? 0;
-    final cacheAge = DateTime.now().difference(DateTime.fromMillisecondsSinceEpoch(cachedTimestamp));
+  ProfileImageCache._internal();
 
-    if (cachedData != null && cacheAge < _cacheDuration) {
-      final List<dynamic> jsonData = json.decode(cachedData);
-      restaurants = jsonData.map((json) => Restaurant.fromJson(json)).toList();
-    } else {
-      restaurants = [];
+  // Get an image from the cache
+  ui.Image? get(String key) {
+    if (_cache.containsKey(key)) {
+      final image = _cache.remove(key);
+      _cache[key] = image!;  // Move to the end (most recent)
+      return image;
     }
+    return null;
+  }
+
+  // Add an image to the cache
+  void put(String key, ui.Image image) {
+    if (_cache.length >= maxSize) {
+      final firstKey = _cache.keys.first;  // Least recently used
+      _cache.remove(firstKey);
+    }
+    _cache[key] = image;
+  }
+
+  // Clear the cache
+  void clear() {
+    _cache.clear();
   }
 }
 ```
 
-In this example, the list of restaurants is cached in **SharedPreferences**. If the app detects that there is no internet connection, it will use the cached data, ensuring the user has access to restaurant information even while offline.
+# Explanation of LRU Cache Implementation
 
+## ProfileImageCache:
+
+- This is a **singleton class** used to manage a cache of profile images.
+- The cache is implemented using a `LinkedHashMap`, which:
+  - Maintains the order of insertion
+  - Allows us to move the most recently used items to the end of the map
+
+## LRU Mechanism:
+
+- **When an image is accessed** (via the `get` method):
+  - It is moved to the end of the cache
+  - This marks it as the most recently used
+
+- **When adding a new image** with the `put` method:
+  - If the cache size exceeds `maxSize`
+  - The least recently used image (the first key in the map) is removed
+
+## Cache Size:
+
+- The cache is limited to a `maxSize` (in this case, 3 images)
+- You can adjust the size according to your application's needs
+
+## Usage Example: Profile Image with LRU Cache
+
+The following widget demonstrates how to use the `ProfileImageCache` to load and cache profile images with LRU caching.
+
+```dart
+import 'package:flutter/material.dart';
+
+import '../Services/profile_image_lru.dart';
+
+class ProfileImageWithLRUCache extends StatefulWidget {
+  final String? imageUrl;
+  final double radius;
+  final bool isOnline;
+
+  const ProfileImageWithLRUCache({
+    super.key,
+    required this.imageUrl,
+    this.radius = 60,
+    required this.isOnline,
+  });
+
+  @override
+  _ProfileImageWithLRUCacheState createState() => _ProfileImageWithLRUCacheState();
+}
+
+class _ProfileImageWithLRUCacheState extends State<ProfileImageWithLRUCache> {
+  bool _loading = true;
+  bool _error = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadImage();
+  }
+
+  @override
+  void didUpdateWidget(ProfileImageWithLRUCache oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.imageUrl != widget.imageUrl) {
+      _loadImage();
+    }
+  }
+
+  void _loadImage() async {
+    if (widget.imageUrl == null || widget.imageUrl!.isEmpty) {
+      if (mounted) setState(() => _loading = false);
+      return;
+    }
+
+    if (mounted) {
+      setState(() {
+        _loading = true;
+        _error = false;
+      });
+    }
+
+    try {
+      // 1. Check if the image is cached
+      final cachedImage = ProfileImageCache().get(widget.imageUrl!);
+      if (cachedImage != null) {
+        if (mounted) setState(() => _loading = false);
+        return;
+      }
+
+      // 2. If not cached and online, load from the network
+      if (widget.isOnline) {
+        final networkImage = NetworkImage(widget.imageUrl!);
+        final stream = networkImage.resolve(ImageConfiguration.empty);
+
+        stream.addListener(ImageStreamListener((info, _) async {
+          final image = info.image;
+          ProfileImageCache().put(widget.imageUrl!, image);
+          if (mounted) setState(() => _loading = false);
+        }, onError: (_, __) {
+          if (mounted) {
+            setState(() {
+              _loading = false;
+              _error = true;
+            });
+          }
+        }));
+      } else {
+        // 3. If offline and not cached, show error
+        if (mounted) {
+          setState(() {
+            _loading = false;
+            _error = true;
+          });
+        }
+      }
+    } catch (e) {
+      if (mounted) {
+        setState(() {
+          _loading = false;
+          _error = true;
+        });
+      }
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return CircleAvatar(
+      radius: widget.radius,
+      backgroundColor: Colors.grey[200],
+      child: _buildImageContent(),
+    );
+  }
+
+  Widget _buildImageContent() {
+    if (widget.imageUrl == null || widget.imageUrl!.isEmpty) {
+      return Icon(
+        Icons.person,
+        size: widget.radius,
+        color: Colors.grey[600],
+      );
+    }
+
+    if (_loading) {
+      return CircularProgressIndicator();
+    }
+
+    if (_error) {
+      return Icon(
+        Icons.error,
+        size: widget.radius,
+        color: Colors.grey[600],
+      );
+    }
+
+    final cachedImage = ProfileImageCache().get(widget.imageUrl!);
+    if (cachedImage != null) {
+      return ClipOval(
+        child: RawImage(
+          image: cachedImage,
+          width: widget.radius * 2,
+          height: widget.radius * 2,
+          fit: BoxFit.cover,
+        ),
+      );
+    }
+
+    return Icon(
+      Icons.person,
+      size: widget.radius,
+      color: Colors.grey[600],
+    );
+  }
+}
+
+
+```
+# Explanation of ProfileImageWithLRUCache
+
+**ProfileImageWithLRUCache**: This widget uses the ProfileImageCache to load and display a profile image.
+
+**Image Loading**:
+- Checks if image is available in cache
+- If not cached and device is online:
+  - Loads from network
+  - Stores in cache
+- If offline and not cached:
+  - Displays error
+
+**LRU Cache**:
+- ProfileImageCache uses LRU logic
+- Manages cache size by removing least recently used images
+
+This approach efficiently manages cached images, keeping most recently used images available while limiting memory usage.
 
 
 # Ethics Video
