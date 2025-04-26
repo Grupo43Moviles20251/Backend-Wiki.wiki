@@ -516,8 +516,8 @@ fun saveRestaurantsToCache(context: Context, restaurants: List<Restaurant>) {
         putString("restaurants_cache_key", json)
     }
 }
+```
 
----
 
 ## Flutter
 
