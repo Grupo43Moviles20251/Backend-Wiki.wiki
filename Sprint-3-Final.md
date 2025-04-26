@@ -144,6 +144,17 @@
 | **Stored Data Type**   | N/A |
 | **Rationale**          | Updating a profile photo requires uploading a new image to Firebase Storage. Without internet, this operation cannot proceed. A clear Toast message avoids confusion or app freeze, maintaining usability. |
 
+| Feature / Screen       | Home Screen |
+|-------------------------|-------------|
+| **Event Description**   | The user tries to access the Home Screen while offline. |
+| **System Response**     | A cached list of restaurants is displayed if available. If no cache exists, an informative message is shown to the user. |
+| **Possible Antipatterns** | `#1 Empty State`, `#2 Non-resilient Application`, `#4 Silent Failure` |
+| **Caching + Retrieving Strategy** | Network fallback to cache; Cached on successful network response. |
+| **Storage Type**        | Local file storage (SharedPreferences) |
+| **Stored Data Type**    | Restaurant objects and restaurant images |
+| **Rationale**           | Displaying a cached list of restaurants when offline ensures the user can still interact with the application and access relevant information. This maintains a seamless experience, improves perceived reliability, and reduces frustration during temporary connectivity issues. |
+
+
 
 
 # Multithreading Strategy
