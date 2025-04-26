@@ -482,7 +482,7 @@ In this example, **network requests** to fetch restaurants are handled using `as
 | **User Credentials** | To maintain the session and access user data without needing to re-login        | **hybrid**<br>**local:** Firebase Auth cache<br>**remote:** Firebase Authentication backend |
 | **User Information** | To keep the basic user information with-out internet connection        | **hybrid**<br>**local:** Coil cache (LRU)<br>**remote:** Firebase Collections |
 | **Favorites restaurant** | Because its a way to save the favorites locally using SharedPreferences        | **local:** SharedPreferences<br> |
-| **Restaurants** |        | **hybrid**<br>**local:** SharedPreferences<br>**remote:** Firebase Collections |
+| **Restaurants** |  To keep some restaurants accessible without internet to improve user experience. | **hybrid**<br>**local:** SharedPreferences<br>**remote:** Firebase Collections |
 
 ## Local Storage with SharedPreferences (`FavoriteRepository`)
 
