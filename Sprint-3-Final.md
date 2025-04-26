@@ -488,6 +488,35 @@ Image(
     contentDescription = "Profile Image"
 )
 ```
+# Caching Strategy in the Application
+
+The application uses a local caching mechanism based on [SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences) and [Gson](https://github.com/google/gson) to store and retrieve restaurant data.  
+This strategy allows users to access key features even when offline, maintaining a seamless and resilient experience.
+
+Caching is implemented for the following screens:
+
+- Home Screen
+- Favorites Screen
+- Detail Screen
+
+The Search Screen does **not** use caching but provides user feedback when offline.
+
+---
+
+## 1. Saving Restaurants to Cache
+
+When a successful network response is obtained, the app saves the first five restaurants locally. This allows the app to serve restaurant data even when the user is offline.
+
+```kotlin
+fun saveRestaurantsToCache(context: Context, restaurants: List<Restaurant>) {
+    val sharedPreferences = context.getSharedPreferences("restaurants_cache", Context.MODE_PRIVATE)
+    sharedPreferences.edit() {
+        val gson = Gson()
+        val json = gson.toJson(restaurants.take(5)) // Save only first 5 restaurants
+        putString("restaurants_cache_key", json)
+    }
+}
+
 
 ## Flutter
 
