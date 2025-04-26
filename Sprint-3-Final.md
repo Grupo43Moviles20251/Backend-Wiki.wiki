@@ -149,12 +149,40 @@
 | **Event Description**   | The user tries to access the Home Screen while offline. |
 | **System Response**     | A cached list of restaurants is displayed if available. If no cache exists, an informative message is shown to the user. |
 | **Possible Antipatterns** | `#1 Empty State`, `#2 Non-resilient Application`, `#4 Silent Failure` |
-| **Caching + Retrieving Strategy** | Network fallback to cache; Cached on successful network response. |
+| **Caching + Retrieving Strategy** | network falling back to cache y Cached on network response |
 | **Storage Type**        | Local file storage (SharedPreferences) |
 | **Stored Data Type**    | Restaurant objects and restaurant images |
 | **Rationale**           | Displaying a cached list of restaurants when offline ensures the user can still interact with the application and access relevant information. This maintains a seamless experience, improves perceived reliability, and reduces frustration during temporary connectivity issues. |
 
+| Feature / Screen       | Detail Screen |
+|-------------------------|---------------|
+| **Event Description**   | The user tries to access a restaurant's detail view while offline. |
+| **System Response**     | The cached details of the restaurant are displayed. If no cache exists for the detail restaurante, an informative message is shown to the user. Additionally, instead of loading the live map, a static placeholder image indicating "No Internet Connection" is shown. |
+| **Possible Antipatterns** | `#1 Empty State`, `#2 Non-resilient Application`, `#4 Silent Failure` |
+| **Caching + Retrieving Strategy** | network falling back to cache y Cached on network response. For the map, a static image is displayed when offline to prevent loading errors. |
+| **Storage Type**        | Local file storage (SharedPreferences) |
+| **Stored Data Type**    | Restaurant detail object |
+| **Rationale**           | Caching restaurant details ensures that users can still view essential information about a restaurant when offline. Replacing the map view with a static "No Internet Connection" image avoids application crashes or broken UI elements, preserving app stability. This combined approach maintains usability, improves the user experience during network issues. |
 
+| Feature / Screen       | Favorites Screen |
+|-------------------------|------------------|
+| **Event Description**   | The user tries to access their list of favorite restaurants while offline. |
+| **System Response**     | A cached list of favorite restaurants is displayed if available. |
+| **Possible Antipatterns** | `#1 Empty State`, `#2 Non-resilient Application`, `#4 Silent Failure` |
+| **Caching + Retrieving Strategy** | network falling back to cache y Cached on network response |
+| **Storage Type**        | Local file storage (SharedPreferences) |
+| **Stored Data Type**    | Restaurant objects and restaurant images |
+| **Rationale**           | Displaying cached favorite restaurants allows users to continue viewing and interacting with their saved places even when offline. This enhances user trust and continuity, ensuring the app feels consistent and reliable regardless of network conditions. |
+
+| Feature / Screen       | Search Screen |
+|-------------------------|---------------|
+| **Event Description**   | The user tries to perform a search while offline or access the searchview |
+| **System Response**     | A static image indicating "No Internet Connection" and an informative message are displayed. No search results are shown. |
+| **Possible Antipatterns** | `#1 Empty State`, `#3 Non-informative Message`, `#5 Unexpected Behavior` |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**        | N/A |
+| **Stored Data Type**    | N/A |
+| **Rationale**           | Since search functionality requires a live connection to fetch updated results, it is not possible to cache searches. Instead, clearly informing the user through a message and an image prevents confusion, avoids empty screens, and maintains a good user experience by providing clear feedback about the connectivity issue. |
 
 
 # Multithreading Strategy
