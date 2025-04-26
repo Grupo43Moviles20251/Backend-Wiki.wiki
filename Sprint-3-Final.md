@@ -73,8 +73,21 @@
  <summary><h3> Santiago Molina Contributions:</h3></summary>
 
 ### Sprint 3
+**In Flutter**
 
-</details>
+- Implementation of the Type 3 BQ question about features in RestaurantDetail Screen
+
+- Implementation of cache strategy for images
+
+- Implementation of the Favorites Screen
+
+- Implementation of local storage strategy for the Favorite Restaurants
+
+- Implementation of 3 Multithreading strategies for fetch restaurants
+
+- Implementation of the endpoint in the analytics engine to retrieve the analytics of the RestaurantDetail feeatures
+
+
 
 </details>
 
