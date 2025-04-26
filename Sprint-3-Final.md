@@ -64,8 +64,9 @@
 
 # Implemented Business Questions.
 
-Type 1: What is the users number of each model of mobile device?
-Type 3: What is the relative usage frequency of the 'Directions' feature versus the 'Order' feature?"
+- Type 1: What is the users number of each model of mobile device?
+- Type 2: What restaurants have been the most liked this month?
+- Type 3: What is the relative usage frequency of the 'Directions' feature versus the 'Order' feature?"
 
 # Eventual Connectivity Strategies
 
