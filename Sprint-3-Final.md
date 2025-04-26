@@ -648,6 +648,7 @@ if (!isConnected) {
 ```
 
 ## 9. Error Handling When No Cache is Available
+If the user is offline and there is no cached data available, the app displays an error message, ensuring the user is informed of the situation.
 
 ```kotlin
 if (cachedRestaurants.isEmpty()) {
