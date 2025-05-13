@@ -1,0 +1,71 @@
+
+<details>
+ <summary><h1>Contributions</h1></summary>
+   <details>
+ <summary><h3>Juan Leonardo Rangel Barrera Contributions:</h3></summary>
+
+### Sprint 4
+
+**In Kotlin**
+
+
+</details>
+
+<details>
+ <summary><h3>Francois Morales Segura Contributions:</h3></summary>
+
+### Sprint 4
+
+</details>
+
+<details>
+ <summary><h3>Josue Vega Contributions:</h3></summary>
+
+### Sprint 4
+
+**In Flutter**
+
+
+</details>
+
+<details>
+ <summary><h3> Santiago Molina Contributions:</h3></summary>
+
+### Sprint 4
+**In Flutter**
+
+
+
+</details>
+</details>
+
+## Sprint 2
+
+1. In the map screen, the map shows with markers the locations of restaurants that are nearby to the user location and allows with a button to use google maps to indicate the best route to the restaurant.
+
+2. Use the google maps code API and the google play map services to show the user the locations of restaurants near them.
+
+3. The home screen shows all the restaurants.
+
+4. The search screen shows the restaurants filtered by search, cafeteria, restaurants or supermarkets.
+
+5. Profile screen that shows basic information about the user.
+
+6. Login, sign up and forgot password screens that are useful for the login or registering flow.
+
+## Sprint 3
+
+1. **Restaurant Detail Page**  
+   A detailed view of each restaurant that displays information such as name, description, address, opening hours, image, and rating. This page is accessed by tapping on a restaurant card.
+
+2. **Order Items from Detail Page**  
+   Users can browse the menu and select items directly from the restaurant detail page. Selected items are added to a shopping cart for checkout.
+
+3. **Favorites Page**  
+   A dedicated screen that lists all restaurants the user has marked as favorites. This allows users to quickly access their preferred restaurants.
+
+4. **Profile Page**  
+   Displays user-specific information such as name, email, and profile photo. It also provides options for managing account preferences.
+
+5. **Edit Profile Page**  
+   Enables users to update their personal information, including name, email, and profile picture, with real-time validation and feedback.
