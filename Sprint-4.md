@@ -297,6 +297,22 @@ This change doesn’t affect core business logic or visual layout but prevents w
 
 **After:**
 
+```dart
+
+class HomePageWrapper extends StatelessWidget {
+  final int selectedIndex;
+  const HomePageWrapper({this.selectedIndex = 0, Key? key}) : super(key: key);
+
+  @override
+  Widget build(BuildContext context) {
+    return ChangeNotifierProvider(
+      create: (_) => HomeViewModel(),
+      child: HomePage(selectedIndex: selectedIndex),
+    );
+  }
+}
+
+```
 
 In the optimized version, the `ChangeNotifierProvider` is moved outside the `build` method—typically to the top level of the widget hierarchy or to a parent widget. This ensures that the `ViewModel` is instantiated only once, reducing the number of unnecessary object creations and preserving its internal state across builds.
 
@@ -304,7 +320,7 @@ In the optimized version, the `ChangeNotifierProvider` is moved outside the `bui
 
 After applying this optimization, UI jank disappeared from the Home View. The frame rendering stabilized, as the Flutter engine no longer had to handle redundant state rebuilds. The `ViewModel` is now properly retained across widget rebuilds, leading to improved performance and a smoother user experience.
 
-
+![image](https://github.com/user-attachments/assets/524f1a43-730c-4398-8173-ab02dd5efffd)
 
 
 ---
