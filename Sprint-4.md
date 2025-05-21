@@ -77,3 +77,63 @@ Shows the user's past and current orders, including order details, status update
 
 2. **Recommendations Page**
 Displays personalized suggestions based on user preferences and activity, helping users discover new restaurants or products they might like.
+
+# Implemented Business Questions.
+
+- Type 2: What is the users number of each model of mobile device?
+- 
+- 
+- 
+
+
+
+# Eventual Connectivity Strategies
+
+## Kotlin
+
+### Login Screen
+
+| Feature / Screen       | Log In Screen |
+|------------------------|----------------|
+| **Event Description**  |  |
+| **System Response**    |   |
+| **Possible Antipatterns** |  |
+| **Caching + Retrieving Strategy** | |
+| **Storage Type**       |  |
+| **Stored Data Type**   |  |
+| **Rationale**          |  |
+
+| Feature / Screen       | Log In Screen |
+|------------------------|----------------|
+| **Event Description**  | |
+| **System Response**    |   |
+| **Possible Antipatterns** |  |
+| **Caching + Retrieving Strategy** |  |
+| **Storage Type**       |  |
+| **Stored Data Type**   |  |
+| **Rationale**          |  |
+
+
+## Flutter
+
+### Order History Page
+
+| Feature / Screen       | Log In Screen |
+|------------------------|----------------|
+| **Event Description**  |  |
+| **System Response**    |   |
+| **Possible Antipatterns** |  |
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          |  |
+
+| Feature / Screen       | Log In Screen |
+|------------------------|----------------|
+| **Event Description**  |  |
+| **System Response**    |   |
+| **Possible Antipatterns** ||
+| **Caching + Retrieving Strategy** | N/A |
+| **Storage Type**       | N/A |
+| **Stored Data Type**   | N/A |
+| **Rationale**          |  |
