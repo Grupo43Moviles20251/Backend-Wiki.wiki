@@ -184,14 +184,84 @@ Adapter backendServiceAdapter =  BackendServiceAdapterImpl(baseUrl:  'http://34.
 
 **After:**
 
+```dart
+
+class BackendServiceAdapterImpl implements BackendServiceAdapter {
+  final String baseUrl = 'http://34.60.49.32:8000';
+  late final http.Client _client;
+  Timer? _connectionCleanupTimer;
+
+  BackendServiceAdapterImpl() : _client = http.Client() {
+    // Configurar un timer para cerrar conexiones inactivas después de un tiempo
+    _connectionCleanupTimer = Timer.periodic(Duration(minutes: 10), (_) {
+      _client.close();
+      _client = http.Client();
+    });
+  }
+
+  @override
+  void dispose() {
+    _connectionCleanupTimer?.cancel();
+    _client.close();
+  }
+
+
+  Future<http.Response> _sendRequest(
+      String method,
+      String endpoint, {
+        Map<String, String>? headers,
+        Object? body,
+      }) async {
+    try {
+      final uri = Uri.parse('$baseUrl/$endpoint');
+      final requestHeaders = {
+        'Content-Type': 'application/json',
+        ...?headers,
+      };
+
+      switch (method.toLowerCase()) {
+        case 'get':
+          return await _client.get(uri, headers: requestHeaders);
+        case 'post':
+          return await _client.post(
+            uri,
+            headers: requestHeaders,
+            body: body != null ? json.encode(body) : null,
+          );
+        default:
+          throw Exception('Unsupported HTTP method');
+      }
+    } catch (e) {
+      print('Request error: $e');
+      throw Exception('Network error occurred');
+    }
+  }
+
+```
 
 
 In the optimized version, a single reusable instance of `HttpClient` is maintained instead of creating a new one for each request. This avoids unnecessary opening of new TCP sockets and enables more efficient persistent connections through HTTP Keep-Alive.
 
 ### Profiling After Optimization
 
-After applying the optimization, profiling showed a significant reduction in TCP socket closures. Most HTTP requests now reuse the same connection, resulting in faster response times (lower latency) and reduced system overhead, as the OS no longer needs to repeatedly create and destroy sockets. This improves the scalability of the application and reduces network resource usage, especially for apps that make many HTTP requests in short bursts.
+After applying the optimization, profiling showed a significant reduction in TCP socket closures. Previously, each HTTP request triggered a new socket creation and teardown, leading to high latency and system overhead. Now, the application keeps a single instance of the `http.Client`, allowing it to reuse open TCP sockets for multiple requests.
 
+**A new implementation was added in the `BackendServiceAdapterImpl` class** that maintains an open socket for up to 10 minutes using a persistent `http.Client`. Every 10 minutes, a timer triggers a refresh of the client to clean up unused resources and avoid stale connections. This balances performance and resource management.
+
+**Here’s how the new logic works:**
+
+- The `http.Client` is instantiated only once when the adapter is created.
+- A `Timer.periodic` runs every 10 minutes to close the existing client and replace it with a new one.
+- This ensures that sockets stay open for up to 10 minutes, so if the user makes frequent requests within that window, the app doesn't have to reopen a new TCP connection each time.
+- All requests (GET and POST) go through `_sendRequest`, which uses the shared client.
+
+**Why is this a micro-optimization?**  
+This doesn’t change the application's logic or UI but drastically improves network performance. Socket reuse leads to lower latency, reduces pressure on the operating system's networking stack, and improves the app’s responsiveness during short bursts of HTTP requests.
+
+As a result, the system scales better under heavy request loads, consumes fewer system resources, and delivers a noticeably smoother user experience.
+
+
+![image](https://github.com/user-attachments/assets/269a697a-3f16-47be-a505-753b9030803e)
 
 ---
 
