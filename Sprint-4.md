@@ -85,25 +85,57 @@ Displays personalized suggestions based on user preferences and activity, helpin
 
 ---
 
-## Value Proposition of the App
+## Value Proposition
 
-Our app delivers value by addressing users’ needs for [problem your app solves], through features like personalized recommendations, real-time feedback, offline support, and efficient data management.  
+### **What Makes Our Solution Unique?**
+Our application transforms food surplus into opportunities by connecting restaurants, bakeries, and supermarkets with consumers looking for high-quality meals at reduced prices. Unlike traditional discount platforms, we **prioritize sustainability, affordability, and real-time access to surplus food**, ensuring that every meal serves a purpose instead of being wasted.
 
-### Value Proposition
+### **Key Differentiators**
+- **Sustainability-Driven:** Unlike other food delivery apps, we focus on reducing waste by giving unsold food a second chance, benefiting both businesses and the environment.  
+- **Real-Time Availability:** Our app ensures that users access **up-to-date surplus listings**, preventing outdated offers and wasted opportunities.  
+- **Smart Cost Savings:** We offer **exclusive meal deals** that provide consumers with fresh, affordable food while allowing businesses to recover revenue from unsold inventory.  
+- **Seamless Integration for Restaurants:** Unlike generic food listing apps, our platform integrates effortlessly with **restaurant inventory systems**, making food surplus management automated and efficient.  
+- **Community Engagement:** We create a **responsible consumption ecosystem**, where consumers and businesses collaborate to make a positive impact on food sustainability.  
 
-> Our app offers a **personalized and reliable restaurant discovery experience**, helping users find the best options based on their preferences and location, with a seamless interface and offline capability.
+### **How Do the Smart Features Help Me Generate Value?**
+Our application leverages **smart technology** to enhance the user experience and maximize value for both consumers and businesses:
+
+- **AI-Driven Demand Forecasting:** Helps restaurants predict which surplus meals will sell best, reducing waste and increasing sales.  
+- **Personalized Recommendations:** Users receive tailored food deals based on their preferences, dietary habits, and location.  
+- **Dynamic Pricing Optimization:** Our platform adjusts prices in real-time to ensure unsold food is sold efficiently at the best possible price.  
+- **Automated Notifications & Alerts:** Users are instantly notified when new food deals become available nearby, helping them act quickly.  
+
+These **smart features** not only streamline the food surplus management process but also create **higher engagement, better savings, and increased profitability**.
+
+### **How Do the CAS (Cloud, Analytics, Security) Features Help Me Generate Value?**
+Our platform is built on **Cloud, Analytics, and Security (CAS) features** to provide a seamless and reliable experience:
+
+- **Cloud-Based Scalability:** The system adapts dynamically to traffic surges, ensuring smooth performance even during peak hours.  
+- **Advanced Analytics & Insights:** Businesses receive detailed reports on food sales, waste reduction, and customer behavior to improve decision-making.  
+- **Secure Transactions:** End-to-end encryption and **secure payment gateways** guarantee that user data and transactions remain protected.  
+- **Compliance with Data Privacy Regulations:** Our platform adheres to strict security standards, ensuring user information remains confidential.  
+
+By integrating **CAS features**, we provide a **scalable, data-driven, and highly secure** platform that maximizes efficiency, reduces risk, and enhances the overall user experience.
+
+### **Why Choose Our Solution Over Others?**
+Most food apps focus on regular deliveries or last-minute discounts, but **our solution is purpose-driven**—we tackle **food waste, financial loss, and sustainability** all at once.  
+- Businesses **minimize losses** and improve inventory control.  
+- Consumers **save money** on high-quality food.  
+- The **environment benefits** from a significant reduction in food waste.  
+
+By choosing our platform, users are not just saving money—they are joining a **movement for responsible food consumption.**
 
 ### Justification
-- **Implemented Features**: Recommendation system, personalization, offline mode, etc.
-- **Business Questions**: Which restaurants are most liked? What filters do users prefer?
+- **Implemented Features**: Recommendation system, Login Page, Sign Up Page, Forgot Password Page, Map Page, Order History Page, Search Page, Edit Profile Page etc..
+- **Business Questions**: Which restaurants are most liked? Which app features are used the least by users?, Which features have shown a consistent increase in usage over the past three months?, What is the average time a user spends browsing food offers in the app?, Which moments and screens in the app do users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?
 - **Revenue Model**: Freemium + Ads + Affiliates
-- **Collected Data**: User preferences, favorites, interactions, connectivity logs
+- **Collected Data**: User preferences, favorites, interactions, connectivity logs ...
 
 ---
 
 ## Implemented Business Questions.
 
-- Type 2: What is the users number of each model of mobile device?
+- Type 2: What is the users number of each model of mobile device? - Josue Vega
 - 
 - 
 - 
@@ -112,13 +144,97 @@ Our app delivers value by addressing users’ needs for [problem your app solves
 
 ##  Micro-Optimization Strategies
 
+## Flutter 
+
+---
+
+
+### Micro Optimization 1
 ### Profiling Before Optimization
 
+During the application's profiling phase, an inefficient pattern was identified involving the repeated creation of new HTTP client instances. Each time a request was made (`POST`, `GET`), a new TCP socket was opened and then immediately closed after the request was completed. This behavior resulted in frequent socket closures in short intervals (e.g., `SOCKET Closed tcp 6s`, `SOCKET Closed tcp 579 ms`, `SOCKET Closed tcp 371 ms`), indicating that connections were being continuously created and destroyed. This operation is costly and negatively impacts the application's performance, especially when multiple requests occur in rapid succession.
+
+![image](https://github.com/user-attachments/assets/97322cdd-29f0-4177-9198-0c198ec68de4)
 
 ### Code Snippets – Before & After
 
+**Why is this a micro-optimization?**  
+The improvement occurs at the network and system resource management level. It doesn't change business logic but significantly enhances system efficiency by reducing the overhead of opening and closing sockets.
+
+**Before:**
+
+Restaurant Detail Repository
+```dart
+
+import 'package:http/http.dart' as http;
+ 
+Adapter backendServiceAdapter =  BackendServiceAdapterImpl(baseUrl:  'http://34.60.49.32:8000', client: http.Client());
+
+```
+
+Restaurant Repository
+
+```dart
+
+import 'package:http/http.dart' as http;
+
+Adapter backendServiceAdapter =  BackendServiceAdapterImpl(baseUrl:  'http://34.60.49.32:8000', client: http.Client());
+
+```
+
+**After:**
+
+
+
+In the optimized version, a single reusable instance of `HttpClient` is maintained instead of creating a new one for each request. This avoids unnecessary opening of new TCP sockets and enables more efficient persistent connections through HTTP Keep-Alive.
 
 ### Profiling After Optimization
+
+After applying the optimization, profiling showed a significant reduction in TCP socket closures. Most HTTP requests now reuse the same connection, resulting in faster response times (lower latency) and reduced system overhead, as the OS no longer needs to repeatedly create and destroy sockets. This improves the scalability of the application and reduces network resource usage, especially for apps that make many HTTP requests in short bursts.
+
+
+---
+
+
+### Micro Optimization 2
+
+
+### Profiling Before Optimization
+
+During the profiling of the Home View page, UI jank was detected—minor frame drops and visual glitches caused by unnecessary widget rebuilds. The root cause was traced to the placement of `ChangeNotifierProvider` inside the `build` method. This led to the `ViewModel` being recreated on every rebuild of the widget tree, even when it wasn't necessary. As a result, listeners were reattached, state was reset, and performance degraded, especially when navigating to or interacting with the home page.
+
+![image](https://github.com/user-attachments/assets/65d6ac2f-23c1-48c4-bb3d-352eae514494)
+
+### Code Snippets – Before & After
+
+**Why is this a micro-optimization?**  
+This change doesn’t affect core business logic or visual layout but prevents wasteful rebuilds and improves rendering performance by ensuring that the state management object (`ViewModel`) is preserved across widget rebuilds.
+
+**Before:**
+
+```dart
+
+ @override
+  Widget build(BuildContext context) {
+    return ChangeNotifierProvider(
+      create: (_) => HomeViewModel(),
+      child: Consumer<HomeViewModel>(
+        builder: (context, viewModel, _) {
+          return CustomScaffold( ......
+
+```
+
+
+**After:**
+
+
+In the optimized version, the `ChangeNotifierProvider` is moved outside the `build` method—typically to the top level of the widget hierarchy or to a parent widget. This ensures that the `ViewModel` is instantiated only once, reducing the number of unnecessary object creations and preserving its internal state across builds.
+
+### Profiling After Optimization
+
+After applying this optimization, UI jank disappeared from the Home View. The frame rendering stabilized, as the Flutter engine no longer had to handle redundant state rebuilds. The `ViewModel` is now properly retained across widget rebuilds, leading to improved performance and a smoother user experience.
+
+
 
 
 ---
@@ -198,5 +314,3 @@ Our app delivers value by addressing users’ needs for [problem your app solves
 ###  Kotlin
 
 ###  Flutter
-
----
