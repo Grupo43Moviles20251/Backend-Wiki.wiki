@@ -69,3 +69,11 @@
 
 5. **Edit Profile Page**  
    Enables users to update their personal information, including name, email, and profile picture, with real-time validation and feedback.
+
+## Sprint 4
+
+1. **Order Page**
+Shows the user's past and current orders, including order details, status updates, and delivery information.
+
+2. **Recommendations Page**
+Displays personalized suggestions based on user preferences and activity, helping users discover new restaurants or products they might like.
