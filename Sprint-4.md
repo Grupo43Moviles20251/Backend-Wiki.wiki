@@ -1,8 +1,11 @@
+# Sprint 4 - Final Deliverable
 
-<details>
- <summary><h1>Contributions</h1></summary>
+<h2>
+Contribution from each student
+</h2>
+
    <details>
- <summary><h3>Juan Leonardo Rangel Barrera Contributions:</h3></summary>
+ <summary><h4>Juan Leonardo Rangel Barrera Contributions:</h4></summary>
 
 ### Sprint 4
 
@@ -12,14 +15,14 @@
 </details>
 
 <details>
- <summary><h3>Francois Morales Segura Contributions:</h3></summary>
+ <summary><h4>Francois Morales Segura Contributions:</h4></summary>
 
 ### Sprint 4
 
 </details>
 
 <details>
- <summary><h3>Josue Vega Contributions:</h3></summary>
+ <summary><h4>Josue Vega Contributions:</h4></summary>
 
 ### Sprint 4
 
@@ -29,7 +32,7 @@
 </details>
 
 <details>
- <summary><h3> Santiago Molina Contributions:</h3></summary>
+ <summary><h4> Santiago Molina Contributions:</h4></summary>
 
 ### Sprint 4
 **In Flutter**
@@ -37,7 +40,8 @@
 
 
 </details>
-</details>
+
+# Implemented Features
 
 ## Sprint 2
 
@@ -78,20 +82,52 @@ Shows the user's past and current orders, including order details, status update
 2. **Recommendations Page**
 Displays personalized suggestions based on user preferences and activity, helping users discover new restaurants or products they might like.
 
-# Implemented Business Questions.
+
+---
+
+## Value Proposition of the App
+
+Our app delivers value by addressing users’ needs for [problem your app solves], through features like personalized recommendations, real-time feedback, offline support, and efficient data management.  
+
+### Value Proposition
+
+> Our app offers a **personalized and reliable restaurant discovery experience**, helping users find the best options based on their preferences and location, with a seamless interface and offline capability.
+
+### Justification
+- **Implemented Features**: Recommendation system, personalization, offline mode, etc.
+- **Business Questions**: Which restaurants are most liked? What filters do users prefer?
+- **Revenue Model**: Freemium + Ads + Affiliates
+- **Collected Data**: User preferences, favorites, interactions, connectivity logs
+
+---
+
+## Implemented Business Questions.
 
 - Type 2: What is the users number of each model of mobile device?
 - 
 - 
 - 
 
+---
+
+##  Micro-Optimization Strategies
+
+### Profiling Before Optimization
 
 
-# Eventual Connectivity Strategies
+### Code Snippets – Before & After
 
-## Kotlin
 
-### Login Screen
+### Profiling After Optimization
+
+
+---
+
+## Eventual Connectivity Strategies
+
+### Kotlin
+
+#### Login Screen
 
 | Feature / Screen       | Log In Screen |
 |------------------------|----------------|
@@ -137,3 +173,30 @@ Displays personalized suggestions based on user preferences and activity, helpin
 | **Storage Type**       | N/A |
 | **Stored Data Type**   | N/A |
 | **Rationale**          |  |
+
+---
+
+## Local Storage Strategies
+
+###  Kotlin
+
+###  Flutter
+
+
+---
+
+## Caching Strategies
+
+###  Kotlin
+
+###  Flutter
+
+---
+
+## Multi-threading Strategies
+
+###  Kotlin
+
+###  Flutter
+
+---
