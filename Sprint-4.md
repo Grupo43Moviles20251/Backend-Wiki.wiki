@@ -356,25 +356,35 @@ After applying this optimization, UI jank disappeared from the Home View. The fr
 
 ### Order History Page
 
-| Feature / Screen       | Log In Screen |
-|------------------------|----------------|
-| **Event Description**  |  |
-| **System Response**    |   |
-| **Possible Antipatterns** |  |
-| **Caching + Retrieving Strategy** | N/A |
-| **Storage Type**       | N/A |
-| **Stored Data Type**   | N/A |
-| **Rationale**          |  |
+## Flutter
 
-| Feature / Screen       | Log In Screen |
-|------------------------|----------------|
-| **Event Description**  |  |
-| **System Response**    |   |
-| **Possible Antipatterns** ||
-| **Caching + Retrieving Strategy** | N/A |
-| **Storage Type**       | N/A |
-| **Stored Data Type**   | N/A |
-| **Rationale**          |  |
+### Order History Page
+
+## Flutter
+
+### Order History Page
+
+| Feature / Screen       | Order History Page |
+|------------------------|--------------------|
+| **Event Description**  | The user attempts to access the Order History page, but there is no internet connection before navigation. |
+| **System Response**    | The button to access the Order History page is disabled due to lack of connectivity. A message is shown indicating that the page requires an internet connection. |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | Uses `sqflite` to locally store previous orders, but access to the page is prevented if there's no internet. |
+| **Storage Type**       | Local SQLite Database (`sqflite`) |
+| **Stored Data Type**   | List of past orders (e.g., JSON or structured order objects) |
+| **Rationale**          | While order data is cached locally, some functionality or real-time updates might depend on internet access. Preventing access without a connection avoids potential inconsistencies or user confusion, and ensures the UI remains coherent and intentional. |
+
+
+| Feature / Screen       | Order History Page |
+|------------------------|--------------------|
+| **Event Description**  | The user is viewing the Order History page and loses internet connection while inside the page. |
+| **System Response**    | A "No Internet Connection" banner is displayed at the top of the screen. The "Cancel Order" button is hidden to prevent interactions requiring connectivity. Previously retrieved orders remain visible through local storage. |
+| **Possible Antipatterns** | `#1 Blocked Application`, `#3 Non-informative message` |
+| **Caching + Retrieving Strategy** | Orders are retrieved from local SQLite storage (`sqflite`) and remain available offline. |
+| **Storage Type**       | Local SQLite Database (`sqflite`) |
+| **Stored Data Type**   | List of past orders (e.g., JSON or structured order objects) |
+| **Rationale**          | This approach ensures users can continue reviewing past orders offline while preventing invalid actions like canceling without connectivity. It enhances the experience by maintaining context while clearly signaling limitations. |
+
 
 ---
 
@@ -383,6 +393,51 @@ After applying this optimization, UI jank disappeared from the Home View. The fr
 ###  Kotlin
 
 ###  Flutter
+
+The app uses the `sqflite` plugin to implement local storage for the Order History feature. A SQLite database is created locally on the device to persist order information, allowing the user to access their past orders even when offline. This strategy supports offline access and improves perceived performance by reducing unnecessary network requests.
+
+The table structure for storing order data is as follows:
+
+```dart
+await db.execute('''
+  CREATE TABLE $_tableName (
+    orderId TEXT PRIMARY KEY,
+    productId TEXT,
+    productName TEXT,
+    quantity INTEGER,
+    price REAL,
+    orderDate TEXT,
+    status TEXT,
+    statusUpdatedAt TEXT,
+    cancelledAt TEXT,
+    cancelledBy TEXT
+  )
+''');
+
+```
+Each row in this table represents an individual product within an order. The schema includes:
+
+- orderId: Unique identifier for the order (used as the primary key).
+
+- productId: Identifier of the product.
+
+- productName: Name of the product.
+
+- quantity: Quantity of the product ordered.
+
+- price: Price of the product.
+
+- orderDate: Date when the order was placed.
+
+- status: Current status of the order (e.g., pending, shipped, delivered).
+
+- statusUpdatedAt: Timestamp of the last status update.
+
+- cancelledAt: Timestamp when the order was cancelled (if applicable).
+
+- cancelledBy: Identifier of the user or system that performed the cancellation.
+
+This local caching strategy ensures that order information is available even in offline scenarios and provides a foundation for syncing updates once the internet connection is restored.
 
 
 ---
@@ -400,3 +455,47 @@ After applying this optimization, UI jank disappeared from the Home View. The fr
 ###  Kotlin
 
 ###  Flutter
+
+To improve performance and ensure smooth user experience, the app leverages Dart's `Isolate` mechanism to handle compute-intensive tasks such as parsing raw data from the local cache into `OrderModel` instances.
+
+The multi-threading strategy is used specifically when loading order data from the local SQLite cache:
+
+```dart
+Future<List<OrderModel>> _parseOrdersInIsolate(List<Map<String, dynamic>> rawData) async {
+  final receivePort = ReceivePort();
+  await Isolate.spawn(_orderParsingIsolate, [receivePort.sendPort, rawData]);
+  final result = await receivePort.first;
+  if (result is List<OrderModel>) {
+    return result;
+  } else {
+    print('Error al procesar datos en isolate');
+    return [];
+  }
+}
+```
+
+This function spawns a new isolate to process the list of maps returned from the database, offloading the conversion from Map<String, dynamic> to OrderModel. The heavy lifting happens inside the isolate:
+
+```dart
+void _orderParsingIsolate(List<dynamic> message) {
+  final SendPort sendPort = message[0];
+  final List<Map<String, dynamic>> rawData = List<Map<String, dynamic>>.from(message[1]);
+
+  try {
+    final List<OrderModel> orders = rawData.map((map) => OrderModel.fromMap(map)).toList();
+    sendPort.send(orders);
+  } catch (e) {
+    print('Error al convertir los datos en OrderModel: $e');
+    sendPort.send([]);
+  }
+}
+```
+
+- Performance Boost: Parsing data in a separate isolate prevents the UI thread from being blocked, especially on low-end devices or with larger datasets.
+
+- Scalability: As the app scales and handles more data, isolate-based processing ensures responsive interactions.
+
+-  Offline Support: The isolate is used exclusively for processing data from the local cache, making it efficient in offline scenarios.
+
+
+
