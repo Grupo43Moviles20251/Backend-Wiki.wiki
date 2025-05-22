@@ -98,8 +98,6 @@ Contribution from each student
 1. **Order Page**
 Shows the user's past and current orders, including order details, status updates, and delivery information.
 
-![image](https://github.com/user-attachments/assets/b21b0742-c223-440d-92c2-a32d8f21c42c)
-
 
 2. **Recommendations Page**
 Displays personalized suggestions based on user preferences and activity, helping users discover new restaurants or products they might like.
@@ -107,51 +105,93 @@ Displays personalized suggestions based on user preferences and activity, helpin
 
 ---
 
-## Value Proposition
+## Value Proposition Justification
 
-### **What Makes Our Solution Unique?**
-Our application transforms food surplus into opportunities by connecting restaurants, bakeries, and supermarkets with consumers looking for high-quality meals at reduced prices. Unlike traditional discount platforms, we **prioritize sustainability, affordability, and real-time access to surplus food**, ensuring that every meal serves a purpose instead of being wasted.
+### **Propose and Justify the Value Proposition of the App**
 
-### **Key Differentiators**
-- **Sustainability-Driven:** Unlike other food delivery apps, we focus on reducing waste by giving unsold food a second chance, benefiting both businesses and the environment.  
-- **Real-Time Availability:** Our app ensures that users access **up-to-date surplus listings**, preventing outdated offers and wasted opportunities.  
-- **Smart Cost Savings:** We offer **exclusive meal deals** that provide consumers with fresh, affordable food while allowing businesses to recover revenue from unsold inventory.  
-- **Seamless Integration for Restaurants:** Unlike generic food listing apps, our platform integrates effortlessly with **restaurant inventory systems**, making food surplus management automated and efficient.  
-- **Community Engagement:** We create a **responsible consumption ecosystem**, where consumers and businesses collaborate to make a positive impact on food sustainability.  
+Our application offers a unique and purpose-driven solution that combats food waste while creating economic and environmental value. By connecting users with surplus food from local restaurants, bakeries, and supermarkets, our app stands out from conventional food delivery platforms.
 
-### **How Do the Smart Features Help Me Generate Value?**
-Our application leverages **smart technology** to enhance the user experience and maximize value for both consumers and businesses:
+---
 
-- **AI-Driven Demand Forecasting:** Helps restaurants predict which surplus meals will sell best, reducing waste and increasing sales.  
-- **Personalized Recommendations:** Users receive tailored food deals based on their preferences, dietary habits, and location.  
-- **Dynamic Pricing Optimization:** Our platform adjusts prices in real-time to ensure unsold food is sold efficiently at the best possible price.  
-- **Automated Notifications & Alerts:** Users are instantly notified when new food deals become available nearby, helping them act quickly.  
+## 1. **Implemented Features**
 
-These **smart features** not only streamline the food surplus management process but also create **higher engagement, better savings, and increased profitability**.
+The value we deliver is tightly connected to the features implemented across our development sprints:
 
-### **How Do the CAS (Cloud, Analytics, Security) Features Help Me Generate Value?**
-Our platform is built on **Cloud, Analytics, and Security (CAS) features** to provide a seamless and reliable experience:
+### **Sprint 2**
+- **Map Screen:** Shows nearby restaurants with markers and integrates Google Maps for route suggestions.
+- **Google Maps API:** Used to dynamically locate and display nearby restaurants.
+- **Home Screen:** Displays a list of all participating food providers.
+- **Search Screen:** Allows filtering by type – cafeterias, restaurants, or supermarkets.
+- **Profile Screen:** Displays user information.
+- **Login / Sign Up / Forgot Password Screens:** Enables authentication and account recovery.
 
-- **Cloud-Based Scalability:** The system adapts dynamically to traffic surges, ensuring smooth performance even during peak hours.  
-- **Advanced Analytics & Insights:** Businesses receive detailed reports on food sales, waste reduction, and customer behavior to improve decision-making.  
-- **Secure Transactions:** End-to-end encryption and **secure payment gateways** guarantee that user data and transactions remain protected.  
-- **Compliance with Data Privacy Regulations:** Our platform adheres to strict security standards, ensuring user information remains confidential.  
+### **Sprint 3**
+- **Restaurant Detail Page:** Provides name, image, address, description, hours, and ratings.
+- **Order Items Feature:** Lets users order from the restaurant’s menu directly.
+- **Favorites Page:** Displays a list of favorited restaurants for easy access.
+- **Profile Page:** Shows user details like name, email, and profile picture.
+- **Edit Profile Page:** Lets users update their information with real-time feedback.
 
-By integrating **CAS features**, we provide a **scalable, data-driven, and highly secure** platform that maximizes efficiency, reduces risk, and enhances the overall user experience.
+### **Sprint 4**
+- **Order Page:** Shows past and active orders with status updates.
+- **Recommendations Page:** Offers personalized suggestions based on behavior and preferences.
 
-### **Why Choose Our Solution Over Others?**
-Most food apps focus on regular deliveries or last-minute discounts, but **our solution is purpose-driven**—we tackle **food waste, financial loss, and sustainability** all at once.  
-- Businesses **minimize losses** and improve inventory control.  
-- Consumers **save money** on high-quality food.  
-- The **environment benefits** from a significant reduction in food waste.  
+---
 
-By choosing our platform, users are not just saving money—they are joining a **movement for responsible food consumption.**
+## 2. **Implemented Business Questions**
 
-### Justification
-- **Implemented Features**: Recommendation system, Login Page, Sign Up Page, Forgot Password Page, Map Page, Order History Page, Search Page, Edit Profile Page etc..
-- **Business Questions**: Which restaurants are most liked? Which app features are used the least by users?, Which features have shown a consistent increase in usage over the past three months?, What is the average time a user spends browsing food offers in the app?, Which moments and screens in the app do users spend the most time on, and how can they be optimized to enhance both user experience and monetization opportunities?
-- **Revenue Model**: Freemium + Ads + Affiliates
-- **Collected Data**: User preferences, favorites, interactions, connectivity logs ...
+Business questions helped guide feature development and data collection:
+
+### **Sprint 2**
+- **Type 3:** Which app features are used the least by users?
+- **Type 3:** Which features have shown a consistent increase in usage over the past three months?
+- **Type 2:** What is the average time a user spends browsing food offers in the app?
+- **Type 3:** Which moments and screens in the app do users spend the most time on, and how can they be optimized?
+
+### **Sprint 3**
+- **Type 1:** What is the users' number for each model of mobile device?
+- **Type 2:** What restaurants have been the most liked this month?
+- **Type 3:** What is the relative usage frequency of the 'Directions' feature versus the 'Order' feature?
+- **Type 4:** What are the top-selling products across all restaurants?
+
+### **Sprint 4**
+- **Type 2:** At what time of day do most order cancellations occur?
+
+---
+
+## 3. **Collected Data**
+
+From answering the above business questions, we collected:
+
+- User preferences and favorites  
+- Interaction logs across app screens and features  
+- Device and location metadata  
+- Connectivity logs and time-of-use metrics  
+- Feature usage trends  
+- Purchase behavior and ordering times  
+
+This data feeds directly into our recommendation engine, personalization models, and analytics dashboard for partners.
+
+---
+
+## 4. **Proposed Revenue Model**
+
+- **Freemium Model:** Basic functionality is free; premium features (e.g., exclusive deals, advanced filters) are paid.
+- **Advertisements:** Revenue from contextual ads shown to users.
+- **Affiliate Model:** Commission earned from transactions or traffic sent to partner restaurants.
+
+---
+
+## 5. **Value Proposition Justification Summary**
+
+### Based on Our Work:
+- **Implemented Features** like recommendations, orders, map navigation, and user profiles directly support engagement, usability, and monetization.
+- **Business Questions** helped us understand user behavior, popular restaurants, cancellation patterns, and underutilized features—guiding app improvement.
+- **Revenue Model** leverages user engagement to generate income via ads, freemium services, and affiliate commissions.
+- **Collected Data** supports dynamic pricing, recommendations, analytics, and continuous app optimization.
+
+Together, these elements **justify the value of our application**: connecting users to affordable, high-quality surplus food while empowering businesses to reduce waste and recover value. It's not just a food app—it's a platform for **sustainable consumption** and **smart savings**.
+
 
 ---
 
@@ -169,7 +209,6 @@ By choosing our platform, users are not just saving money—they are joining a *
 ## Flutter 
 
 ---
-
 
 ### Micro Optimization 1
 ### Profiling Before Optimization
@@ -347,6 +386,40 @@ After applying this optimization, UI jank disappeared from the Home View. The fr
 
 ---
 
+## Kotlin
+
+---
+
+### Micro Optimization 3
+
+
+### Profiling Before Optimization
+
+
+**Before:**
+
+**After:**
+
+### Profiling After Optimization
+
+
+### Micro Optimization 4
+
+
+### Profiling Before Optimization
+
+
+**Before:**
+
+**After:**
+
+### Profiling After Optimization
+
+
+
+
+---
+
 ## Eventual Connectivity Strategies
 
 ### Kotlin
@@ -374,13 +447,6 @@ After applying this optimization, UI jank disappeared from the Home View. The fr
 | **Rationale**          |  |
 
 
-## Flutter
-
-### Order History Page
-
-## Flutter
-
-### Order History Page
 
 ## Flutter
 
