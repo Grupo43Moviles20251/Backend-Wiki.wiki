@@ -29,6 +29,25 @@ Contribution from each student
 **In Flutter**
 
 
+- Implementation of the Type 2 BQ question about cancellation of orders
+
+- Implementation of eventual connectivity strategies in order page and features that did not have this implementation in sprint 3
+
+- Implementation of the order page
+
+- Implementation of Micro Optimization with Http Client
+
+- Implementation of Micro Optimization with Wrapper in HomePage for performance
+
+- Implementation of one local storage strategy
+
+- Implementation of one Multithreading strategy
+
+- Implementation of the endpoint in the analytics engine to retrieve the cancelled orders metrics
+
+- Modification of the Analytics Manager to fetch the cancelled orders metrics
+
+
 </details>
 
 <details>
