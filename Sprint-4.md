@@ -79,6 +79,9 @@ Contribution from each student
 1. **Order Page**
 Shows the user's past and current orders, including order details, status updates, and delivery information.
 
+![image](https://github.com/user-attachments/assets/b21b0742-c223-440d-92c2-a32d8f21c42c)
+
+
 2. **Recommendations Page**
 Displays personalized suggestions based on user preferences and activity, helping users discover new restaurants or products they might like.
 
@@ -384,6 +387,8 @@ After applying this optimization, UI jank disappeared from the Home View. The fr
 | **Storage Type**       | Local SQLite Database (`sqflite`) |
 | **Stored Data Type**   | List of past orders (e.g., JSON or structured order objects) |
 | **Rationale**          | This approach ensures users can continue reviewing past orders offline while preventing invalid actions like canceling without connectivity. It enhances the experience by maintaining context while clearly signaling limitations. |
+
+![image](https://github.com/user-attachments/assets/fc0695d8-37a4-42e8-91a0-9571fa5d16e1)
 
 
 ---
