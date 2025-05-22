@@ -135,7 +135,7 @@ By choosing our platform, users are not just saving money—they are joining a *
 
 ## Implemented Business Questions.
 
-- Type 2: What is the users number of each model of mobile device? - Josue Vega
+- Type 2: At what time of day do most order cancellations occur? - Josue Vega
 - 
 - 
 - 
