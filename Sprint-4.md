@@ -213,7 +213,7 @@ Together, these elements **justify the value of our application**: connecting us
 ## Implemented Business Questions.
 
 - Type 2: At what time of day do most order cancellations occur? - Josue Vega
-- 
+- Type 3: On which days of the week are users placing the most orders in the app? - Santiago Molina
 - 
 - 
 
