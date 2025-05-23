@@ -610,6 +610,7 @@ Future<List<String>> _processInIsolate(String responseBody) async {
   final result = await receivePort.first;
   return result as List<String>;
 }
+```
 
 - Performance Boost: Parsing data in a separate isolate prevents the UI thread from being blocked, especially on low-end devices or with larger datasets.
 
