@@ -171,6 +171,8 @@ Business questions helped guide feature development and data collection:
 ### **Sprint 4**
 - **Type 2:** At what time of day do most order cancellations occur?
 
+- **Type 3:** On which days of the week are users placing the most orders in the app?
+
 ---
 
 ## 3. **Collected Data**
