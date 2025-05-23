@@ -552,8 +552,38 @@ This local caching strategy ensures that order information is available even in 
 ###  Kotlin
 
 ###  Flutter
+#### Caching Images with `CachedNetworkImage`
 
----
+In Flutter, caching images is critical for improving performance and reducing unnecessary network requests. The `CachedNetworkImage` package makes it easy to load and automatically cache images from the internet, which enhances the user experience—especially in low-connectivity scenarios.
+
+###### `TopRestaurantCard` with Cached Images
+
+The `TopRestaurantCard` widget displays a restaurant image using `CachedNetworkImage`, and adds a visual badge (e.g., "Top #1") and structured UI with product info, prices, and favorite toggling.
+
+```dart
+ClipRRect(
+  borderRadius: BorderRadius.vertical(top: Radius.circular(15)),
+  child: CachedNetworkImage(
+    imageUrl: restaurant.imageUrl, // 🔗 Image URL from restaurant model
+    height: 150,
+    width: double.infinity,
+    fit: BoxFit.cover,
+    placeholder: (context, url) => Center(child: CircularProgressIndicator()), // ⏳ Loading spinner
+    errorWidget: (context, url, error) => Icon(Icons.broken_image), // ❌ Shown if the image fails to load
+  ),
+),
+```
+
+
+- When the image is loaded for the first time, it is **fetched from the network**.
+- The image is then **saved (cached) locally** on disk.
+- The next time the same image is needed (same URL), it is **loaded directly from cache**, avoiding extra network usage.
+- `CachedNetworkImage` automatically handles:
+  - File caching and revalidation
+  - Disk space management
+  - Placeholder display during loading
+  - Fallback in case of network/image error
+
 
 ## Multi-threading Strategies
 
