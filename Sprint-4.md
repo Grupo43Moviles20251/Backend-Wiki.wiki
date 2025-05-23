@@ -491,6 +491,22 @@ After applying this optimization, UI jank disappeared from the Home View. The fr
 ![image](https://github.com/user-attachments/assets/fc0695d8-37a4-42e8-91a0-9571fa5d16e1)
 
 
+### Recommended Page
+
+Feature / Screen | Recommended Page
+-- | --
+Event Description | The user opens the Recommended Page, but there is no internet connection at app launch.
+System Response | The app automatically loads cached recommendations from SharedPreferences. A "No internet connection" banner is displayed at the top. The refresh functionality is disabled with an informative message.
+Possible Antipatterns | #3 Non-informative message (mitigated by clear messaging)
+Caching + Retrieving Strategy | Uses SharedPreferences to locally store top 3 recommended restaurants as JSON strings, automatically loads from cache when offline.
+Storage Type | Local SharedPreferences (key-value store)
+Stored Data Type | JSON serialized restaurant objects (name, rating, prices, image URL, etc.)
+Rationale | Ensures users can always view recommendations regardless of connectivity. SharedPreferences provides fast access to lightweight JSON data while CachedNetworkImage handles image caching independently. This approach maintains app functionality offline while clearly communicating limitations.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 ---
 
 ## Local Storage Strategies
