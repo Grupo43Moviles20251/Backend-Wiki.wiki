@@ -548,7 +548,7 @@ This local caching strategy ensures that order information is available even in 
 
 The `RecommendedRepository` uses Flutter's **SharedPreferences** as a lightweight local cache to persist the top recommended restaurants between app sessions.
 
-** What is saved?**
+**What is saved?**
 
 - **Top recommended restaurants** data (name, rating, prices, image URL, etc) serialized as JSON strings.
 - Only textual and numeric data, **images are not stored locally here**, they are loaded via `CachedNetworkImage` which manages its own cache.
