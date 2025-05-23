@@ -55,7 +55,21 @@ Contribution from each student
 
 ### Sprint 4
 **In Flutter**
+- Implementation of the Type 3 BQ question about orders during the week
 
+- Implementation of eventual connectivity strategies in recommended page
+
+- Implementation of the recommende page
+
+- Implementation of one local storage strategy 
+
+- Implementation of one Multithreading strategy
+
+- Implementation of one Caching strategy
+
+- Implementation of the endpoint in the analytics engine to retrieve the orders metrics
+
+- Modification of the Analytics Manager to fetch the orders metrics
 
 
 </details>
