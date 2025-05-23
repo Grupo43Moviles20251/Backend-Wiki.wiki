@@ -596,6 +596,75 @@ void _orderParsingIsolate(List<dynamic> message) {
 }
 ```
 
+#### Isolate for Parsing Analytics Data (Remote API)
+To process large JSON responses from analytics APIs without freezing the UI, the app uses an isolate when parsing the /analytics/most-liked-restaurants response.
+
+**Main Processing Function**
+```
+dart
+Future<List<String>> _processInIsolate(String responseBody) async {
+  final receivePort = ReceivePort();
+  await Isolate.spawn(
+    _parseMostLikedRestaurantsIsolate,
+    _IsolateData(receivePort.sendPort, responseBody),
+  );
+  final result = await receivePort.first;
+  return result as List<String>;
+}
+```
+
+**Isolate Implementation**
+Inside the isolate, the JSON string is parsed, sorted, and the top 5 restaurant names are extracted:
+```
+dart
+static void _parseMostLikedRestaurantsIsolate(_IsolateData data) {
+  try {
+    final jsonData = json.decode(data.jsonData) as Map<String, dynamic>;
+    
+    if (!jsonData.containsKey("analytics")) {
+      throw Exception("Missing 'analytics' key in response");
+    }
+    
+    final List<dynamic> analyticsList = jsonData["analytics"];
+    if (analyticsList.isEmpty) {
+      data.sendPort.send(<String>[]);
+      return;
+    }
+    
+    // Sort by month descending
+    analyticsList.sort((a, b) => b["mes"].compareTo(a["mes"]));
+    
+    final Map<String, dynamic> latestEntry = analyticsList.first;
+    if (!latestEntry.containsKey("topRestaurantes")) {
+      throw Exception("Missing 'topRestaurantes' key in latest analytics entry");
+    }
+    
+    final List<dynamic> top = latestEntry["topRestaurantes"];
+    top.sort((a, b) => (b["totalVisits"] as int).compareTo(a["totalVisits"] as int));
+    
+    final result = top
+        .take(5)
+        .map<String>((item) => item["restaurantName"].toString())
+        .toList();
+    
+    data.sendPort.send(result);
+  } catch (e) {
+    data.sendPort.send(<String>[]);
+  }
+}
+```
+
+**Helper Class**
+A helper class packages the data for the isolate:
+```
+dart
+class _IsolateData {
+  final SendPort sendPort;
+  final String jsonData;
+  
+  _IsolateData(this.sendPort, this.jsonData);
+}
+```
 
 - Performance Boost: Parsing data in a separate isolate prevents the UI thread from being blocked, especially on low-end devices or with larger datasets.
 
