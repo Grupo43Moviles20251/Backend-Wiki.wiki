@@ -503,9 +503,7 @@ Storage Type | Local SharedPreferences (key-value store)
 Stored Data Type | JSON serialized restaurant objects (name, rating, prices, image URL, etc.)
 Rationale | Ensures users can always view recommendations regardless of connectivity. SharedPreferences provides fast access to lightweight JSON data while CachedNetworkImage handles image caching independently. This approach maintains app functionality offline while clearly communicating limitations.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+
 
 ---
 
