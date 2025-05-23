@@ -595,9 +595,12 @@ void _orderParsingIsolate(List<dynamic> message) {
   }
 }
 ```
-Isolate for Parsing Analytics Data (Remote API)
+####Isolate for Parsing Analytics Data (Remote API)
+
 To process large JSON responses from analytics APIs without freezing the UI, the app uses an isolate when parsing the /analytics/most-liked-restaurants response.
+
 Main Processing Function
+
 ```
 dartFuture<List<String>> _processInIsolate(String responseBody) async {
   final receivePort = ReceivePort();
@@ -648,8 +651,11 @@ dartstatic void _parseMostLikedRestaurantsIsolate(_IsolateData data) {
   }
 }
 ```
+
 Helper Class
+
 A helper class packages the data for the isolate:
+
 ```
 dartclass _IsolateData {
   final SendPort sendPort;
@@ -658,6 +664,7 @@ dartclass _IsolateData {
   _IsolateData(this.sendPort, this.jsonData);
 }
 ```
+
 - Performance Boost: Parsing data in a separate isolate prevents the UI thread from being blocked, especially on low-end devices or with larger datasets.
 
 - Scalability: As the app scales and handles more data, isolate-based processing ensures responsive interactions.
