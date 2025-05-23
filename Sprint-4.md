@@ -544,6 +544,57 @@ Each row in this table represents an individual product within an order. The sch
 
 This local caching strategy ensures that order information is available even in offline scenarios and provides a foundation for syncing updates once the internet connection is restored.
 
+#### SharedPreferences (RecommendedRepository)
+
+The `RecommendedRepository` uses Flutter's **SharedPreferences** as a lightweight local cache to persist the top recommended restaurants between app sessions.
+
+** What is saved?**
+
+- **Top recommended restaurants** data (name, rating, prices, image URL, etc) serialized as JSON strings.
+- Only textual and numeric data, **images are not stored locally here**, they are loaded via `CachedNetworkImage` which manages its own cache.
+
+**Why is it saved?**
+
+- To allow **fast loading of top recommended restaurants** without needing to call the backend API on every app launch.
+- To improve **user experience when offline or with poor network** by showing cached recommendations.
+- To reduce **network traffic and backend load** by reusing cached data.
+
+**Where is it saved?**
+
+- **Local:** SharedPreferences — a simple key-value store ideal for small JSON blobs.
+- **Remote:** Backend services (Firebase + FastAPI) provide the original data on demand.
+
+ **How It Works**
+
+**Saving top restaurants after fetching from backend:**
+
+```dart
+final prefs = await SharedPreferences.getInstance();
+final encoded = jsonEncode(top3.map((r) => r.toJson()).toList());
+await prefs.setString("top3_recommended", encoded);
+```
+
+- Fetch the recommended restaurants from the backend.
+- Serialize the top 3 restaurant objects into JSON.
+- Store the JSON string under the key `"top3_recommended"`.
+
+**Loading cached top restaurants:**
+
+```dart
+final prefs = await SharedPreferences.getInstance();
+final jsonString = prefs.getString("top3_recommended");
+if (jsonString == null) return [];
+final decoded = jsonDecode(jsonString) as List;
+return decoded.map((e) => Restaurant.fromJson(e)).toList();
+```
+
+- Read the JSON string from SharedPreferences.
+- Deserialize it back into a list of `Restaurant` objects.
+- Return the cached list for UI consumption.
+
+
+- `RecommendedViewModel` calls these repository methods to load from cache or fetch fresh data.
+- Images are loaded independently with `CachedNetworkImage` by URL, leveraging its own efficient caching system.
 
 ---
 
