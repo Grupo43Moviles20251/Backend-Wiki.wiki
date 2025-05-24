@@ -602,28 +602,6 @@ Rationale | Real-time connectivity monitoring enables automatic data source swit
 
 
 
-#### Login Screen
-
-| Feature / Screen       | Log In Screen |
-|------------------------|----------------|
-| **Event Description**  |  |
-| **System Response**    |   |
-| **Possible Antipatterns** |  |
-| **Caching + Retrieving Strategy** | |
-| **Storage Type**       |  |
-| **Stored Data Type**   |  |
-| **Rationale**          |  |
-
-| Feature / Screen       | Log In Screen |
-|------------------------|----------------|
-| **Event Description**  | |
-| **System Response**    |   |
-| **Possible Antipatterns** |  |
-| **Caching + Retrieving Strategy** |  |
-| **Storage Type**       |  |
-| **Stored Data Type**   |  |
-| **Rationale**          |  |
-
 
 
 ## Flutter
