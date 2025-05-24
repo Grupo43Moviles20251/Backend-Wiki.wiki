@@ -744,5 +744,5 @@ Future<List<String>> _processInIsolate(String responseBody) async {
 
 # Ethics Video
 
-[Ethics Video](https://youtu.be/iD2eRv8IHLY)
+[Ethics Video](https://youtu.be/vq8vBrWsyjg)
 
