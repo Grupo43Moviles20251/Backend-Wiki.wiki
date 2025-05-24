@@ -32,6 +32,7 @@ Contribution from each student
 - Implementation of cache strategy
 - Implementation of eventual connectivity strategies for order record screen
 - Implementation of feature for ordering food
+- Implementation of the endpoint in the analytics engine for resolving bussiness question
 
 </details>
 
