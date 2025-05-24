@@ -801,9 +801,9 @@ ClipRRect(
 
 ## Multi-threading Strategies
 
-###  Kotlin
+##  Kotlin
 
-# Multithreading in the Recommendations Screen – FreshLink App
+## Multithreading in the Recommendations Screen – FreshLink App
 
 ## Context
 
