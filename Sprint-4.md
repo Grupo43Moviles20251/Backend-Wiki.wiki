@@ -169,6 +169,7 @@ Business questions helped guide feature development and data collection:
 - **Type 4:** What are the top-selling products across all restaurants?
 
 ### **Sprint 4**
+- **Type 1:** What is the users' number for each android version?
 - **Type 2:** At what time of day do most order cancellations occur?
 - **Type 3:** On which days of the week are users placing the most orders in the app?
 
