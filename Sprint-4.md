@@ -565,6 +565,43 @@ After applying this optimization, UI jank disappeared from the Home View. The fr
 
 ### Kotlin
 
+### Recommendations Page
+
+Feature / Screen | Recommendations Page
+-- | --
+Event Description | The user opens the Recommendations Page, but there is no internet connection at app launch.
+System Response | The app automatically loads cached recommend from SharedPreferences. A "We lost internet connection" banner is displayed at the top. The refresh functionality is disabled ed with an informative message.
+Possible Antipatterns | #3 Non-informative message (mitigated by clear messaging)
+Caching + Retrieving Strategy | Uses SharedPreferences to locally store top recommended restaurants as JSON strings, automatically loads from cache when offline.
+Storage Type | Local SharedPreferences 
+Stored Data Type | JSON serialized restaurant objects (name, rating, prices, image URL, etc.)
+Rationale | Ensures users can always view recommendations regardless of connectivity. SharedPreferences provides fast access to lightweight JSON data while CachedNetworkImage handles image caching independently. This approach maintains app functionality offline while clearly communicating limitations.
+
+
+
+Feature / Screen | Recommended Page
+-- | --
+Event Description | The user is viewing the Recommended Page and loses internet connection while browsing.
+System Response | A "No internet connection" banner appears at the top of the screen. The app automatically switches to displaying cached recommendations. Favorite toggle buttons are disabled to prevent network-dependent operations. Refresh functionality shows a message indicating no internet connection.
+Possible Antipatterns | #1 Blocked Application (partially - some features disabled), #3 Non-informative message (mitigated)
+Caching + Retrieving Strategy | Recommendations are retrieved from local SharedPreferences storage and remain available offline. Real-time connectivity monitoring automatically switches data sources.
+Storage Type | Local SharedPreferences (key-value store)
+Stored Data Type | JSON serialized restaurant objects with full restaurant details
+Rationale | This approach ensures seamless user experience by maintaining content availability while preventing invalid operations. Users can continue browsing cached recommendations offline, and full functionality is restored automatically when connection returns. Clear visual indicators communicate current limitations without blocking core functionality.
+
+
+Feature / Screen | Recommendations Page
+-- | --
+Event Description | The user regains internet connection while viewing the Recommended Page.
+System Response | The "We lost internet connection" banner disappears automatically. Fresh recommendation data is loaded from the backend API. All functionality is restored including favorite toggles and refresh capability.
+Possible Antipatterns | None - seamless transition
+Caching + Retrieving Strategy | Automatically switches from cached data to fresh API data when connection is restored. New data is cached in SharedPreferences for future offline use.
+Storage Type | Local SharedPreferences + Remote API (Firebase + FastAPI)
+Stored Data Type | Fresh restaurant data from backend, cached locally as JSON
+Rationale | Real-time connectivity monitoring enables automatic data source switching, providing users with the freshest available data while maintaining offline capabilities. This ensures optimal user experience across all connectivity scenarios.
+
+
+
 #### Login Screen
 
 | Feature / Screen       | Log In Screen |
