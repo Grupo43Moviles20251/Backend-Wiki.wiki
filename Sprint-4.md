@@ -790,6 +790,49 @@ return decoded.map((e) => Restaurant.fromJson(e)).toList();
 ## Caching Strategies
 
 ###  Kotlin
+### Caching Orders with SharedPreferences
+
+In Android, persisting a small set of user orders locally ensures your app remains responsive and usable when the network is unavailable. By serializing your Order objects to JSON with Gson and storing them in SharedPreferences, you get a lightweight cache that’s easy to manage and control—ideal for up to five recent orders.
+
+#### saveOrdersToCache(context, orders)
+Call saveOrdersToCache(context, orders) whenever you have a list of Order objects (e.g., after fetching from the backend) to persist up to the first five orders for later offline access. We serialize up to five Order objects into JSON using Gson and store them in a private SharedPreferences file named "orders_cache". This lets us persist recent orders without blocking the main thread.
+```kotlin
+fun saveOrdersToCache(context: Context, orders: List<Order>) {
+    // Obtain private SharedPreferences
+    val sharedPreferences = context.getSharedPreferences("orders_cache", Context.MODE_PRIVATE)
+
+    sharedPreferences.edit() {
+        // Serialize first five orders to JSON
+        val gson = Gson()
+        val json = gson.toJson(orders.take(5))
+
+        // Save JSON string under the key "orders_cache_key" asynchronously
+        putString("orders_cache_key", json).apply()
+        Log.d("CacheDebug", "Saved Orders JSON: $json")
+    }
+}
+```
+
+#### getOrdersFromCache(context)
+Call this function detect no internet connection. It reads the stored JSON (if present), deserializes it back into a List<Order>, and returns an empty list when nothing is cached.
+
+```kotlin
+fun getOrdersFromCache(context: Context): List<Order> {
+    // 1) Open the same private SharedPreferences
+    val sharedPreferences = context.getSharedPreferences("orders_cache", Context.MODE_PRIVATE)
+    val json = sharedPreferences.getString("orders_cache_key", null)
+    Log.d("CacheDebug", "Loaded Orders JSON: $json")
+
+    // 2) Deserialize JSON to List<Order> or return empty list
+    return if (json != null) {
+        val gson = Gson()
+        val type = object : TypeToken<List<Order>>() {}.type
+        gson.fromJson(json, type)
+    } else {
+        emptyList()
+    }
+}
+```
 
 ###  Flutter
 #### Caching Images with `CachedNetworkImage`
