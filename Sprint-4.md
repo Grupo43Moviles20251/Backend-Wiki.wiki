@@ -230,6 +230,30 @@ Together, these elements **justify the value of our application**: connecting us
 
 ## Kotlin
 
+## Micro-Optimization 1: Replace `rememberImagePainter` with `AsyncImage`
+
+We originally used `rememberImagePainter`, now deprecated, for image loading in our cards:
+
+```kotlin
+val painter = rememberImagePainter(data = imageUrl)
+Image(painter = painter, contentDescription = null)
+```
+
+This was replaced with `AsyncImage`, which integrates more cleanly with Coil and Compose:
+
+```kotlin
+AsyncImage(
+    model = ImageRequest.Builder(LocalContext.current)
+        .data(imageUrl)
+        .size(512) // controlled memory use
+        .crossfade(true)
+        .build(),
+    contentDescription = null,
+    modifier = Modifier.fillMaxWidth().height(100.dp)
+)
+```
+
+
 ![image](https://github.com/user-attachments/assets/b8f4e314-5eb4-41ba-a216-a30376c15124)
 
 ![image](https://github.com/user-attachments/assets/63e826ec-3be8-4f16-9af7-185b5a793134)
