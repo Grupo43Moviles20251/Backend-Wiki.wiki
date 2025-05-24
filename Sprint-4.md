@@ -627,7 +627,7 @@ Feature / Screen | Orders Page
 Event Description | The user is viewing the Orders Page with an active connection and then loses internet while browsing.
 System Response | A “We lost internet connection” banner slides in. The currently displayed orders remain visible (fresh data), but all “Cancel” buttons become disabled. Tapping a disabled button shows a toast “No internet connection.”
 Possible Antipatterns | #1 Blocked Application (controls disabled), #3 Non-informative Message (mitigated by explicit toast and banner)
-Caching + Retrieving Strategy | Ongoing use of SharedPreferences cache to backfill data if needed; real-time connectivity listener switches button states.
+Caching + Retrieving Strategy | Network-first, cache-fallback using SharedPreferences to store up to ten orders as a JSON blob; real-time connectivity listener switches button states.
 Storage Type | Local SharedPreferences
 Stored Data Type | JSON-serialized Order objects
 Rationale | Maintains continuity and prevents invalid operations mid-session while signaling connectivity loss.
