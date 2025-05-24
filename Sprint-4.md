@@ -10,7 +10,12 @@ Contribution from each student
 ### Sprint 4
 
 **In Kotlin**
-
+- Implementation of the recommendations screen
+- Implementation of the BQ type 1 of the sprint 4
+- Implementation of micro optimizations
+- Implementation of one multi-threading strategy, state control of parts of the screen to avoid re-composition
+ - Implementation of one multi-threading strategy, change old deprecated rememberImagePainter to AsyncImage in order to avoid re-composition.
+- Implementation of one local storage strategy
 
 </details>
 
