@@ -795,7 +795,7 @@ return decoded.map((e) => Restaurant.fromJson(e)).toList();
 In Android, persisting a small set of user orders locally ensures your app remains responsive and usable when the network is unavailable. By serializing your Order objects to JSON with Gson and storing them in SharedPreferences, you get a lightweight cache that’s easy to manage and control—ideal for up to five recent orders.
 
 #### saveOrdersToCache(context, orders)
-Call saveOrdersToCache(context, orders) whenever you have a list of Order objects (e.g., after fetching from the backend) to persist up to the first five orders for later offline access. We serialize up to five Order objects into JSON using Gson and store them in a private SharedPreferences file named "orders_cache". This lets us persist recent orders without blocking the main thread.
+saveOrdersToCache(context, orders) takes a list of Order objects (e.g., after fetching from the backend) to persist up to the first five orders for later offline access. We serialize up to five Order objects into JSON using Gson and store them in a private SharedPreferences file named "orders_cache". This lets us persist recent orders without blocking the main thread.
 ```kotlin
 fun saveOrdersToCache(context: Context, orders: List<Order>) {
     // Obtain private SharedPreferences
