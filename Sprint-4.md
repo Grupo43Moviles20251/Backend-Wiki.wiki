@@ -790,12 +790,12 @@ return decoded.map((e) => Restaurant.fromJson(e)).toList();
 ## Caching Strategies
 
 ###  Kotlin
-### Caching Orders with SharedPreferences
+### Caching Orders
 
 In Android, persisting a small set of user orders locally ensures your app remains responsive and usable when the network is unavailable. By serializing your Order objects to JSON with Gson and storing them in SharedPreferences, you get a lightweight cache that’s easy to manage and control—ideal for up to five recent orders.
 
 #### saveOrdersToCache(context, orders)
-saveOrdersToCache(context, orders) takes a list of Order objects (e.g., after fetching from the backend) to persist up to the first five orders for later offline access. We serialize up to five Order objects into JSON using Gson and store them in a private SharedPreferences file named "orders_cache". This lets us persist recent orders without blocking the main thread.
+When order data arrives from the backend, the cache layer serializes up to the first five Order objects into a JSON payload and commits it asynchronously. This non-blocking “write-behind” approach offloads persistence to the background while the app continues rendering.
 ```kotlin
 fun saveOrdersToCache(context: Context, orders: List<Order>) {
     // Obtain private SharedPreferences
@@ -812,9 +812,11 @@ fun saveOrdersToCache(context: Context, orders: List<Order>) {
     }
 }
 ```
+- Bounded Size: orders.take(5) ensures the cache never grows beyond five entries.
+- Asynchronous Commit: Using apply() prevents main-thread blocking.
 
 #### getOrdersFromCache(context)
-Call this function detect no internet connection. It reads the stored JSON (if present), deserializes it back into a List<Order>, and returns an empty list when nothing is cached.
+In offline scenarios, the cache layer performs a “read-through” by loading the last‐persisted JSON blob, deserializing it back into domain models, and returning an empty list if the cache is empty. This function detect no internet connection. It reads the stored JSON (if present), deserializes it back into a List<Order>, and returns an empty list when nothing is cached.
 
 ```kotlin
 fun getOrdersFromCache(context: Context): List<Order> {
