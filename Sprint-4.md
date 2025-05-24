@@ -742,5 +742,7 @@ Future<List<String>> _processInIsolate(String responseBody) async {
 
 -  Offline Support: The isolate is used exclusively for processing data from the local cache, making it efficient in offline scenarios.
 
+# Ethics Video
 
+[Ethics Video](https://youtu.be/iD2eRv8IHLY)
 
