@@ -803,15 +803,15 @@ ClipRRect(
 
 ##  Kotlin
 
-## Multithreading in the Recommendations Screen – FreshLink App
+### Multithreading in the Recommendations Screen – FreshLink App
 
-## Context
+### Context
 
 The `getTopRestaurantsFromVisitsThisMonth` function in the FirebaseServiceAdapter is responsible for retrieving the top-visited restaurants for a specific month from Firestore. This function is executed using `withContext(Dispatchers.IO)`, ensuring that the operation runs in a background thread and does not block the main UI thread.
 
 ---
 
-## Implementation
+### Implementation
 
 ### Asynchronous Data Fetching with Coroutines
 
@@ -854,7 +854,7 @@ This coroutine ensures the function runs on the IO dispatcher, designed for oper
 
 ---
 
-## UI Responsiveness
+### UI Responsiveness
 
 By offloading this operation to a background thread:
 - The main thread remains free to handle user input and render frames.
@@ -863,7 +863,7 @@ By offloading this operation to a background thread:
 
 ---
 
-## Lifecycle Awareness
+### Lifecycle Awareness
 
 This approach is safe and lifecycle-aware because:
 - Coroutines tied to the ViewModel's `viewModelScope` (in the full implementation) are automatically cancelled when the ViewModel is cleared.
@@ -871,7 +871,7 @@ This approach is safe and lifecycle-aware because:
 
 ---
 
-## Summary
+### Summary
 
 | Benefit                     | Result                                      |
 |----------------------------|---------------------------------------------|
@@ -882,7 +882,7 @@ This approach is safe and lifecycle-aware because:
 
 This multithreading implementation is a core component of building scalable, responsive, and modern Compose-based Android applications.
 
-###  Flutter
+##  Flutter
 
 To improve performance and ensure smooth user experience, the app leverages Dart's `Isolate` mechanism to handle compute-intensive tasks such as parsing raw data from the local cache into `OrderModel` instances.
 
