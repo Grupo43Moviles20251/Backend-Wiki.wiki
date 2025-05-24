@@ -319,6 +319,57 @@ FavoriteIcon(
 
 ---
 
+## Heap Dump Analysis
+
+### Context
+
+| Image | Description |
+|-------|-------------|
+| Before (8,395 classes) | Before optimization – high memory usage |
+| After (4,854 classes)  | After optimization – reduced heap size |
+
+### Results
+
+| Metric                 | Before         | After          | Change       |
+|------------------------|----------------|----------------|--------------|
+| Classes loaded         | 8,395          | 4,854          | 🔻 -42%       |
+| Instances in heap      | 990,966        | 132,084        | 🔻 -86%       |
+| Native Size            | 30.1 MB        | 7.9 MB         | 🔻 -74%       |
+| Shallow Heap Size      | 51.2 MB        | 8.0 MB         | 🔻 -84%       |
+| Retained Heap Size     | 4.49 MB        | 2.39 MB        | 🔻 -47%       |
+
+### Takeaways
+
+- Massive reduction in memory footprint.
+- Better memory reclamation from unused services (e.g., `ConnectivityManager`, `EmojiCompat`).
+- Clear evidence of Compose-based structure replacing legacy XML views.
+
+---
+
+## Why did Native memory go up?
+
+This is expected:
+
+- Coil uses **Native memory** for caching/resizing images.
+- Using `.size(512)` can mitigate this, but `.Size.ORIGINAL` leads to high memory use.
+- Java memory **did drop**, indicating more efficient allocation and GC.
+
+---
+
+## Final Conclusion
+
+| Aspect              | Outcome                  |
+|---------------------|--------------------------|
+| Java Heap           | ✅ Reduced               |
+| Native Heap         | ⚠️ Slightly increased    |
+| Classes/Instances   | ✅ Significantly reduced |
+| Frame recomposition | ✅ More efficient        |
+| User experience     | ✅ Improved              |
+
+Micro-optimizations in Compose focus not just on memory use, but on **smooth recomposition**, **scroll performance**, and **garbage collector pressure**.
+
+---
+
 ![image](https://github.com/user-attachments/assets/b8f4e314-5eb4-41ba-a216-a30376c15124)
 
 ![image](https://github.com/user-attachments/assets/63e826ec-3be8-4f16-9af7-185b5a793134)
