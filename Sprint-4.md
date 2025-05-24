@@ -841,6 +841,85 @@ ClipRRect(
 
 ###  Kotlin
 
+# Multithreading in the Recommendations Screen – FreshLink App
+
+## Context
+
+The `getTopRestaurantsFromVisitsThisMonth` function in the FirebaseServiceAdapter is responsible for retrieving the top-visited restaurants for a specific month from Firestore. This function is executed using `withContext(Dispatchers.IO)`, ensuring that the operation runs in a background thread and does not block the main UI thread.
+
+---
+
+## Implementation
+
+### Asynchronous Data Fetching with Coroutines
+
+```kotlin
+suspend fun getTopRestaurantsFromVisitsThisMonth(monthYear: String): Result<List<String>> = withContext(Dispatchers.IO) {
+    try {
+        val visitsCollection = firestore.collection("restaurant_visits")
+
+        val snapshot = visitsCollection
+            .whereGreaterThanOrEqualTo(FieldPath.documentId(), "$monthYear-01")
+            .whereLessThanOrEqualTo(FieldPath.documentId(), "$monthYear-31")
+            .limit(20)
+            .get()
+            .await()
+
+        val visitsCount = mutableMapOf<String, Int>()
+
+        for (doc in snapshot.documents) {
+            val data = doc.data ?: continue
+            for ((key, value) in data) {
+                if (key == "last_visited_by") continue
+                val count = (value as? Number)?.toInt() ?: 0
+                visitsCount[key] = visitsCount.getOrDefault(key, 0) + count
+            }
+        }
+
+        val topRestaurants = visitsCount.entries
+            .sortedByDescending { it.value }
+            .take(3)
+            .map { it.key }
+
+        Result.success(topRestaurants)
+    } catch (e: Exception) {
+        Result.failure(e)
+    }
+}
+```
+
+This coroutine ensures the function runs on the IO dispatcher, designed for operations involving disk or network access. The `await()` call suspends the coroutine without blocking the thread until the Firestore query completes.
+
+---
+
+## UI Responsiveness
+
+By offloading this operation to a background thread:
+- The main thread remains free to handle user input and render frames.
+- No freezing or jank occurs when switching to the recommendations screen.
+- It provides a smoother user experience even under slow network conditions.
+
+---
+
+## Lifecycle Awareness
+
+This approach is safe and lifecycle-aware because:
+- Coroutines tied to the ViewModel's `viewModelScope` (in the full implementation) are automatically cancelled when the ViewModel is cleared.
+- This prevents potential memory leaks or execution of stale operations.
+
+---
+
+## Summary
+
+| Benefit                     | Result                                      |
+|----------------------------|---------------------------------------------|
+| Non-blocking execution   | UI thread remains smooth and responsive     |
+| Optimized threading      | Heavy operations run on `Dispatchers.IO`    |
+| Efficient memory usage   | No unnecessary object retention             |
+| Clean coroutine usage    | `await()` used properly with suspend        |
+
+This multithreading implementation is a core component of building scalable, responsive, and modern Compose-based Android applications.
+
 ###  Flutter
 
 To improve performance and ensure smooth user experience, the app leverages Dart's `Isolate` mechanism to handle compute-intensive tasks such as parsing raw data from the local cache into `OrderModel` instances.
