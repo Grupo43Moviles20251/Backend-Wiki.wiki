@@ -187,6 +187,7 @@ Business questions helped guide feature development and data collection:
 - **Type 1:** What is the users number for each android version?
 - **Type 2:** At what time of day do most order cancellations occur?
 - **Type 3:** On which days of the week are users placing the most orders in the app?
+- **Type 2:** What are the 5 most ordered products per month?
 
 ---
 
@@ -231,7 +232,7 @@ Together, these elements **justify the value of our application**: connecting us
 - Type 1: What is the users number for each android version?
 - Type 2: At what time of day do most order cancellations occur? - Josue Vega
 - Type 3: On which days of the week are users placing the most orders in the app? - Santiago Molina
-- 
+- Type 2: What are the 5 most ordered products per month?
 
 
 ---
