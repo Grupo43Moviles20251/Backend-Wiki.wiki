@@ -328,6 +328,13 @@ FavoriteIcon(
 | Before (8,395 classes) | Before optimization – high memory usage |
 | After (4,854 classes)  | After optimization – reduced heap size |
 
+### Before
+
+![image](https://github.com/user-attachments/assets/b8f4e314-5eb4-41ba-a216-a30376c15124)
+
+### After
+
+![image](https://github.com/user-attachments/assets/63e826ec-3be8-4f16-9af7-185b5a793134)
 ### Results
 
 | Metric                 | Before         | After          | Change       |
@@ -370,9 +377,7 @@ Micro-optimizations in Compose focus not just on memory use, but on **smooth rec
 
 ---
 
-![image](https://github.com/user-attachments/assets/b8f4e314-5eb4-41ba-a216-a30376c15124)
 
-![image](https://github.com/user-attachments/assets/63e826ec-3be8-4f16-9af7-185b5a793134)
 
 
 
