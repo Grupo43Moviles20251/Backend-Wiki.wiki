@@ -228,8 +228,11 @@ Together, these elements **justify the value of our application**: connecting us
 
 ##  Micro-Optimization Strategies
 
+---
+
 ## Kotlin
 
+---
 ## Micro-Optimization 1: Replace `rememberImagePainter` with `AsyncImage`
 
 We originally used `rememberImagePainter`, now deprecated, for image loading in our cards:
@@ -262,7 +265,7 @@ AsyncImage(
 
 
 
-## ⚙️ Memory Profiler: Before vs After
+## Memory Profiler: Before vs After
 
 | Metric           | Before (`rememberImagePainter`) | After (`AsyncImage`) | Change       |
 |------------------|-----------------------------|--------------------|--------------|
@@ -376,13 +379,6 @@ This is expected:
 Micro-optimizations in Compose focus not just on memory use, but on **smooth recomposition**, **scroll performance**, and **garbage collector pressure**.
 
 ---
-
-
-
-
-
-
-
 
 
 ## Flutter 
@@ -561,40 +557,6 @@ In the optimized version, the `ChangeNotifierProvider` is moved outside the `bui
 After applying this optimization, UI jank disappeared from the Home View. The frame rendering stabilized, as the Flutter engine no longer had to handle redundant state rebuilds. The `ViewModel` is now properly retained across widget rebuilds, leading to improved performance and a smoother user experience.
 
 ![image](https://github.com/user-attachments/assets/524f1a43-730c-4398-8173-ab02dd5efffd)
-
-
----
-
-## Kotlin
-
----
-
-### Micro Optimization 3
-
-
-### Profiling Before Optimization
-
-
-**Before:**
-
-**After:**
-
-### Profiling After Optimization
-
-
-### Micro Optimization 4
-
-
-### Profiling Before Optimization
-
-
-**Before:**
-
-**After:**
-
-### Profiling After Optimization
-
-
 
 
 ---
