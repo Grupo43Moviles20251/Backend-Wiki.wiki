@@ -24,6 +24,15 @@ Contribution from each student
 
 ### Sprint 4
 
+**In Kotlin**
+- Implementation of the orders record screen
+- Implementation of the BQ type 2 of the sprint 4
+- Implementation of micro optimizations
+- Implementation of multi-threading strategy for fetching the orders data
+- Implementation of cache strategy
+- Implementation of eventual connectivity strategies for order record screen
+- Implementation of feature for ordering food
+
 </details>
 
 <details>
