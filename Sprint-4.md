@@ -228,6 +228,18 @@ Together, these elements **justify the value of our application**: connecting us
 
 ##  Micro-Optimization Strategies
 
+## Kotlin
+
+![image](https://github.com/user-attachments/assets/b8f4e314-5eb4-41ba-a216-a30376c15124)
+
+![image](https://github.com/user-attachments/assets/63e826ec-3be8-4f16-9af7-185b5a793134)
+
+![image](https://github.com/user-attachments/assets/ea5691b7-d71a-4eb5-8e30-da4e903be0d1)
+
+![image](https://github.com/user-attachments/assets/a05489b9-c9fa-4341-9fe1-b8f511144333)
+
+
+
 ## Flutter 
 
 ---
