@@ -611,6 +611,17 @@ Storage Type | Local SharedPreferences + Remote API (Firebase + FastAPI)
 Stored Data Type | Fresh restaurant data from backend, cached locally as JSON
 Rationale | Real-time connectivity monitoring enables automatic data source switching, providing users with the freshest available data while maintaining offline capabilities. This ensures optimal user experience across all connectivity scenarios.
 
+### Orders Record
+Feature / Screen | Orders Page
+-- | --
+Event Description | The user opens the Orders Page, but there is no internet connection at app launch.
+System Response | The app loads the last-persisted ten orders from SharedPreferences. A “We lost internet connection” banner appears at the bottom. All “Cancel” buttons are greyed out to indicate offline mode.
+Possible Antipatterns | #1 Blocked Application (disabled controls), #3 Non-informative Message (mitigated by clear banner)
+Caching + Retrieving Strategy | Network-first, cache-fallback using SharedPreferences to store up to ten orders as a JSON blob.
+Storage Type | Local SharedPreferences
+Stored Data Type | JSON-serialized Order objects (id, date, total, status, etc.)
+Rationale | Guarantees immediate access to recent orders on cold start without network, while bounding storage growth and clearly communicating offline status.
+
 
 
 
@@ -685,6 +696,63 @@ Rationale | Real-time connectivity monitoring enables automatic data source swit
 ## Local Storage Strategies
 
 ###  Kotlin
+
+The app uses Android’s SharedPreferences to implement local storage for the Order History feature. A private preferences file holds a JSON blob of up to five recent orders, enabling instant access to past orders even when offline. This strategy delivers fast startup, reduced network calls, and predictable storage bounds.
+
+SharedPreferences (OrderRepository)
+What is saved?
+- Up to five most recent Order objects, serialized as a single JSON string.
+Why is it saved?
+- Offline support: orders remain visible if the user loses connectivity.
+- Performance: reduces repeated backend calls on app launch or screen reload.
+- Storage control: bounding at five entries prevents unbounded growth on device.
+
+Where is it saved?
+- Local: SharedPreferences file named "orders_cache", key "orders_cache_key".
+
+How it works
+
+```kotlin
+fun saveOrdersToCache(context: Context, orders: List<Order>) {
+    // 1) Open (or create) the private SharedPreferences “orders_cache”
+    val sharedPreferences = context.getSharedPreferences("orders_cache", Context.MODE_PRIVATE)
+
+    sharedPreferences.edit() {
+        // 2) Serialize only the five most recent orders
+        val gson = Gson()
+        val json = gson.toJson(orders.take(5))
+
+        // 3) Store JSON under “orders_cache_key” asynchronously
+        putString("orders_cache_key", json).apply()
+        Log.d("CacheDebug", "Saved Orders JSON: $json")
+    }
+}
+```
+1. Open a private SharedPreferences named "orders_cache".
+2. Serialize the first five Order objects into JSON via Gson.
+3. Commit asynchronously with apply(), avoiding main‐thread blocking.
+
+Reading orders for offline access
+```kotlin
+fun getOrdersFromCache(context: Context): List<Order> {
+    // 1) Open the same “orders_cache” SharedPreferences
+    val sharedPreferences = context.getSharedPreferences("orders_cache", Context.MODE_PRIVATE)
+    val json = sharedPreferences.getString("orders_cache_key", null)
+    Log.d("CacheDebug", "Loaded Orders JSON: $json")
+
+    // 2) Deserialize JSON back into List<Order>, or return empty if none
+    return if (json != null) {
+        val gson = Gson()
+        val type = object : TypeToken<List<Order>>() {}.type
+        gson.fromJson(json, type)
+    } else {
+        emptyList()
+    }
+}
+```
+1. Access the saved JSON under "orders_cache_key".
+2. Reconstruct the List<Order> via Gson and TypeToken.
+3. Fallback to an empty list if no data is present.
 
 ###  Flutter
 
