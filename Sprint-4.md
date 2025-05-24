@@ -252,15 +252,80 @@ AsyncImage(
     modifier = Modifier.fillMaxWidth().height(100.dp)
 )
 ```
+---
 
+### Before
+![image](https://github.com/user-attachments/assets/a05489b9-c9fa-4341-9fe1-b8f511144333)
+
+### After
+![image](https://github.com/user-attachments/assets/ea5691b7-d71a-4eb5-8e30-da4e903be0d1)
+
+
+
+## ⚙️ Memory Profiler: Before vs After
+
+| Metric           | Before (`rememberImagePainter`) | After (`AsyncImage`) | Change       |
+|------------------|-----------------------------|--------------------|--------------|
+| Total memory     | 373.7 MB                    | 380.8 MB           | 🔺 +7.1 MB    |
+| Java memory      | 40.6 MB                     | 33.1 MB            | 🔻 -7.5 MB    |
+| Native memory    | 183.3 MB                    | 199.3 MB           | 🔺 +16.0 MB   |
+| Code segment     | 94.6 MB                     | 95.7 MB            | ➖ Stable     |
+| Stack            | 5.1 MB                      | 4.6 MB             | 🔻 Slightly   |
+| Others           | 48.8 MB                     | 48.1 MB            | 🔻 Slightly   |
+
+> **Explanation**: Native memory increased slightly because `AsyncImage` (Coil) loads full-resolution images unless `.size(...)` is set. Java heap decreased, showing better managed allocations and fewer temporary objects.
+
+## Micro-Optimization 2: Prevent Recomposition of Entire Cards
+
+### Problem
+Toggling a favorite inside a restaurant card caused the entire `Card` Composable to recompose:
+
+```kotlin
+var isFavorite by remember { mutableStateOf(false) }
+IconButton(onClick = { isFavorite = !isFavorite }) { ... }
+```
+
+### Solution
+We moved the icon to its own Composable:
+
+```kotlin
+@Composable
+fun FavoriteIcon(
+    isFavorite: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    IconButton(onClick = onClick, modifier = modifier) {
+        Icon(
+            imageVector = if (isFavorite) Icons.Filled.Favorite else Icons.Outlined.FavoriteBorder,
+            contentDescription = null,
+            tint = Color.Red
+        )
+    }
+}
+```
+
+Now called like this:
+
+```kotlin
+FavoriteIcon(
+    isFavorite = isFavorite,
+    onClick = { ... },
+    modifier = Modifier.align(Alignment.TopEnd)
+)
+```
+
+> Result: Only the `IconButton` recomposes, not the whole card. This reduces frame cost and improves scroll fluidity.
+
+---
 
 ![image](https://github.com/user-attachments/assets/b8f4e314-5eb4-41ba-a216-a30376c15124)
 
 ![image](https://github.com/user-attachments/assets/63e826ec-3be8-4f16-9af7-185b5a793134)
 
-![image](https://github.com/user-attachments/assets/ea5691b7-d71a-4eb5-8e30-da4e903be0d1)
 
-![image](https://github.com/user-attachments/assets/a05489b9-c9fa-4341-9fe1-b8f511144333)
+
+
 
 
 
