@@ -622,8 +622,25 @@ Storage Type | Local SharedPreferences
 Stored Data Type | JSON-serialized Order objects (id, date, total, status, etc.)
 Rationale | Guarantees immediate access to recent orders on cold start without network, while bounding storage growth and clearly communicating offline status.
 
+Feature / Screen | Orders Page
+-- | --
+Event Description | The user is viewing the Orders Page with an active connection and then loses internet while browsing.
+System Response | A “We lost internet connection” banner slides in. The currently displayed orders remain visible (fresh data), but all “Cancel” buttons become disabled. Tapping a disabled button shows a toast “No internet connection.”
+Possible Antipatterns | #1 Blocked Application (controls disabled), #3 Non-informative Message (mitigated by explicit toast and banner)
+Caching + Retrieving Strategy | Ongoing use of SharedPreferences cache to backfill data if needed; real-time connectivity listener switches button states.
+Storage Type | Local SharedPreferences
+Stored Data Type | JSON-serialized Order objects
+Rationale | Maintains continuity and prevents invalid operations mid-session while signaling connectivity loss.
 
-
+Feature / Screen | Orders Page
+-- | --
+Event Description | The user regains internet connection while viewing the Orders Page.
+System Response | The “We lost internet connection” banner automatically disappears. The app fetches fresh orders from the backend, refreshes the UI, re-enables “Cancel” buttons, and updates the SharedPreferences cache with the latest ten orders.
+Possible Antipatterns | None (seamless transition)
+Caching + Retrieving Strategy | Automatic switch from cache to API data on connectivity restoration, with cache updated post-fetch.
+Storage Type | Local SharedPreferences + Remote API
+Stored Data Type | Fresh Order data and JSON-serialized cache
+Rationale | Provides the freshest data when available, preserves offline resilience, and ensures the cache stays up to date for future offline use.
 
 
 ## Flutter
