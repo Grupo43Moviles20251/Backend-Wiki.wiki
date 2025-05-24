@@ -616,7 +616,7 @@ Feature / Screen | Orders Page
 -- | --
 Event Description | The user opens the Orders Page, but there is no internet connection at app launch.
 System Response | The app loads the last-persisted ten orders from SharedPreferences. A “We lost internet connection” banner appears at the bottom. All “Cancel” buttons are greyed out to indicate offline mode.
-Possible Antipatterns | #1 Blocked Application (disabled controls), #3 Non-informative Message (mitigated by clear banner)
+Possible Antipatterns | #1 Blocked Application (disabled controls)
 Caching + Retrieving Strategy | Network-first, cache-fallback using SharedPreferences to store up to ten orders as a JSON blob.
 Storage Type | Local SharedPreferences
 Stored Data Type | JSON-serialized Order objects (id, date, total, status, etc.)
