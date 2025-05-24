@@ -163,13 +163,13 @@ Business questions helped guide feature development and data collection:
 - **Type 3:** Which moments and screens in the app do users spend the most time on, and how can they be optimized?
 
 ### **Sprint 3**
-- **Type 1:** What is the users' number for each model of mobile device?
+- **Type 1:** What is the users number for each model of mobile device?
 - **Type 2:** What restaurants have been the most liked this month?
 - **Type 3:** What is the relative usage frequency of the 'Directions' feature versus the 'Order' feature?
 - **Type 4:** What are the top-selling products across all restaurants?
 
 ### **Sprint 4**
-- **Type 1:** What is the users' number for each android version?
+- **Type 1:** What is the users number for each android version?
 - **Type 2:** At what time of day do most order cancellations occur?
 - **Type 3:** On which days of the week are users placing the most orders in the app?
 
